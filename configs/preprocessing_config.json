@@ -1,0 +1,91 @@
+{
+    "dataset_name": "MetroPT-3",
+    "dataset_version": "1.0.0",
+    "expected_sampling_interval_sec": 10,
+    "sampling_tolerance_sec": 1,
+    "recording_gap_threshold_sec": 20,
+    "major_gap_threshold_sec": 300,
+    "critical_gap_threshold_sec": 3600,
+    "minimum_history_sec": 60,
+    "minimum_history_observations": 7,
+    "analog_sensors": [
+        "TP2",
+        "TP3",
+        "H1",
+        "DV_pressure",
+        "Reservoirs",
+        "Oil_temperature",
+        "Motor_current"
+    ],
+    "digital_sensors": [
+        "COMP",
+        "DV_eletric",
+        "Towers",
+        "MPG",
+        "LPS",
+        "Pressure_switch",
+        "Oil_level",
+        "Caudal_impulses"
+    ],
+    "feature_columns": [
+        "TP2",
+        "TP3",
+        "H1",
+        "DV_pressure",
+        "Reservoirs",
+        "Oil_temperature",
+        "Motor_current",
+        "COMP",
+        "DV_eletric",
+        "Towers",
+        "MPG",
+        "LPS",
+        "Pressure_switch",
+        "Oil_level",
+        "Caudal_impulses"
+    ],
+    "target_columns": [
+        "failure_label",
+        "failure_within_1h",
+        "failure_within_6h",
+        "failure_within_12h",
+        "failure_within_24h"
+    ],
+    "quality_columns": [
+        "sampling_interval_sec",
+        "sampling_status",
+        "gap_severity",
+        "is_delayed_reading",
+        "is_recording_gap",
+        "is_major_gap",
+        "is_critical_gap",
+        "estimated_missing_readings",
+        "segment_id",
+        "time_since_segment_start_sec",
+        "observations_since_segment_start",
+        "has_minimum_history"
+    ],
+    "leakage_columns": [
+        "failure_event_id",
+        "next_failure_event_id",
+        "time_to_failure_hours",
+        "dataset_split",
+        "failure_label",
+        "failure_within_1h",
+        "failure_within_6h",
+        "failure_within_12h",
+        "failure_within_24h"
+    ],
+    "prediction_horizons_hours": [
+        1,
+        6,
+        12,
+        24
+    ],
+    "primary_target": "failure_within_24h",
+    "validation_start": "2020-06-01 00:00:00",
+    "test_start": "2020-07-11 00:00:00",
+    "total_observations": 1516948,
+    "recording_segments": 352,
+    "documented_failure_events": 4
+}

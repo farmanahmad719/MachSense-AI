@@ -1,0 +1,11 @@
+# Keep preprocessing reports
+!reports/
+!reports/*.csv
+
+# Exclude large datasets
+data/raw/
+data/processed/
+data/external/
+
+# Exclude generated model artifacts
+models/

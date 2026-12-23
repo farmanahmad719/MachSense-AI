@@ -1,0 +1,5 @@
+File,Size_MB,SHA256
+metropt3_processed.parquet,37.41,0e69bdf2d14d471b541b699ffddb40730fa95b2bf7b6456f66eaacb1bdc09d61
+test.parquet,7.86,a5b372ff5c225d1502cf99328032df96724d3a32a239a8117c0d7b8e507de270
+train.parquet,22.32,25dc98f8650f3c526b1c843dba455eff46dea1bf0d4b2eab88883daaee2ada60
+validation.parquet,7.74,2621cf96795bbf43d78a6e040cc8958725486b86d45ba3622f520acd04ded214
