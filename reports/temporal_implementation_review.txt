@@ -1,0 +1,254 @@
+
+Cell number: 35
+======================================================================
+elapsed_times = {}
+
+for lag in change_periods:
+
+    previous_timestamp = (
+        df.groupby("segment_id")["timestamp"]
+        .shift(lag)
+    )
+
+    elapsed_times[lag] = (
+        df["timestamp"] - previous_timestamp
+    ).dt.total_seconds()
+
+Cell number: 80
+======================================================================
+reference_mask = (
+    train_mask &
+    df["failure_label"].eq(0) &
+    df["failure_within_24h"].eq(0)
+)
+
+reference_data = df.loc[
+    reference_mask,
+    ["operating_state"] + analog_sensors
+]
+
+Cell number: 81
+======================================================================
+state_medians = (
+    reference_data
+    .groupby("operating_state")[analog_sensors]
+    .median()
+)
+
+state_medians
+
+Cell number: 82
+======================================================================
+state_stds = (
+    reference_data
+    .groupby("operating_state")[analog_sensors]
+    .std()
+)
+
+state_stds
+
+Cell number: 87
+======================================================================
+state_changed = (
+    df["operating_state"].ne(
+        df["operating_state"].shift(1)
+    )
+)
+
+segment_changed = (
+    df["segment_id"].ne(
+        df["segment_id"].shift(1)
+    )
+)
+
+state_run_id = (
+    state_changed | segment_changed
+).cumsum()
+
+Cell number: 124
+======================================================================
+def generate_rolling_digital_features(
+    data, sensor, transition
+):
+
+    features = {}
+
+    segments = data.groupby(
+        "segment_id",
+        sort=False
+    ).indices
+
+    for minutes in transition_windows:
+
+        count_result = np.full(
+            len(data),
+            np.nan,
+            dtype="float32"
+        )
+
+        fraction_result = np.full(
+            len(data),
+            np.nan,
+            dtype="float32"
+        )
+
+        window = f"{minutes}min"
+
+        min_obs = int(minutes * 6 * 0.8)
+
+        for positions in segments.values():
+
+            segment = data.iloc[positions]
+
+            timestamps = pd.DatetimeIndex(
+                segment["timestamp"]
+            )
+
+            values = pd.Series(
+                segment[sensor].to_numpy(),
+                index=timestamps
+            )
+
+            transitions = pd.Series(
+                transition.iloc[positions].to_numpy(),
+                index=timestamps
+            )
+
+            count = transitions.rolling(
+                window,
+                min_periods=min_obs
+            ).sum()
+
+            fraction = values.rolling(
+                window,
+                min_periods=min_obs
+            ).mean()
+
+            elapsed = (
+                timestamps - timestamps[0]
+            ).total_seconds()
+
+            history_mask = (
+                elapsed >= minutes * 60
+            )
+
+            count_result[positions] = np.where(
+                history_mask,
+                count.to_numpy(),
+                np.nan
+            )
+
+            fraction_result[positions] = np.where(
+                history_mask,
+                fraction.to_numpy(),
+                np.nan
+            )
+
+        features[
+            f"{sensor}_transition_count_{minutes}min"
+        ] = count_result
+
+        features[
+            f"{sensor}_high_fraction_{minutes}min"
+        ] = fraction_result
+
+    return pd.DataFrame(
+        features,
+        index=data.index
+    )
+
+Cell number: 160
+======================================================================
+def generate_robust_features(data, sensor):
+
+    features = {}
+
+    segments = data.groupby(
+        "segment_id",
+        sort=False
+    ).indices
+
+    for minutes in robust_windows:
+
+        results = {
+            stat: np.full(
+                len(data),
+                np.nan,
+                dtype="float32"
+            )
+            for stat in [
+                "rolling_median",
+                "rolling_q1",
+                "rolling_q3",
+                "rolling_iqr",
+                "robust_score"
+            ]
+        }
+
+        min_obs = int(minutes * 6 * 0.8)
+
+        for positions in segments.values():
+
+            segment = data.iloc[positions]
+
+            timestamps = pd.DatetimeIndex(
+                segment["timestamp"]
+            )
+
+            values = pd.Series(
+                segment[sensor].to_numpy(),
+                index=timestamps
+            )
+
+            rolling = values.rolling(
+                f"{minutes}min",
+                min_periods=min_obs,
+                closed="left"
+            )
+
+            median = rolling.median()
+
+            q1 = rolling.quantile(0.25)
+
+            q3 = rolling.quantile(0.75)
+
+            iqr = q3 - q1
+
+            scale = iqr / 1.349
+
+            score = (
+                (values - median) /
+                scale.where(scale > 1e-6)
+            )
+
+            history_mask = (
+                (timestamps - timestamps[0])
+                .total_seconds() >= minutes * 60
+            )
+
+            statistics = {
+                "rolling_median": median,
+                "rolling_q1": q1,
+                "rolling_q3": q3,
+                "rolling_iqr": iqr,
+                "robust_score": score
+            }
+
+            for stat, values_stat in statistics.items():
+
+                results[stat][positions] = np.where(
+                    history_mask,
+                    values_stat.to_numpy(),
+                    np.nan
+                )
+
+        for stat, result in results.items():
+
+            features[
+                f"{sensor}_{stat}_{minutes}min"
+            ] = result
+
+    return pd.DataFrame(
+        features,
+        index=data.index
+    )

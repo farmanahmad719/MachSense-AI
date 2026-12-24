@@ -9,3 +9,4 @@ data/external/
 
 # Exclude generated model artifacts
 models/
+data/model_ready/

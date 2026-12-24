@@ -1,0 +1,10 @@
+Feature_family,Total_columns,Mean_train_availability,Minimum_train_availability,Constant_features,All_missing_features,Infinite_features
+change_features,126,99.59089607608804,98.72833881087541,0,0,0
+digital_features,112,98.27831726972981,94.00757674783388,0,0,0
+ewm_features,105,97.63851023304453,94.06826542426053,0,0,0
+interaction_features,32,100.0,100.0,0,0,0
+original_sensors,15,100.0,100.0,0,0,0
+robust_aux_features,84,97.03273220421272,94.00757674783388,0,0,0
+robust_features,140,94.56536237142004,53.436496302659094,0,0,0
+rolling_features,175,97.59647165371975,94.00757674783388,0,0,0
+state_features,25,99.67599249327755,99.61427677771138,0,0,0

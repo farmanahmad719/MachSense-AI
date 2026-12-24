@@ -1,0 +1,12 @@
+Feature,Feature_family,Source_file,Data_type,Total_observations,Missing_values,Infinite_values,Availability_percentage,Train_availability_percentage,Train_unique_values,Is_numeric,Availability_status,Is_constant_train,Is_all_missing_train,Has_infinite_values
+DV_pressure_robust_score_5min,robust_features,robust_features\DV_pressure.parquet,float32,1516948,770652,0,49.19720385932807,53.436496302659094,25469,True,Very_low,False,False,False
+DV_pressure_robust_score_15min,robust_features,robust_features\DV_pressure.parquet,float32,1516948,749128,0,50.61610549603546,54.99386110696146,23807,True,Very_low,False,False,False
+DV_pressure_robust_score_30min,robust_features,robust_features\DV_pressure.parquet,float32,1516948,745480,0,50.85658836031295,55.16028813116224,13977,True,Very_low,False,False,False
+DV_pressure_robust_score_60min,robust_features,robust_features\DV_pressure.parquet,float32,1516948,736281,0,51.46300334619248,55.76215640872423,17255,True,Very_low,False,False,False
+Motor_current_robust_score_5min,robust_features,robust_features\Motor_current.parquet,float32,1516948,408565,0,73.0666443411376,68.93976882282641,208564,True,Very_low,False,False,False
+Motor_current_robust_score_15min,robust_features,robust_features\Motor_current.parquet,float32,1516948,243640,0,83.9388034395378,78.91722064535405,172393,True,Low,False,False,False
+Motor_current_robust_score_60min,robust_features,robust_features\Motor_current.parquet,float32,1516948,168623,0,88.88406194543253,88.6843628622647,115021,True,Low,False,False,False
+TP2_robust_score_5min,robust_features,robust_features\TP2.parquet,float32,1516948,440885,0,70.93605054359148,68.09642963848222,114256,True,Very_low,False,False,False
+TP2_robust_score_15min,robust_features,robust_features\TP2.parquet,float32,1516948,288380,0,80.98946041657328,78.97382450702122,55337,True,Low,False,False,False
+TP2_robust_score_30min,robust_features,robust_features\TP2.parquet,float32,1516948,220273,0,85.47919902330206,86.4342134747535,39118,True,Low,False,False,False
+TP2_robust_score_60min,robust_features,robust_features\TP2.parquet,float32,1516948,231708,0,84.72538280811209,85.94835393636092,42972,True,Low,False,False,False
