@@ -1,0 +1,20 @@
+{
+    "model_name": "Global_Zscore",
+    "model_type": "Statistical_baseline",
+    "score_aggregation": "maximum_absolute_zscore",
+    "sensors": [
+        "TP2",
+        "H1",
+        "DV_pressure",
+        "Reservoirs",
+        "Oil_temperature",
+        "Motor_current"
+    ],
+    "threshold_quantile": 0.99,
+    "threshold": 3.1443386793426074,
+    "persistence_seconds": 30,
+    "max_gap_seconds": 20,
+    "warning_horizon_hours": 24,
+    "reference_selection": "Normal_training_observations",
+    "evaluation_split": "Validation"
+}
