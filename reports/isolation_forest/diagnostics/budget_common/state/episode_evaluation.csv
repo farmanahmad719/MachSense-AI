@@ -1,0 +1,2 @@
+alert_episode_id,Alert_start,Last_active_time,Segment_id,Continuity_block,Observations,Max_anomaly_score,Mean_anomaly_score,State_counts,Duration_seconds,Horizon_end,Matched,Status
+1,2020-07-08 17:57:19,2020-07-08 18:03:16,253,1815,37,12.445475745696626,12.167592595202558,"{""011011"": 19, ""010011"": 18}",357,2020-07-09 17:57:19,False,Unmatched

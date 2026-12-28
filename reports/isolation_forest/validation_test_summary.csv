@@ -1,0 +1,7 @@
+stage,suite,passed,failures,errors
+precalibration,test_isolation_forest.py,27,0,0
+precalibration,test_state_aware.py,26,0,0
+precalibration,test_evaluation.py,12,0,0
+final,test_isolation_forest.py,27,0,0
+final,test_state_aware.py,26,0,0
+final,test_evaluation.py,12,0,0

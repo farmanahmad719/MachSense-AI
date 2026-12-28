@@ -1,0 +1,171 @@
+{
+  "identifier": "analog_digital",
+  "features": [
+    "TP2",
+    "H1",
+    "DV_pressure",
+    "Reservoirs",
+    "Oil_temperature",
+    "Motor_current",
+    "COMP",
+    "DV_eletric",
+    "Towers",
+    "MPG",
+    "LPS",
+    "Pressure_switch"
+  ],
+  "feature_count": 12,
+  "schema_sha256": "a54f3256a134446d5865f734f17e40b1a0a2ec79846f03934aee1e0c5324973f",
+  "parameters": {
+    "bootstrap": false,
+    "contamination": "auto",
+    "max_features": 1.0,
+    "max_samples": 1024,
+    "n_estimators": 200,
+    "n_jobs": 2,
+    "random_state": 42,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "actual_max_samples": 1024,
+  "trees": 200,
+  "reference": {
+    "total": 838521,
+    "eligible": 824754,
+    "excluded": 13767,
+    "invalid": 0,
+    "coverage": 0.98358180653794,
+    "features": 12,
+    "segments": 189,
+    "matrix_bytes": 39588192
+  },
+  "environment": {
+    "python": "3.13.5",
+    "sklearn": "1.6.1",
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "joblib": "1.4.2",
+    "pyarrow": "19.0.0",
+    "matplotlib": "3.10.0",
+    "psutil": "7.2.2",
+    "bottleneck": "1.4.2"
+  },
+  "training_medians": {
+    "TP2": -0.012000000104308128,
+    "H1": 8.815999984741211,
+    "DV_pressure": -0.02199999988079071,
+    "Reservoirs": 8.977999687194824,
+    "Oil_temperature": 58.67499923706055,
+    "Motor_current": 0.042500000447034836,
+    "COMP": 1.0,
+    "DV_eletric": 0.0,
+    "Towers": 1.0,
+    "MPG": 1.0,
+    "LPS": 0.0,
+    "Pressure_switch": 1.0
+  },
+  "artifact": "models/isolation_forest/isolation_forest_analog_digital.joblib",
+  "artifact_sha256": "a5777254fcc19101d7eeb9de7389702c3e7c308b6dd300b195c119e7416a2841",
+  "artifact_bytes": 5092045,
+  "dataset_version": "1.0.0",
+  "fit_seconds": 1.3817815000002156,
+  "training_source": "data/model_ready/train.parquet",
+  "reference_selection": "both labels zero; all features finite; digital bits binary when required",
+  "score": "-score_samples",
+  "decision": "strict >",
+  "quantile": 0.99,
+  "threshold": 0.6701177036599987,
+  "calibration_source": "data/model_ready/validation.parquet; valid normal rows only",
+  "calibration_count": 253949,
+  "interpolation": "linear",
+  "diagnostic_candidates": [
+    {
+      "q": 0.9,
+      "threshold": 0.5131279123049913,
+      "n": 253949,
+      "ties": 14804,
+      "actual": 0.09403069120177673,
+      "nominal": 0.09999999999999998,
+      "difference": -0.005969308798223244
+    },
+    {
+      "q": 0.95,
+      "threshold": 0.5461037962933173,
+      "n": 253949,
+      "ties": 0,
+      "actual": 0.05000216578919389,
+      "nominal": 0.050000000000000044,
+      "difference": 2.165789193847578e-06
+    },
+    {
+      "q": 0.975,
+      "threshold": 0.6470386425789729,
+      "n": 253949,
+      "ties": 0,
+      "actual": 0.025001082894596946,
+      "nominal": 0.025000000000000022,
+      "difference": 1.082894596923789e-06
+    },
+    {
+      "q": 0.99,
+      "threshold": 0.6701177036599987,
+      "n": 253949,
+      "ties": 3711,
+      "actual": 0.009005745248061619,
+      "nominal": 0.010000000000000009,
+      "difference": -0.00099425475193839
+    },
+    {
+      "q": 0.995,
+      "threshold": 0.7028671652576374,
+      "n": 253949,
+      "ties": 897,
+      "actual": 0.0036779038310841942,
+      "nominal": 0.0050000000000000044,
+      "difference": -0.0013220961689158102
+    },
+    {
+      "q": 0.999,
+      "threshold": 0.7508305488734394,
+      "n": 253949,
+      "ties": 3,
+      "actual": 0.0009962630291909006,
+      "nominal": 0.0010000000000000009,
+      "difference": -3.7369708091002703e-06
+    }
+  ],
+  "matched_budget": {
+    "model": "analog_digital",
+    "n": 252126,
+    "target_count": 2184,
+    "target": 0.008662335498917208,
+    "threshold": 0.6701177036599987,
+    "achieved_count": 1966,
+    "achieved": 0.007797688457358622,
+    "difference": -0.0008646470415585857,
+    "ties": 3706
+  },
+  "precision": "float32 input, float64 score; no scaling",
+  "missing_policy": "unscorable; break runs and exposure on both sides",
+  "persistence_seconds": 30,
+  "max_gap_seconds": 20,
+  "warning_horizon_hours": 24,
+  "evaluation": {
+    "evaluation": "Conditional on documented-event coverage through assumed G",
+    "coverage_verified": false,
+    "partition_start": "2020-06-01 00:00:00",
+    "exclusive_B": "2020-07-11 00:00:00",
+    "assumed_G": "2020-07-10 23:59:56",
+    "last_prediction": "2020-07-09 23:59:50",
+    "exposure_cutoff": "2020-07-09 23:59:56",
+    "eligibility": "t + H < B and t + H <= G",
+    "matching": "earliest future event with positive eligible coverage within H",
+    "validation_rows": 262665
+  },
+  "feature_provenance": {
+    "registry": "reports/baseline_feature_registry.csv",
+    "causality": "reports/final_temporal_causality_summary.csv",
+    "preparation": "current sensors only",
+    "selection": "fixed ordered sensors"
+  }
+}
