@@ -1,0 +1,13 @@
+position,feature,family
+0,TP2,original_sensors
+1,H1,original_sensors
+2,DV_pressure,original_sensors
+3,Reservoirs,original_sensors
+4,Oil_temperature,original_sensors
+5,Motor_current,original_sensors
+6,COMP,original_sensors
+7,DV_eletric,original_sensors
+8,Towers,original_sensors
+9,MPG,original_sensors
+10,LPS,original_sensors
+11,Pressure_switch,original_sensors

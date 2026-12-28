@@ -1,0 +1,9 @@
+stage,suite,passed,errors,failures
+before_calibration,pca_detector,45,0,0
+before_calibration,isolation_forest,27,0,0
+before_calibration,state_aware,26,0,0
+before_calibration,evaluation,12,0,0
+final,pca_detector,45,0,0
+final,isolation_forest,27,0,0
+final,state_aware,26,0,0
+final,evaluation,12,0,0

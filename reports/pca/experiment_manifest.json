@@ -1,0 +1,83 @@
+{
+  "schemas": {
+    "analog": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "analog_digital": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "COMP",
+      "DV_eletric",
+      "Towers",
+      "MPG",
+      "LPS",
+      "Pressure_switch"
+    ],
+    "temporal": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_change_6",
+      "DV_pressure_change_6",
+      "Reservoirs_change_6",
+      "Oil_temperature_change_6",
+      "Motor_current_change_6",
+      "TP2_rolling_mean_1min",
+      "DV_pressure_rolling_mean_1min",
+      "H1_rolling_std_5min",
+      "DV_pressure_rolling_std_5min",
+      "Reservoirs_rolling_std_5min",
+      "Motor_current_rolling_std_5min",
+      "TP2_lag_6",
+      "DV_pressure_lag_6",
+      "Reservoirs_lag_6",
+      "Motor_current_lag_6",
+      "TP2_ema_deviation_30",
+      "DV_pressure_ema_deviation_30",
+      "Reservoirs_ema_deviation_30",
+      "Oil_temperature_ema_deviation_30",
+      "Motor_current_ema_deviation_30",
+      "TP2_median_deviation_5min",
+      "H1_median_deviation_5min",
+      "DV_pressure_median_deviation_5min",
+      "Motor_current_median_deviation_5min"
+    ]
+  },
+  "primary": 0.95,
+  "diagnostic_targets": [
+    0.8,
+    0.9,
+    0.95,
+    0.99
+  ],
+  "primary_q": 0.99,
+  "candidates": [
+    0.9,
+    0.95,
+    0.975,
+    0.99,
+    0.995,
+    0.999
+  ],
+  "common_rows": 260842,
+  "common_normal": 252126,
+  "cap": 2184,
+  "models": {
+    "analog": "95ac2dec622bab01a8cbe79113c1f70f800114c9bf86f82a50d08c6ded1aeda2",
+    "analog_digital": "125384d04dd43ff7932c4f818cf60fe2396a536957cae34c759d47fc7fafcfc7",
+    "temporal": "1db4914557eb5fbcab0805828cca0e781d20f7b9bd95505d42e2d5ed8b9dbfd6"
+  },
+  "coverage": "Conditional on documented-event coverage through assumed G"
+}

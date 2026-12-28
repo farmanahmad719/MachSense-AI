@@ -1,0 +1,2 @@
+Event,Failure_start,Expected_hours,Monitored_hours,Observed_hours,Unobserved_minutes,Coverage_pct,Coverage
+F3,2020-06-05 10:00:00,24,23.998333333333335,23.998333333333335,0.10000000000000001,99.993055555555557,Partial

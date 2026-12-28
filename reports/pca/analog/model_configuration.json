@@ -1,0 +1,297 @@
+{
+  "identifier": "analog",
+  "features": [
+    "TP2",
+    "H1",
+    "DV_pressure",
+    "Reservoirs",
+    "Oil_temperature",
+    "Motor_current"
+  ],
+  "schema_sha256": "a2b9559e60ef0b675f90bb56cd01cff75d2ee661dbee9e3bc203901a246e27f8",
+  "dataset_version": "1.0.0",
+  "reference": {
+    "total": 838521,
+    "eligible": 824754,
+    "excluded": 13767,
+    "invalid": 0,
+    "coverage": 0.98358180653794,
+    "features": 6,
+    "segments": 189
+  },
+  "eligibility": "normal train: both labels zero, all inputs finite, binary switches where used",
+  "source": "data/model_ready/train.parquet",
+  "solver": "full",
+  "whiten": false,
+  "precision": "float64",
+  "scaler_mean": [
+    1.113199440985107,
+    7.828011385622786,
+    0.04257623728177091,
+    8.99057490485207,
+    59.86798463236844,
+    1.7596066549228946
+  ],
+  "scaler_variance": [
+    8.961673545091905,
+    9.365354817095538,
+    0.1117066965001777,
+    0.39325554655975314,
+    40.005908678883465,
+    5.00043165059133
+  ],
+  "scaler_scale": [
+    2.993605442454283,
+    3.0602867213866642,
+    0.3342255174282444,
+    0.6271009062023059,
+    6.325022425168425,
+    2.236164495423208
+  ],
+  "center": [
+    5.031281541937335e-18,
+    -2.0559332656985028e-16,
+    5.706713858526183e-17,
+    -9.840290714384974e-16,
+    -5.138799339271887e-16,
+    3.570142244826767e-17
+  ],
+  "components": [
+    [
+      0.5232815288275743,
+      -0.4889943171375803,
+      0.35978706120774195,
+      0.11404902295412593,
+      0.32825636467314445,
+      0.4866773565693249
+    ],
+    [
+      -0.20960372686180406,
+      0.3632705605493197,
+      -0.18930404768253367,
+      0.72346379448097,
+      0.4429658831393742,
+      0.2620040448248582
+    ],
+    [
+      -0.2908910862788146,
+      0.24233678783759802,
+      0.7113409013131133,
+      -0.22984880973881183,
+      0.48776960513850476,
+      -0.24474418536057813
+    ],
+    [
+      0.008329892307496697,
+      -0.13861410548663436,
+      -0.5729004990888884,
+      -0.45991568792505066,
+      0.6610851581934548,
+      -0.06281508110916643
+    ],
+    [
+      -0.35834735250557304,
+      0.2253396371699741,
+      0.016275020966319304,
+      -0.4114616349580954,
+      -0.1449530818452927,
+      0.7938716984412909
+    ],
+    [
+      0.6849400579929913,
+      0.7072482708258354,
+      -0.015215520819283216,
+      -0.17302995711175784,
+      0.008050801763827877,
+      0.020525760143883808
+    ]
+  ],
+  "eigenvalues": [
+    3.0257759831805493,
+    1.5277447722770114,
+    0.842167020433196,
+    0.3880928705640315,
+    0.20067890115326617,
+    0.015547727297207986
+  ],
+  "singular_values": [
+    1579.7208042740044,
+    1122.5025987363156,
+    833.4145286730605,
+    565.7568022359932,
+    406.8298486626316,
+    113.23883932447461
+  ],
+  "variance_ratios": [
+    0.5042953857465655,
+    0.2546238199854739,
+    0.1403609998867032,
+    0.06468206666802072,
+    0.03344644297226036,
+    0.0025912847409761642
+  ],
+  "k": 4,
+  "rank": 6,
+  "eigen_floor": 1.0147664106033974e-19,
+  "target": 0.95,
+  "reached": true,
+  "retained": 0.9639622722867632,
+  "score": "standardized SPE / dimension; T2 diagnostic only",
+  "threshold": 0.25993162245711826,
+  "quantile": 0.99,
+  "interpolation": "linear",
+  "decision": "strict greater than",
+  "calibration": "finite normal validation scores, both labels zero",
+  "n_calibration": 253949,
+  "thresholds": [
+    {
+      "q": 0.9,
+      "threshold": 0.07831969747651811,
+      "n": 253949,
+      "ties": 0,
+      "exceedances": 25395,
+      "actual": 0.10000039377985344,
+      "expected": 0.09999999999999998,
+      "difference": 3.9377985346089606e-07
+    },
+    {
+      "q": 0.95,
+      "threshold": 0.11910134801312237,
+      "n": 253949,
+      "ties": 0,
+      "exceedances": 12698,
+      "actual": 0.05000216578919389,
+      "expected": 0.050000000000000044,
+      "difference": 2.165789193847578e-06
+    },
+    {
+      "q": 0.975,
+      "threshold": 0.1877219808658561,
+      "n": 253949,
+      "ties": 0,
+      "exceedances": 6349,
+      "actual": 0.025001082894596946,
+      "expected": 0.025000000000000022,
+      "difference": 1.082894596923789e-06
+    },
+    {
+      "q": 0.99,
+      "threshold": 0.25993162245711826,
+      "n": 253949,
+      "ties": 0,
+      "exceedances": 2540,
+      "actual": 0.01000200827725252,
+      "expected": 0.010000000000000009,
+      "difference": 2.0082772525104042e-06
+    },
+    {
+      "q": 0.995,
+      "threshold": 0.5386686411219669,
+      "n": 253949,
+      "ties": 0,
+      "exceedances": 1270,
+      "actual": 0.00500100413862626,
+      "expected": 0.0050000000000000044,
+      "difference": 1.0041386262552021e-06
+    },
+    {
+      "q": 0.999,
+      "threshold": 2.1426090008490926,
+      "n": 253949,
+      "ties": 0,
+      "exceedances": 254,
+      "actual": 0.001000200827725252,
+      "expected": 0.0010000000000000009,
+      "difference": 2.008277252510838e-07
+    }
+  ],
+  "component_diagnostics": [
+    {
+      "target": 0.8,
+      "k": 3,
+      "d": 6,
+      "rank": 6,
+      "retained": 0.8992802056187426,
+      "discarded": 0.10071979438125744,
+      "reached": true,
+      "spans_rank": false
+    },
+    {
+      "target": 0.9,
+      "k": 4,
+      "d": 6,
+      "rank": 6,
+      "retained": 0.9639622722867632,
+      "discarded": 0.03603772771323677,
+      "reached": true,
+      "spans_rank": false
+    },
+    {
+      "target": 0.95,
+      "k": 4,
+      "d": 6,
+      "rank": 6,
+      "retained": 0.9639622722867632,
+      "discarded": 0.03603772771323677,
+      "reached": true,
+      "spans_rank": false
+    },
+    {
+      "target": 0.99,
+      "k": 5,
+      "d": 6,
+      "rank": 6,
+      "retained": 0.9974087152590236,
+      "discarded": 0.002591284740976363,
+      "reached": true,
+      "spans_rank": false
+    }
+  ],
+  "budget": {
+    "model": "analog",
+    "n": 252126,
+    "target": 2184,
+    "achieved": 2184,
+    "shortfall": 0,
+    "rate": 0.008662335498917208,
+    "threshold": 0.25561824430739616,
+    "ties": 1
+  },
+  "persistence_seconds": 30,
+  "max_gap_seconds": 20,
+  "warning_horizon_hours": 24,
+  "invalid": "unscorable, break continuity and exposure",
+  "evaluation": {
+    "evaluation": "Conditional on documented-event coverage through assumed G",
+    "coverage_verified": false,
+    "partition_start": "2020-06-01 00:00:00",
+    "exclusive_B": "2020-07-11 00:00:00",
+    "assumed_G": "2020-07-10 23:59:56",
+    "last_prediction": "2020-07-09 23:59:50",
+    "exposure_cutoff": "2020-07-09 23:59:56",
+    "eligibility": "t + H < B and t + H <= G",
+    "matching": "earliest future event with positive eligible coverage within H",
+    "validation_rows": 262665
+  },
+  "upstream": {
+    "registry": "reports/baseline_feature_registry.csv",
+    "causality": "reports/final_temporal_causality_summary.csv",
+    "preparation": "current sensors only",
+    "selection": "fixed ordered sensors"
+  },
+  "ordered_schema": "reports/isolation_forest/analog/feature_schema.csv",
+  "environment": {
+    "python": "3.13.5",
+    "pandas": "2.2.3",
+    "numpy": "2.1.3",
+    "sklearn": "1.6.1",
+    "joblib": "1.4.2",
+    "scipy": "1.15.3",
+    "pyarrow": "19.0.0",
+    "matplotlib": "3.10.0",
+    "psutil": "7.2.2"
+  },
+  "artifact": "models/pca/pca_analog.joblib",
+  "artifact_sha256": "95ac2dec622bab01a8cbe79113c1f70f800114c9bf86f82a50d08c6ded1aeda2",
+  "artifact_bytes": 6043
+}
