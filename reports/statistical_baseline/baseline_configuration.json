@@ -16,5 +16,33 @@
     "max_gap_seconds": 20,
     "warning_horizon_hours": 24,
     "reference_selection": "Normal_training_observations",
-    "evaluation_split": "Validation"
+    "evaluation_split": "Validation",
+    "fit_environment": {
+        "python": "3.13.5",
+        "pandas": "2.2.3",
+        "numpy": "2.1.3",
+        "bottleneck": "1.4.2",
+        "use_bottleneck": true
+    },
+    "parameter_artifact": {
+        "path": "reports/statistical_baseline/baseline_parameters.csv",
+        "reference_count": 824754,
+        "ddof": 0,
+        "fit_dtype": "float32",
+        "variance": "Std ** 2"
+    },
+    "reference_rules": {
+        "source": "data/model_ready/train.parquet",
+        "all_sensors_finite": true,
+        "failure_label": 0,
+        "failure_within_24h": 0
+    },
+    "calibration_population": {
+        "source": "data/model_ready/validation.parquet",
+        "all_sensors_finite": true,
+        "failure_label": 0,
+        "failure_within_24h": 0,
+        "count": 253949,
+        "method": "empirical quantile (linear interpolation), strict exceedance"
+    }
 }
