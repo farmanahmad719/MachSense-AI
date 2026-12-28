@@ -1,0 +1,7 @@
+global_sensor,TP2,H1,DV_pressure,Reservoirs,Oil_temperature,Motor_current
+DV_pressure,19,29,1155,1,285,8
+H1,6372,189,368,18861,152,122
+Motor_current,0,64,0,9233,19153,20735
+Oil_temperature,5,8,96,40,86440,21227
+Reservoirs,0,18,78,49139,3812,1539
+TP2,197,10,9025,11337,2340,608

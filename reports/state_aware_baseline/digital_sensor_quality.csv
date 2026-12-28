@@ -1,0 +1,13 @@
+split,sensor,dtype,unexpected_dtype,missing,infinite,nonbinary,invalid_rows
+train,COMP,float32,False,0,0,0,0
+train,DV_eletric,float32,False,0,0,0,0
+train,Towers,float32,False,0,0,0,0
+train,MPG,float32,False,0,0,0,0
+train,LPS,float32,False,0,0,0,0
+train,Pressure_switch,float32,False,0,0,0,0
+validation,COMP,float32,False,0,0,0,0
+validation,DV_eletric,float32,False,0,0,0,0
+validation,Towers,float32,False,0,0,0,0
+validation,MPG,float32,False,0,0,0,0
+validation,LPS,float32,False,0,0,0,0
+validation,Pressure_switch,float32,False,0,0,0,0

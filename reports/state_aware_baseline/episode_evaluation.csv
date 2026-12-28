@@ -1,0 +1,3 @@
+alert_episode_id,Alert_start,Last_active_time,Segment_id,Continuity_block,Observations,Max_anomaly_score,Mean_anomaly_score,Dominant_sensor,State_counts,Fallback_rows,Duration_seconds,Horizon_end,Matched,Status
+1,2020-06-08 13:40:46,2020-06-08 13:41:35,205,9,6,12.349772810655391,12.020129769151643,Reservoirs,"{""010011"": 4, ""011011"": 2}",6,49,2020-06-09 13:40:46,False,Unmatched
+2,2020-07-08 17:57:19,2020-07-08 18:03:16,253,57,37,12.445475745696626,12.167592595202558,Reservoirs,"{""011011"": 19, ""010011"": 18}",37,357,2020-07-09 17:57:19,False,Unmatched

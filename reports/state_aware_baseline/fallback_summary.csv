@@ -1,0 +1,6 @@
+split,fallback_reason,scoring_status,rows
+train,none,scored,835314
+train,rare,scored,3207
+validation,none,scored,261152
+validation,rare,scored,1510
+validation,unseen_reference,scored,3

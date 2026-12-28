@@ -1,0 +1,16 @@
+{
+  "rows": 262665,
+  "rtol": 1e-12,
+  "atol": 1e-12,
+  "max_score_error": 0.0,
+  "max_z_error": 0.0,
+  "decision_changes": 0,
+  "dominant_sensor_changes": 0,
+  "state_is_supported_changes": 0,
+  "fallback_used_changes": 0,
+  "fallback_reason_changes": 0,
+  "fallback_sensor_count_changes": 0,
+  "scoring_status_changes": 0,
+  "state_reference_count_changes": 0,
+  "operating_state_changes": 0
+}

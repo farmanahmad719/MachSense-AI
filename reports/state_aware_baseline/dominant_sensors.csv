@@ -1,0 +1,3 @@
+split,TP2,H1,DV_pressure,Reservoirs,Oil_temperature,Motor_current
+train,7359,1021,27134,264900,253443,284664
+validation,6593,318,10722,88611,112182,44239
