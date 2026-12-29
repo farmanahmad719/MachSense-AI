@@ -1,0 +1,6 @@
+phase,cells,seconds,process_peak_bytes,tests,history
+1,"1,3,328-338 even",21.322414399997797,492802048,deferred to phase 5,verified
+2,340-348 even,15.782327599998098,539586560,deferred to phase 5,verified
+3,350-358 even,14.980157699999836,564498432,deferred to phase 5,verified
+4,"360,362",0.25654969999959576,564498432,deferred to phase 5,verified
+5,"364,366",2.1101073999998334,564498432,146 passed,verified

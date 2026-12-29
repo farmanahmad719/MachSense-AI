@@ -1,0 +1,9 @@
+model,technical,detected,strengths,weaknesses,rationale,role,evidence,lead_seconds,available_unmatched,common_unmatched,capped_common_unmatched,exposure_days,rows_per_second
+Global,pass within replay scope,True,signed sensor attribution,late warning,longest active match and simplest reference,reference,one reused validation event,551,49,41,41,30.700914351851853,3413724.4892188036
+State,pass within replay scope,False,low workload,support fallback and ties,measure conditioning and masking,scientific comparator,one reused validation event,NA,2,1,1,30.700914351851853,1171260.3702671537
+IF-A,pass within replay scope,False,raw nonlinear baseline,costly and weak ranking,isolate raw representation,scientific comparator,one reused validation event,NA,26,16,16,30.700914351851853,170835.45565690112
+IF-B,pass within replay scope,False,switch context,large ties,measure binary input effects,scientific comparator,one reused validation event,NA,22,12,12,30.700914351851853,183003.99539491246
+IF-C,pass within replay scope,True,earliest observed warning,high workload and limited attribution,challenge warning lead,challenger,one reused validation event,46338,108,108,86,30.490648148148146,163976.42838867145
+PCA-A,pass within replay scope,False,best available ROC area,weak warning evidence,check ranking versus activation,scientific comparator,one reused validation event,NA,27,11,11,30.700914351851853,1623673.283378718
+PCA-B,pass within replay scope,False,few episodes,binary score plateau,compare digital reconstruction,scientific comparator,one reused validation event,NA,6,6,6,30.700914351851853,914683.84681238967
+PCA-C,pass within replay scope,True,residual attribution,two singleton matches,challenge temporal reconstruction,challenger,one reused validation event,31933,46,46,45,30.490648148148146,645285.79813641927

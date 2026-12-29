@@ -1,0 +1,2 @@
+# Preserve the exact bytes covered by the comparison manifest.
+reports/model_comparison/** -text

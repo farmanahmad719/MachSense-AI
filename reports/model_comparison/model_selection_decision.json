@@ -1,0 +1,27 @@
+{
+  "challengers": [
+    "IF-C",
+    "PCA-C"
+  ],
+  "eligible": [
+    "Global",
+    "IF-C",
+    "PCA-C"
+  ],
+  "production_ready": false,
+  "reference": [
+    "Global"
+  ],
+  "roles": {
+    "Global": "reference",
+    "IF-A": "scientific comparator",
+    "IF-B": "scientific comparator",
+    "IF-C": "challenger",
+    "PCA-A": "scientific comparator",
+    "PCA-B": "scientific comparator",
+    "PCA-C": "challenger",
+    "State": "scientific comparator"
+  },
+  "status": "PENDING_HUMAN_APPROVAL",
+  "winner": null
+}

@@ -1,0 +1,6 @@
+suite,passed,failures,errors
+evaluation,12,0,0
+state_aware,26,0,0
+isolation_forest,27,0,0
+pca_detector,45,0,0
+model_comparison,36,0,0

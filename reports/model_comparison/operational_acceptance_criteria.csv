@@ -1,0 +1,19 @@
+gate,criterion,metric,rationale,stakeholder,evidence,verification,result
+technical,integrity,SHA-256,Reproducible comparison,engineering review,phase checks,mandatory,pass
+technical,replay,counts and tolerance,Reproducible comparison,engineering review,phase checks,mandatory,pass
+technical,schema,ordered hashes,Reproducible comparison,engineering review,phase checks,mandatory,pass
+technical,alignment,"timestamp, segment, labels",Reproducible comparison,engineering review,phase checks,mandatory,pass
+technical,leakage,projected inputs,Reproducible comparison,engineering review,phase checks,mandatory,pass
+technical,direction,strict upper tail,Reproducible comparison,engineering review,phase checks,mandatory,pass
+technical,serialization,trusted reload,Reproducible comparison,engineering review,phase checks,mandatory,pass
+technical,tests,all five suites,Reproducible comparison,engineering review,five suites,mandatory,pass
+industrial,missed failure,event recall,bound failure risk,safety lead approval and limits,one event,unverified,not assessable
+industrial,warning,actionable lead s,allow intervention,maintenance planner approval and limits,duration bands only,unverified,not assessable
+industrial,workload,unmatched/day,staff capacity,operators approval and limits,conditional rates,unverified,not assessable
+industrial,availability,monitored fraction,avoid blind periods,operations approval and limits,relative exposure only,unverified,not assessable
+industrial,latency,end-to-end p99 s,meet response time,platform team approval and limits,batch timings only,unverified,not assessable
+industrial,ground truth,verified coverage,interpret unmatched,log custodian approval and limits,G assumed,unverified,not assessable
+industrial,independence,distinct failures,check transfer,reliability team approval and limits,one reused event,unverified,not assessable
+industrial,streaming,feature and decision parity,avoid deployment skew,platform team approval and limits,offline only,unverified,not assessable
+industrial,safety,approved hazard review,safe response,safety board approval and limits,absent,unverified,not assessable
+research,warning evidence,F3 activation,retain plausible warnings,human selection,decision matrix with trade-offs,provisional,not assessable

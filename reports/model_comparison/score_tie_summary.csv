@@ -1,0 +1,9 @@
+model,scenario,distinct,repeated_rows,largest,ties,near_only
+Global,primary_full_normal,4052,252471,23901,29,0
+State,primary_full_normal,7924,249948,14814,3711,0
+IF-A,primary_full_normal,217536,47123,18515,0,0
+IF-B,primary_full_normal,214818,51491,14804,3711,0
+IF-C,primary_full_normal,229150,23094,18270,0,0
+PCA-A,primary_full_normal,229562,25734,18515,0,0
+PCA-B,primary_full_normal,229564,25734,14804,3711,0
+PCA-C,primary_full_normal,230127,22012,14951,14951,3149

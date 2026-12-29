@@ -1,0 +1,41 @@
+frontier,scenario,model,directions,status,dominators
+operations,primary_common,Global,"{""Detected_failure_events"": 1, ""Unmatched_episodes_per_monitored_day"": -1}",frontier,
+operations,primary_common,State,"{""Detected_failure_events"": 1, ""Unmatched_episodes_per_monitored_day"": -1}",frontier,
+operations,primary_common,IF-A,"{""Detected_failure_events"": 1, ""Unmatched_episodes_per_monitored_day"": -1}",dominated,"State,IF-B,PCA-A,PCA-B"
+operations,primary_common,IF-B,"{""Detected_failure_events"": 1, ""Unmatched_episodes_per_monitored_day"": -1}",dominated,"State,PCA-A,PCA-B"
+operations,primary_common,IF-C,"{""Detected_failure_events"": 1, ""Unmatched_episodes_per_monitored_day"": -1}",dominated,"Global,PCA-C"
+operations,primary_common,PCA-A,"{""Detected_failure_events"": 1, ""Unmatched_episodes_per_monitored_day"": -1}",dominated,"State,PCA-B"
+operations,primary_common,PCA-B,"{""Detected_failure_events"": 1, ""Unmatched_episodes_per_monitored_day"": -1}",dominated,State
+operations,primary_common,PCA-C,"{""Detected_failure_events"": 1, ""Unmatched_episodes_per_monitored_day"": -1}",dominated,Global
+cost,primary_common,Global,"{""Detected_failure_events"": 1, ""Unmatched_episodes_per_monitored_day"": -1, ""rows_per_second"": 1, ""artifact_bytes"": -1}",frontier,
+cost,primary_common,State,"{""Detected_failure_events"": 1, ""Unmatched_episodes_per_monitored_day"": -1, ""rows_per_second"": 1, ""artifact_bytes"": -1}",frontier,
+cost,primary_common,IF-A,"{""Detected_failure_events"": 1, ""Unmatched_episodes_per_monitored_day"": -1, ""rows_per_second"": 1, ""artifact_bytes"": -1}",dominated,"State,IF-B,PCA-A,PCA-B"
+cost,primary_common,IF-B,"{""Detected_failure_events"": 1, ""Unmatched_episodes_per_monitored_day"": -1, ""rows_per_second"": 1, ""artifact_bytes"": -1}",dominated,"State,PCA-A,PCA-B"
+cost,primary_common,IF-C,"{""Detected_failure_events"": 1, ""Unmatched_episodes_per_monitored_day"": -1, ""rows_per_second"": 1, ""artifact_bytes"": -1}",dominated,"Global,PCA-C"
+cost,primary_common,PCA-A,"{""Detected_failure_events"": 1, ""Unmatched_episodes_per_monitored_day"": -1, ""rows_per_second"": 1, ""artifact_bytes"": -1}",frontier,
+cost,primary_common,PCA-B,"{""Detected_failure_events"": 1, ""Unmatched_episodes_per_monitored_day"": -1, ""rows_per_second"": 1, ""artifact_bytes"": -1}",frontier,
+cost,primary_common,PCA-C,"{""Detected_failure_events"": 1, ""Unmatched_episodes_per_monitored_day"": -1, ""rows_per_second"": 1, ""artifact_bytes"": -1}",dominated,Global
+cap,budget_common,Global,"{""Detected_failure_events"": 1, ""Unmatched_episodes_per_monitored_day"": -1}",frontier,
+cap,budget_common,State,"{""Detected_failure_events"": 1, ""Unmatched_episodes_per_monitored_day"": -1}",frontier,
+cap,budget_common,IF-A,"{""Detected_failure_events"": 1, ""Unmatched_episodes_per_monitored_day"": -1}",dominated,"State,IF-B,PCA-A,PCA-B"
+cap,budget_common,IF-B,"{""Detected_failure_events"": 1, ""Unmatched_episodes_per_monitored_day"": -1}",dominated,"State,PCA-A,PCA-B"
+cap,budget_common,IF-C,"{""Detected_failure_events"": 1, ""Unmatched_episodes_per_monitored_day"": -1}",dominated,"Global,PCA-C"
+cap,budget_common,PCA-A,"{""Detected_failure_events"": 1, ""Unmatched_episodes_per_monitored_day"": -1}",dominated,"State,PCA-B"
+cap,budget_common,PCA-B,"{""Detected_failure_events"": 1, ""Unmatched_episodes_per_monitored_day"": -1}",dominated,State
+cap,budget_common,PCA-C,"{""Detected_failure_events"": 1, ""Unmatched_episodes_per_monitored_day"": -1}",dominated,Global
+detected,primary_common,Global,"{""Detected_failure_events"": 1, ""Unmatched_episodes_per_monitored_day"": -1, ""lead_seconds"": 1}",frontier,
+detected,primary_common,State,"{""Detected_failure_events"": 1, ""Unmatched_episodes_per_monitored_day"": -1, ""lead_seconds"": 1}",unassessable,
+detected,primary_common,IF-A,"{""Detected_failure_events"": 1, ""Unmatched_episodes_per_monitored_day"": -1, ""lead_seconds"": 1}",unassessable,
+detected,primary_common,IF-B,"{""Detected_failure_events"": 1, ""Unmatched_episodes_per_monitored_day"": -1, ""lead_seconds"": 1}",unassessable,
+detected,primary_common,IF-C,"{""Detected_failure_events"": 1, ""Unmatched_episodes_per_monitored_day"": -1, ""lead_seconds"": 1}",frontier,
+detected,primary_common,PCA-A,"{""Detected_failure_events"": 1, ""Unmatched_episodes_per_monitored_day"": -1, ""lead_seconds"": 1}",unassessable,
+detected,primary_common,PCA-B,"{""Detected_failure_events"": 1, ""Unmatched_episodes_per_monitored_day"": -1, ""lead_seconds"": 1}",unassessable,
+detected,primary_common,PCA-C,"{""Detected_failure_events"": 1, ""Unmatched_episodes_per_monitored_day"": -1, ""lead_seconds"": 1}",frontier,
+ranking,primary_common,Global,"{""Detected_failure_events"": 1, ""Unmatched_episodes_per_monitored_day"": -1, ""average_precision"": 1}",frontier,
+ranking,primary_common,State,"{""Detected_failure_events"": 1, ""Unmatched_episodes_per_monitored_day"": -1, ""average_precision"": 1}",frontier,
+ranking,primary_common,IF-A,"{""Detected_failure_events"": 1, ""Unmatched_episodes_per_monitored_day"": -1, ""average_precision"": 1}",dominated,"State,PCA-A,PCA-B"
+ranking,primary_common,IF-B,"{""Detected_failure_events"": 1, ""Unmatched_episodes_per_monitored_day"": -1, ""average_precision"": 1}",dominated,"State,PCA-A,PCA-B"
+ranking,primary_common,IF-C,"{""Detected_failure_events"": 1, ""Unmatched_episodes_per_monitored_day"": -1, ""average_precision"": 1}",frontier,
+ranking,primary_common,PCA-A,"{""Detected_failure_events"": 1, ""Unmatched_episodes_per_monitored_day"": -1, ""average_precision"": 1}",frontier,
+ranking,primary_common,PCA-B,"{""Detected_failure_events"": 1, ""Unmatched_episodes_per_monitored_day"": -1, ""average_precision"": 1}",frontier,
+ranking,primary_common,PCA-C,"{""Detected_failure_events"": 1, ""Unmatched_episodes_per_monitored_day"": -1, ""average_precision"": 1}",dominated,Global
