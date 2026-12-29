@@ -1,0 +1,27 @@
+{
+  "models": [
+    {
+      "explanation": "available",
+      "features": 6,
+      "model": "Global",
+      "schema": "a2b9559e60ef0b675f90bb56cd01cff75d2ee661dbee9e3bc203901a246e27f8",
+      "version": "sha256:44b0f2a922fa9e10414608a865c4f7571e1e23865906d5d53721814679ba9f13"
+    },
+    {
+      "explanation": "unavailable",
+      "features": 30,
+      "model": "IF-C",
+      "schema": "f9d3a44820be40053fc4a85b6b96409268e55a3c2111263dbbc4d033c9d50ba0",
+      "version": "sha256:dae4d324420ec09c8e6e1ae3ebb77f211d7a91a972223d4b3f0fa55f89821263"
+    },
+    {
+      "explanation": "available",
+      "features": 30,
+      "model": "PCA-C",
+      "schema": "f9d3a44820be40053fc4a85b6b96409268e55a3c2111263dbbc4d033c9d50ba0",
+      "version": "sha256:1db4914557eb5fbcab0805828cca0e781d20f7b9bd95505d42e2d5ed8b9dbfd6"
+    }
+  ],
+  "sha256": "399991ee311bdf0d159506f330c33dbdb056e1e7334193f7663105eae763ed0f",
+  "verified": true
+}

@@ -1,0 +1,4 @@
+model,rows,valid,max_error,mae,mask_equal,decision_changes
+Global,262665,262665,0,0,True,0
+IF-C,262665,260842,0,0,True,0
+PCA-C,262665,260842,0,0,True,0

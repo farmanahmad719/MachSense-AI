@@ -1,0 +1,10 @@
+{
+  "evidence": "Step 15 aggregate evidence, one partial event, no five-minute matched activity",
+  "production_ready": false,
+  "research_inference_available": true,
+  "roles": [
+    "Global reference",
+    "IF-C and PCA-C challengers"
+  ],
+  "winner": null
+}

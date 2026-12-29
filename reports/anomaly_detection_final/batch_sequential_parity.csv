@@ -1,0 +1,7 @@
+model,fixture,chunk,episodes,active,alert_changes,rows,valid,max_error,mae,mask_equal,decision_changes
+Global,synthetic,1,4,6,0,20,18,0,0,True,0
+Global,validation,1,0,0,0,64,64,0,0,True,0
+IF-C,synthetic,1,4,6,0,20,18,0,0,True,0
+IF-C,validation,1,0,0,0,64,33,0,0,True,0
+PCA-C,synthetic,1,4,6,0,20,18,0,0,True,0
+PCA-C,validation,1,0,0,0,64,33,0,0,True,0

@@ -1,0 +1,14 @@
+{
+  "candidates": [
+    "Global",
+    "IF-C",
+    "PCA-C"
+  ],
+  "commit": "ea12006dc813bc1a4554bc967d95cedbb214b440",
+  "inventory": "artifact_inventory.json",
+  "limitations": "Historical EDA and sparse failures. Trusted local files required.",
+  "prohibited": "Held-out observation access, fitting, calibration, changes to historical evidence, selection, deployment",
+  "protocol": "3d393f73ebd0c0bda7cbe3b601ab5c255514aba2f597036f9fe20698c5528c95",
+  "scope": "Immutable references, synthetic and projected validation checks only",
+  "status": "## feature/state-aware-anomaly-detection...origin/feature/state-aware-anomaly-detection [ahead 3]\n M CODEX_STEP_14_COMPLETE_REPORT.md\n?? CODEX_AUDIT.md\n?? CODEX_STEP_10_14_REPORT.md\n?? CODEX_STEP_10_15_REPORT.md\n?? CODEX_STEP_11_COMPLETE_REPORT.md\n?? CODEX_STEP_12_COMPLETE_REPORT.md\n?? CODEX_STEP_13_COMPLETE_REPORT.md\n?? CODEX_STEP_14_INTERVIEW_PREP.md\n?? CODEX_STEP_14_PREFLIGHT_REPORT.md\n?? scripts/\n"
+}

@@ -1,0 +1,28 @@
+stage,item,status,evidence
+Research,Artifact integrity,Verified,frozen_artifact_verification.csv and automated_test_summary.csv
+Research,Automated testing,Verified,frozen_artifact_verification.csv and automated_test_summary.csv
+Research,Reproducibility,Partially verified,"Validation replay, prior EDA and one partial F4 event"
+Research,Historical leakage limitations,Partially verified,"Validation replay, prior EDA and one partial F4 event"
+Research,Warning reliability,Partially verified,"Validation replay, prior EDA and one partial F4 event"
+Research,Held-out replay,Pending authorization,HELDOUT_REPLAY_PENDING_AUTHORIZATION
+Inference,Model loading,Verified,error_handling_verification.csv and chunked_alert_parity.csv
+Inference,Input validation,Verified,error_handling_verification.csv and chunked_alert_parity.csv
+Inference,Batch inference,Verified,error_handling_verification.csv and chunked_alert_parity.csv
+Inference,Single-observation inference,Verified,error_handling_verification.csv and chunked_alert_parity.csv
+Inference,Alert-state parity,Verified,error_handling_verification.csv and chunked_alert_parity.csv
+Inference,Explanations,Partially verified,Global and PCA available. IF-C unavailable
+Integration,Streaming feature parity,Not verified,Outside model-ready serial inference
+Integration,API integration,Not verified,Outside model-ready serial inference
+Integration,Database integration,Not verified,Outside model-ready serial inference
+Integration,Concurrency,Not verified,Outside model-ready serial inference
+Integration,Load testing,Not verified,Outside model-ready serial inference
+Deployment,Independent failure evidence,Not verified,No approved deployment evidence
+Deployment,Maintenance-log completeness,Not verified,No approved deployment evidence
+Deployment,Workload acceptance,Not verified,No approved deployment evidence
+Deployment,Authentication,Not verified,No approved deployment evidence
+Deployment,Authorization,Not verified,No approved deployment evidence
+Deployment,Monitoring,Not verified,No approved deployment evidence
+Deployment,Incident handling,Not verified,No approved deployment evidence
+Deployment,Rollback,Not verified,No approved deployment evidence
+Deployment,Operator approval,Not verified,No approved deployment evidence
+Deployment,Industrial safety,Not verified,No approved deployment evidence

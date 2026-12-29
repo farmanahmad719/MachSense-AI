@@ -1,0 +1,24 @@
+{
+  "audit": {
+    "first_read": "2026-12-29T04:06:53.403783+00:00",
+    "issue": "Initial validation_test_comparison.csv used validation point coverage within common rows versus test coverage over all inputs in six common coverage rows.",
+    "metadata": "Before observation reads, PyArrow schema-only checks confirmed ns timestamps and required field names on both test paths after phase 1. Access CSV records projections returning data.",
+    "remedy": "Use aligned_validation_test_comparison.csv. Both denominators are total input rows. Original preserved. No effect on inference, populations or evaluation.",
+    "utc": "2026-12-29T04:10:30.347636+00:00"
+  },
+  "change_pp": -0.06687370758290401,
+  "fractions": [
+    0.9930596006319837,
+    0.9923908635561547
+  ],
+  "other_rows_unchanged": true,
+  "test": [
+    362179,
+    364956
+  ],
+  "validation": [
+    260842,
+    262665
+  ],
+  "verified_rows": 6
+}

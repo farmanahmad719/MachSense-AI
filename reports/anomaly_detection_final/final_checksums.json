@@ -1,0 +1,21 @@
+{
+  "files": {
+    "CODEX_STEP_16_COMPLETE_REPORT.md": "339b07a12b91a71787dffe20064347dd9458d0890da8ac6d0f2c680ab03a9c87",
+    "CODEX_STEP_16_INTERVIEW_PREP.md": "42c5830d2e2f67d2c5c142edc2ad1b3cefd0d21c4e7d3a30d2194db081e66fc2",
+    "configs/anomaly_inference_registry.json": "399991ee311bdf0d159506f330c33dbdb056e1e7334193f7663105eae763ed0f",
+    "docs/anomaly_detection_architecture.md": "bbf8649ce21b32f1e1642c479e7c3a1d424639ac94d81fa03b95acd87147bb05",
+    "docs/anomaly_inference_contract.md": "0569670fd1982e0f68cecf8acbd4d080a7a78a95fd97ab3b27b755bd394d2101",
+    "docs/anomaly_model_card.md": "b605311b328e548ff1c8559503d42610180e401d84bb3f348a258e8340d8058e",
+    "docs/anomaly_reproduction_guide.md": "27eafe400240d11e408a6bb1fad1838f6e3e7f45fbb7e2f99d91bd90e804e81e",
+    "examples/anomaly_inference_example.py": "7ade97745dc0a1319bc0f2a706bb17d6b912be1025777e9979a4680e52fa818d",
+    "notebooks/05_anomaly_detection.ipynb": "89d120813989870206ea0c61eca0269aa1111ab0ca21cef0471436d2a04b2bbe",
+    "scripts/anomaly_audit.py": "c5ab2882f60ef4e8e9ee4a982666e554ed90ba8cafffbaba314a0c5649ece922",
+    "scripts/anomaly_figures.py": "d9efbf11e8177620a29b0b15b7078ed2f37a51257b2d587624a74699a176a073",
+    "src/anomaly_alerts.py": "77b1e4a6e65cea77d11c960da5c5004963b0af450b5f3a6771382ef054c1849f",
+    "src/anomaly_inference.py": "13fb47ca0d9e971f35a4976ff8b53110e0232cb34ea3587df67267fc46109e81",
+    "src/anomaly_registry.py": "d79d60d4c5d791390c995d3e4357c371e35290fc1309435ef92ce76d0b5ad509",
+    "src/anomaly_validation.py": "257523bdfb6fa55a202aab6bcf11ec39e8336c166d673f0a0e3cbf7d04516e78",
+    "tests/test_anomaly_inference.py": "be1af4c75c3070543adb8501b8408fce592a82629ad750fd9c2627c5ea41314f"
+  },
+  "manifest": "e234f30705ad6562726740e156c365fa06b77c4530dfaf3b452718d1d1c90a86"
+}

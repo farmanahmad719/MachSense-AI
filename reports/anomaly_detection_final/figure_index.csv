@@ -1,0 +1,19 @@
+file,title,source,interpretation
+Global.png,Global  |  Restored score compared with original,Validation • every 80th finite score • primary available,All finite scores agree exactly in the full replay. Display points overlap.
+IF-C.png,IF-C  |  Restored score compared with original,Validation • every 80th finite score • primary available,All finite scores agree exactly in the full replay. Display points overlap.
+PCA-C.png,PCA-C  |  Restored score compared with original,Validation • every 80th finite score • primary available,All finite scores agree exactly in the full replay. Display points overlap.
+errors.png,Absolute score error,Full validation • primary and diagnostic share the same scores,Every error is zero. Both the maximum and mean are zero for each detector.
+single.png,Single-row replay,Synthetic and validation fixtures • active flags and decisions,All rows agree. Bounded fixtures do not establish live feature parity.
+chunks.png,All chunk sizes,Synthetic and validation fixtures • active flags and decisions,All rows agree. Bounded fixtures do not establish live feature parity.
+timeline.png,Qualification and interruption,Synthetic Global • primary • the same transitions occurred for IF-C and PCA-C,30 s qualifies. Missing rows at 50 and 170 s interrupt activity. Segment changes at 130 s.
+gap.png,Continuity across a recording gap,Synthetic Global • primary • constant score above cutoff,A 21-second gap resets an active run. The first new sample starts at zero.
+size.png,Registered file sizes,Original local files • immutable references,The forest is the largest. File size does not measure process memory.
+fresh_load.png,Fresh engine construction,"Validation inputs • warm process • one machine • median, excludes streaming",Includes verification and deserialization. OS caches may be warm.
+one.png,One model-ready observation,"Validation inputs • warm process • one machine • median, excludes streaming",IF-C has the highest median latency. Transport is excluded.
+throughput.png,"Throughput for 2,048 rows","Validation inputs • warm process • one machine • median, excludes streaming",Global leads in this workload. Scoring includes output records.
+scaling.png,Batch size and throughput,"Validation inputs • warm process • one machine • median, excludes streaming",Larger batches amortize request overhead. Legend gives rows per call.
+roc_auc.png,ROC area,Saved Step 15 comparison • primary available • one eligible event per period,All three ranking areas rose. Points overlap in time.
+average_precision.png,Average precision,Saved Step 15 comparison • primary available • one eligible event per period,PCA-C has the highest recorded F4 AP. Event evidence is sparse.
+lead_seconds.png,First matched lead,Saved Step 15 comparison • primary available • one eligible event per period,IF-C activated earliest in each period. Lead does not measure duration.
+Unmatched_episodes_per_monitored_day.png,Review workload,Saved Step 15 comparison • primary available • one eligible event per period,Global has the lowest F4 burden. Unmatched alerts need review.
+duration.png,Longest matched activity,Saved Step 14 and 15 summaries • primary available • F3 and F4,IF-C peaked at 30 seconds on F4. No F4 match sustained five minutes.

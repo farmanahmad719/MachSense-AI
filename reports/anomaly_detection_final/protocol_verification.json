@@ -1,0 +1,12 @@
+{
+  "canonical": true,
+  "digest": "3d393f73ebd0c0bda7cbe3b601ab5c255514aba2f597036f9fe20698c5528c95",
+  "helpers": {
+    "135": "0ef1bfc4a2486a03401999ef55ea710cce3584889cd3e6191f1d5d1b30e2a174",
+    "165": "c91ab9e2f14af7bf24e3ae492f1d0f0cfde00f471d4460e3509125ed9be4ba0a",
+    "178": "9f5deb5813b4d817fd8215f789eb074164a0975648bdbb1dceb8a151c7d4332c",
+    "248": "9d46ef81b5b20ce40ac2d904ed386aa11c04ce7919023f8addf9c492e3798dd1",
+    "280": "fe5c437e68bd049284560c6e62a33f44c8fe865c0aed99368f7b20a2fee08cc4"
+  },
+  "markdown": true
+}

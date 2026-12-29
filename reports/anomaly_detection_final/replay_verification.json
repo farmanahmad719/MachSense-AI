@@ -1,0 +1,83 @@
+{
+  "heldout": "HELDOUT_REPLAY_PENDING_AUTHORIZATION",
+  "mask_and_primary_digest_match": true,
+  "saved_decisions": [
+    {
+      "decision_sha256": "2085e6d1180df305c932357ab92916b21b1436a0a5703a207cbea0ba08a9bec7",
+      "model": "Global",
+      "scenario": "primary_full"
+    },
+    {
+      "decision_sha256": "776758bf8334345922e4ab866621da84f286f336b38d74092d4eff4d61eb2b8a",
+      "model": "IF-C",
+      "scenario": "primary_full"
+    },
+    {
+      "decision_sha256": "0e89c0eecaba14eb6eb1f134e1297d7f46000527ea04e7f955597f3b70924820",
+      "model": "PCA-C",
+      "scenario": "primary_full"
+    },
+    {
+      "decision_sha256": "2c896ffd29ab59090745e9e34f5a618a95a8b8a4e69123da9e2095c4dafbed4a",
+      "model": "Global",
+      "scenario": "primary_common"
+    },
+    {
+      "decision_sha256": "776758bf8334345922e4ab866621da84f286f336b38d74092d4eff4d61eb2b8a",
+      "model": "IF-C",
+      "scenario": "primary_common"
+    },
+    {
+      "decision_sha256": "0e89c0eecaba14eb6eb1f134e1297d7f46000527ea04e7f955597f3b70924820",
+      "model": "PCA-C",
+      "scenario": "primary_common"
+    },
+    {
+      "decision_sha256": "2c896ffd29ab59090745e9e34f5a618a95a8b8a4e69123da9e2095c4dafbed4a",
+      "model": "Global",
+      "scenario": "budget_common"
+    },
+    {
+      "decision_sha256": "7b20bd78a40eca6e512f958e142380e3e8bf20968b8b7fe20d67aeee8136e939",
+      "model": "IF-C",
+      "scenario": "budget_common"
+    },
+    {
+      "decision_sha256": "7fbcfe960e68cade36d5df28d553b555ff681cd50e4c845c30459632487942b5",
+      "model": "PCA-C",
+      "scenario": "budget_common"
+    },
+    {
+      "decision_sha256": "2085e6d1180df305c932357ab92916b21b1436a0a5703a207cbea0ba08a9bec7",
+      "model": "Global",
+      "scenario": "budget_full"
+    },
+    {
+      "decision_sha256": "7b20bd78a40eca6e512f958e142380e3e8bf20968b8b7fe20d67aeee8136e939",
+      "model": "IF-C",
+      "scenario": "budget_full"
+    },
+    {
+      "decision_sha256": "7fbcfe960e68cade36d5df28d553b555ff681cd50e4c845c30459632487942b5",
+      "model": "PCA-C",
+      "scenario": "budget_full"
+    }
+  ],
+  "saved_scores": [
+    {
+      "model": "Global",
+      "score_sha256": "a582111dc55b3c7777f4845a9c21ab3052ab6d10c70ffefa0b5105f05585a2f6"
+    },
+    {
+      "model": "IF-C",
+      "score_sha256": "610c4b35e8f960b7d67c8cb3df1d1dc559765f03e5c0c7d2b1cf9ae52f54fe46"
+    },
+    {
+      "model": "PCA-C",
+      "score_sha256": "69f43260fd44e42999574c06ab1e6967fe3d6550b48fa61b333eec8edb9ad34e"
+    }
+  ],
+  "source": "Step 15 replay(reason) inspected only",
+  "validation": "data/model_ready/validation.parquet",
+  "validation_rows": 262665
+}

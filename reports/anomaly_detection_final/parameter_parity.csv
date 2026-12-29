@@ -1,0 +1,4 @@
+model,exact,source,artifact
+Global,True,reports\statistical_baseline\baseline_parameters.csv,44b0f2a922fa9e10414608a865c4f7571e1e23865906d5d53721814679ba9f13
+IF-C,True,models\isolation_forest\isolation_forest_temporal.joblib,dae4d324420ec09c8e6e1ae3ebb77f211d7a91a972223d4b3f0fa55f89821263
+PCA-C,True,models\pca\pca_temporal.joblib,1db4914557eb5fbcab0805828cca0e781d20f7b9bd95505d42e2d5ed8b9dbfd6
