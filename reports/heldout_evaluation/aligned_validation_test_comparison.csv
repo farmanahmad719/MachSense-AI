@@ -1,0 +1,469 @@
+model,scenario,metric,validation,test,change,change_unit,relative_pct
+Global,budget_common,Detected_failure_events,1,1,0,native,0
+Global,budget_common,Eligible_failure_events,1,1,0,native,0
+Global,budget_common,Episode_precision_pct,2.3809523809523809,39.130434782608695,36.749482401656316,percentage points,1543.4782608695652
+Global,budget_common,Evaluable_monitored_days,30.490648148148146,41.651921296296294,11.161273148148148,native,36.605562118318005
+Global,budget_common,Evaluable_monitored_seconds,2634392,3598726,964334,native,36.605562118318005
+Global,budget_common,Event_recall_pct,100,100,0,percentage points,0
+Global,budget_common,Matched_episodes,1,9,8,native,800
+Global,budget_common,Mean_lead_time_minutes,9.1833333333333336,67.38333333333334,58.200000000000003,native,633.75680580762253
+Global,budget_common,Missed_failure_events,0,0,0,native,NA
+Global,budget_common,Monitoring_coverage_pct,99.315114197271384,99.243578942433516,-0.071535254837868933,percentage points,-0.072028568275899249
+Global,budget_common,Partial_coverage_events,1,1,0,native,0
+Global,budget_common,Total_alert_episodes,42,23,-19,native,-45.238095238095241
+Global,budget_common,Total_failure_events,1,1,0,native,0
+Global,budget_common,Unevaluable_episodes,0,0,0,native,NA
+Global,budget_common,Unmatched_episodes,41,14,-27,native,-65.853658536585371
+Global,budget_common,Unmatched_episodes_per_monitored_day,1.3446745966431723,0.33611894876131165,-1.0085556478818607,native,-75.003696091203437
+Global,budget_common,Zero_coverage_events,0,0,0,native,NA
+Global,budget_common,average_precision,0.027504683410566923,0.059497238388988904,0.031992554978421982,native,116.31675413551889
+Global,budget_common,balanced_accuracy,0.49974180150249181,0.51280387202453914,0.013062070522047331,native,2.6137638442042959
+Global,budget_common,coverage,0.99305960063198373,0.99239086355615469,-0.066873707582904007,percentage points,-0.067341081582963938
+Global,budget_common,episodes,42,23,-19,native,-45.238095238095241
+Global,budget_common,f1,0.012943213927627381,0.046234335077260005,0.033291121149632626,native,257.2090775581828
+Global,budget_common,fn,8645,5964,-2681,native,-31.012145748987852
+Global,budget_common,fp,2184,1875,-309,native,-14.148351648351648
+Global,budget_common,lead_seconds,551,4043,3492,native,633.75680580762253
+Global,budget_common,normal_exceedance,0.0086623354989172081,0.0052664840952180323,-0.33958514036991755,percentage points,-39.202492262319524
+Global,budget_common,persistent,1440,1006,-434,native,-30.138888888888886
+Global,budget_common,precision,0.03148558758314856,0.092009685230024216,6.0524097646875656,percentage points,192.22794393479521
+Global,budget_common,prevalence,0.033414864170647367,0.016991598077193873,-1.6423266093453495,percentage points,-49.149582082934785
+Global,budget_common,raw,2255,2065,-190,native,-8.4257206208425721
+Global,budget_common,recall,0.0081459385039008726,0.030874228144296391,2.2728289640395518,percentage points,279.01376409251736
+Global,budget_common,roc_auc,0.40637024009866907,0.84480397759384007,0.43843373749517101,native,107.89021789310083
+Global,budget_common,rows,260842,362179,101337,native,38.849955145260353
+Global,budget_common,specificity,0.99133766450108274,0.99473351590478198,0.3395851403699246,percentage points,0.34255244457077089
+Global,budget_common,suppressed,815,1059,244,native,29.938650306748464
+Global,budget_common,suppression_pct,36.14190687361419,51.28329297820823,15.141386104594041,percentage points,41.894264620686585
+Global,budget_common,tn,249942,354150,104208,native,41.692872746477185
+Global,budget_common,tp,71,190,119,native,167.6056338028169
+Global,budget_common,warning_pct,99.993055555555557,70.600694444444443,-29.392361111111114,percentage points,-29.394402389054797
+IF-C,budget_common,Detected_failure_events,1,1,0,native,0
+IF-C,budget_common,Eligible_failure_events,1,1,0,native,0
+IF-C,budget_common,Episode_precision_pct,6.5217391304347823,32.8125,26.290760869565219,percentage points,403.125
+IF-C,budget_common,Evaluable_monitored_days,30.490648148148146,41.651921296296294,11.161273148148148,native,36.605562118318005
+IF-C,budget_common,Evaluable_monitored_seconds,2634392,3598726,964334,native,36.605562118318005
+IF-C,budget_common,Event_recall_pct,100,100,0,percentage points,0
+IF-C,budget_common,Matched_episodes,6,42,36,native,600
+IF-C,budget_common,Mean_lead_time_minutes,772.29999999999995,777.2166666666667,4.9166666666667425,native,0.63662652682464616
+IF-C,budget_common,Missed_failure_events,0,0,0,native,NA
+IF-C,budget_common,Monitoring_coverage_pct,99.315114197271384,99.243578942433516,-0.071535254837868933,percentage points,-0.072028568275899249
+IF-C,budget_common,Partial_coverage_events,1,1,0,native,0
+IF-C,budget_common,Total_alert_episodes,92,128,36,native,39.130434782608695
+IF-C,budget_common,Total_failure_events,1,1,0,native,0
+IF-C,budget_common,Unevaluable_episodes,0,0,0,native,NA
+IF-C,budget_common,Unmatched_episodes,86,86,0,native,0
+IF-C,budget_common,Unmatched_episodes_per_monitored_day,2.8205369588125078,2.0647306852480574,-0.7558062735644504,native,-26.796538552810073
+IF-C,budget_common,Zero_coverage_events,0,0,0,native,NA
+IF-C,budget_common,average_precision,0.027897496226854727,0.098230501231724845,0.070333005004870122,native,252.11224847183979
+IF-C,budget_common,balanced_accuracy,0.50301165005687454,0.53418063217754574,0.031168982120671207,native,6.1964732063654973
+IF-C,budget_common,coverage,0.99305960063198373,0.99239086355615469,-0.066873707582904007,percentage points,-0.067341081582963938
+IF-C,budget_common,episodes,92,128,36,native,39.130434782608695
+IF-C,budget_common,f1,0.023213638012332245,0.10085488583486636,0.077641247822534121,native,334.46393788551029
+IF-C,budget_common,fn,8588,5688,-2900,native,-33.768048439683277
+IF-C,budget_common,fp,2184,2621,437,native,20.009157509157511
+IF-C,budget_common,lead_seconds,46338,46633,295,native,0.63662652682463639
+IF-C,budget_common,normal_exceedance,0.0086623354989172081,0.0073618425672354474,-0.13004929316817607,percentage points,-15.013190517087709
+IF-C,budget_common,persistent,792,753,-39,native,-4.9242424242424239
+IF-C,budget_common,precision,0.05536332179930796,0.15095562034337545,9.55922985440675,percentage points,172.66358924522189
+IF-C,budget_common,prevalence,0.033414864170647367,0.016991598077193873,-1.6423266093453495,percentage points,-49.149582082934785
+IF-C,budget_common,raw,2312,3087,775,native,33.520761245674741
+IF-C,budget_common,recall,0.014685635612666361,0.075723106922326935,6.1037471309660569,percentage points,415.62703119921991
+IF-C,budget_common,roc_auc,0.38318796773259017,0.86510720133478303,0.48191923360219285,native,125.7657531508147
+IF-C,budget_common,rows,260842,362179,101337,native,38.849955145260353
+IF-C,budget_common,specificity,0.99133766450108274,0.99263815743276451,0.13004929316817737,percentage points,0.13118566743212381
+IF-C,budget_common,suppressed,1520,2334,814,native,53.552631578947377
+IF-C,budget_common,suppression_pct,65.743944636678194,75.607385811467438,9.8634411747892443,percentage points,15.002813155337325
+IF-C,budget_common,tn,249942,353404,103462,native,41.394403501612373
+IF-C,budget_common,tp,128,466,338,native,264.0625
+IF-C,budget_common,warning_pct,99.993055555555557,70.600694444444443,-29.392361111111114,percentage points,-29.394402389054797
+PCA-C,budget_common,Detected_failure_events,1,1,0,native,0
+PCA-C,budget_common,Eligible_failure_events,1,1,0,native,0
+PCA-C,budget_common,Episode_precision_pct,6.25,13.513513513513514,7.263513513513514,percentage points,116.21621621621622
+PCA-C,budget_common,Evaluable_monitored_days,30.490648148148146,41.651921296296294,11.161273148148148,native,36.605562118318005
+PCA-C,budget_common,Evaluable_monitored_seconds,2634392,3598726,964334,native,36.605562118318005
+PCA-C,budget_common,Event_recall_pct,100,100,0,percentage points,0
+PCA-C,budget_common,Matched_episodes,3,10,7,native,233.33333333333334
+PCA-C,budget_common,Mean_lead_time_minutes,532.2166666666667,99.933333333333337,-432.28333333333336,native,-81.223186045783365
+PCA-C,budget_common,Missed_failure_events,0,0,0,native,NA
+PCA-C,budget_common,Monitoring_coverage_pct,99.315114197271384,99.243578942433516,-0.071535254837868933,percentage points,-0.072028568275899249
+PCA-C,budget_common,Partial_coverage_events,1,1,0,native,0
+PCA-C,budget_common,Total_alert_episodes,48,74,26,native,54.166666666666664
+PCA-C,budget_common,Total_failure_events,1,1,0,native,0
+PCA-C,budget_common,Unevaluable_episodes,0,0,0,native,NA
+PCA-C,budget_common,Unmatched_episodes,45,64,19,native,42.222222222222221
+PCA-C,budget_common,Unmatched_episodes_per_monitored_day,1.4758623621693356,1.5365437657659962,0.060681403596660521,native,4.1115896137812165
+PCA-C,budget_common,Zero_coverage_events,0,0,0,native,NA
+PCA-C,budget_common,average_precision,0.025507015875313892,0.11306865152446204,0.087561635649148151,native,343.28451464952332
+PCA-C,budget_common,balanced_accuracy,0.49870921774847621,0.52205580672575036,0.023346588977274152,native,4.6814031396245408
+PCA-C,budget_common,coverage,0.99305960063198373,0.99239086355615469,-0.066873707582904007,percentage points,-0.067341081582963938
+PCA-C,budget_common,episodes,48,74,26,native,54.166666666666664
+PCA-C,budget_common,f1,0.009677713868346571,0.068950657185951308,0.059272943317604736,native,612.46844165823086
+PCA-C,budget_common,fn,8663,5834,-2829,native,-32.656123744661201
+PCA-C,budget_common,fp,2184,2808,624,native,28.571428571428569
+PCA-C,budget_common,lead_seconds,31933,5996,-25937,native,-81.223186045783365
+PCA-C,budget_common,normal_exceedance,0.0086623354989172081,0.0078870865809985251,-0.077524891791868306,percentage points,-8.9496524120497192
+PCA-C,budget_common,persistent,1083,1117,34,native,3.1394275161588179
+PCA-C,budget_common,precision,0.023692445239159587,0.10230179028132992,7.8609345042170338,percentage points,331.79076388553784
+PCA-C,budget_common,prevalence,0.033414864170647367,0.016991598077193873,-1.6423266093453495,percentage points,-49.149582082934785
+PCA-C,budget_common,raw,2237,3128,891,native,39.830129637907916
+PCA-C,budget_common,recall,0.0060807709958696646,0.051998700032499186,4.5917929036629523,percentage points,755.13333864766594
+PCA-C,budget_common,roc_auc,0.39758605849358664,0.89634593293583487,0.49875987444224823,native,125.44702305005335
+PCA-C,budget_common,rows,260842,362179,101337,native,38.849955145260353
+PCA-C,budget_common,specificity,0.99133766450108274,0.99211291341900143,0.077524891791869166,percentage points,0.078202306406753602
+PCA-C,budget_common,suppressed,1154,2011,857,native,74.263431542461007
+PCA-C,budget_common,suppression_pct,51.586946803755026,64.290281329923275,12.703334526168248,percentage points,24.62509474440067
+PCA-C,budget_common,tn,249942,353217,103275,native,41.319586143985404
+PCA-C,budget_common,tp,53,320,267,native,503.77358490566041
+PCA-C,budget_common,warning_pct,99.993055555555557,70.600694444444443,-29.392361111111114,percentage points,-29.394402389054797
+Global,budget_full,Detected_failure_events,1,1,0,native,0
+Global,budget_full,Eligible_failure_events,1,1,0,native,0
+Global,budget_full,Episode_precision_pct,2,21.428571428571427,19.428571428571427,percentage points,971.42857142857133
+Global,budget_full,Evaluable_monitored_days,30.700914351851853,41.969386574074072,11.268472222222218,native,36.704028072514113
+Global,budget_full,Evaluable_monitored_seconds,2652559,3626155,973596,native,36.704028072514127
+Global,budget_full,Event_recall_pct,100,100,0,percentage points,0
+Global,budget_full,Matched_episodes,1,9,8,native,800
+Global,budget_full,Mean_lead_time_minutes,9.1833333333333336,67.38333333333334,58.200000000000003,native,633.75680580762253
+Global,budget_full,Missed_failure_events,0,0,0,native,NA
+Global,budget_full,Monitoring_coverage_pct,100,100,0,percentage points,0
+Global,budget_full,Partial_coverage_events,1,1,0,native,0
+Global,budget_full,Total_alert_episodes,50,42,-8,native,-16
+Global,budget_full,Total_failure_events,1,1,0,native,0
+Global,budget_full,Unevaluable_episodes,0,0,0,native,NA
+Global,budget_full,Unmatched_episodes,49,33,-16,native,-32.653061224489797
+Global,budget_full,Unmatched_episodes_per_monitored_day,1.5960436695281801,0.78628740359968075,-0.80975626592849936,native,-50.735219930910681
+Global,budget_full,Zero_coverage_events,0,0,0,native,NA
+Global,budget_full,average_precision,0.027101780624161985,0.057369235235396998,0.030267454611235013,native,111.68068633929811
+Global,budget_full,balanced_accuracy,0.49910346750159901,0.51206100741923166,0.012957539917632654,native,2.5961630726581042
+Global,budget_full,coverage,1,1,0,percentage points,0
+Global,budget_full,episodes,50,42,-8,native,-16
+Global,budget_full,f1,0.012554150826628946,0.043278394438838436,0.03072424361220949,native,244.73374612514195
+Global,budget_full,fn,8645,5992,-2653,native,-30.688259109311737
+Global,budget_full,fp,2524,2541,17,native,0.67353407290015854
+Global,budget_full,lead_seconds,551,4043,3492,native,633.75680580762253
+Global,budget_full,normal_exceedance,0.0099390035007028976,0.0070825122431857649,-0.28564912575171325,percentage points,-28.740217842916731
+Global,budget_full,persistent,1745,1587,-158,native,-9.0544412607449853
+Global,budget_full,precision,0.027360308285163778,0.070592538405267011,4.323223012010323,percentage points,158.01075656572939
+Global,budget_full,prevalence,0.033182951668475055,0.016947248435427831,-1.6235703233047225,percentage points,-48.927845223822267
+Global,budget_full,raw,2595,2734,139,native,5.3564547206165702
+Global,budget_full,recall,0.0081459385039008726,0.031204527081649152,2.3058588577748278,percentage points,283.06853245585069
+Global,budget_full,roc_auc,0.40515320682882361,0.84301945052796301,0.4378662436991394,native,108.07423866303914
+Global,budget_full,rows,262665,364956,102291,native,38.943521215236139
+Global,budget_full,specificity,0.99006099649929713,0.99291748775681421,0.28564912575170798,percentage points,0.28851669418522619
+Global,budget_full,suppressed,850,1147,297,native,34.941176470588239
+Global,budget_full,suppression_pct,32.75529865125241,41.95318215069495,9.1978834994425398,percentage points,28.080597271827518
+Global,budget_full,tn,251425,356230,104805,native,41.684398926121105
+Global,budget_full,tp,71,193,122,native,171.83098591549296
+Global,budget_full,warning_pct,99.993055555555557,70.956018518518519,-29.037037037037038,percentage points,-29.039053637984118
+IF-C,budget_full,Detected_failure_events,1,1,0,native,0
+IF-C,budget_full,Eligible_failure_events,1,1,0,native,0
+IF-C,budget_full,Episode_precision_pct,6.5217391304347823,32.8125,26.290760869565219,percentage points,403.125
+IF-C,budget_full,Evaluable_monitored_days,30.490648148148146,41.651921296296294,11.161273148148148,native,36.605562118318005
+IF-C,budget_full,Evaluable_monitored_seconds,2634392,3598726,964334,native,36.605562118318005
+IF-C,budget_full,Event_recall_pct,100,100,0,percentage points,0
+IF-C,budget_full,Matched_episodes,6,42,36,native,600
+IF-C,budget_full,Mean_lead_time_minutes,772.29999999999995,777.2166666666667,4.9166666666667425,native,0.63662652682464616
+IF-C,budget_full,Missed_failure_events,0,0,0,native,NA
+IF-C,budget_full,Monitoring_coverage_pct,99.315114197271384,99.243578942433516,-0.071535254837868933,percentage points,-0.072028568275899249
+IF-C,budget_full,Partial_coverage_events,1,1,0,native,0
+IF-C,budget_full,Total_alert_episodes,92,128,36,native,39.130434782608695
+IF-C,budget_full,Total_failure_events,1,1,0,native,0
+IF-C,budget_full,Unevaluable_episodes,0,0,0,native,NA
+IF-C,budget_full,Unmatched_episodes,86,86,0,native,0
+IF-C,budget_full,Unmatched_episodes_per_monitored_day,2.8205369588125078,2.0647306852480574,-0.7558062735644504,native,-26.796538552810073
+IF-C,budget_full,Zero_coverage_events,0,0,0,native,NA
+IF-C,budget_full,average_precision,0.027897496226854727,0.098230501231724845,0.070333005004870122,native,252.11224847183979
+IF-C,budget_full,balanced_accuracy,0.50301165005687454,0.53418063217754574,0.031168982120671207,native,6.1964732063654973
+IF-C,budget_full,coverage,0.99305960063198373,0.99239086355615469,-0.066873707582904007,percentage points,-0.067341081582963952
+IF-C,budget_full,episodes,92,128,36,native,39.130434782608695
+IF-C,budget_full,f1,0.023213638012332245,0.10085488583486636,0.077641247822534121,native,334.46393788551029
+IF-C,budget_full,fn,8588,5688,-2900,native,-33.768048439683277
+IF-C,budget_full,fp,2184,2621,437,native,20.009157509157511
+IF-C,budget_full,lead_seconds,46338,46633,295,native,0.63662652682463639
+IF-C,budget_full,normal_exceedance,0.0086623354989172081,0.0073618425672354474,-0.13004929316817607,percentage points,-15.013190517087709
+IF-C,budget_full,persistent,792,753,-39,native,-4.9242424242424239
+IF-C,budget_full,precision,0.05536332179930796,0.15095562034337545,9.55922985440675,percentage points,172.66358924522189
+IF-C,budget_full,prevalence,0.033414864170647367,0.016991598077193873,-1.6423266093453495,percentage points,-49.149582082934785
+IF-C,budget_full,raw,2312,3087,775,native,33.520761245674741
+IF-C,budget_full,recall,0.014685635612666361,0.075723106922326935,6.1037471309660569,percentage points,415.62703119921991
+IF-C,budget_full,roc_auc,0.38318796773259017,0.86510720133478303,0.48191923360219285,native,125.7657531508147
+IF-C,budget_full,rows,260842,362179,101337,native,38.849955145260353
+IF-C,budget_full,specificity,0.99133766450108274,0.99263815743276451,0.13004929316817737,percentage points,0.13118566743212381
+IF-C,budget_full,suppressed,1520,2334,814,native,53.552631578947377
+IF-C,budget_full,suppression_pct,65.743944636678194,75.607385811467438,9.8634411747892443,percentage points,15.002813155337325
+IF-C,budget_full,tn,249942,353404,103462,native,41.394403501612373
+IF-C,budget_full,tp,128,466,338,native,264.0625
+IF-C,budget_full,warning_pct,99.993055555555557,70.600694444444443,-29.392361111111114,percentage points,-29.394402389054797
+PCA-C,budget_full,Detected_failure_events,1,1,0,native,0
+PCA-C,budget_full,Eligible_failure_events,1,1,0,native,0
+PCA-C,budget_full,Episode_precision_pct,6.25,13.513513513513514,7.263513513513514,percentage points,116.21621621621622
+PCA-C,budget_full,Evaluable_monitored_days,30.490648148148146,41.651921296296294,11.161273148148148,native,36.605562118318005
+PCA-C,budget_full,Evaluable_monitored_seconds,2634392,3598726,964334,native,36.605562118318005
+PCA-C,budget_full,Event_recall_pct,100,100,0,percentage points,0
+PCA-C,budget_full,Matched_episodes,3,10,7,native,233.33333333333334
+PCA-C,budget_full,Mean_lead_time_minutes,532.2166666666667,99.933333333333337,-432.28333333333336,native,-81.223186045783365
+PCA-C,budget_full,Missed_failure_events,0,0,0,native,NA
+PCA-C,budget_full,Monitoring_coverage_pct,99.315114197271384,99.243578942433516,-0.071535254837868933,percentage points,-0.072028568275899249
+PCA-C,budget_full,Partial_coverage_events,1,1,0,native,0
+PCA-C,budget_full,Total_alert_episodes,48,74,26,native,54.166666666666664
+PCA-C,budget_full,Total_failure_events,1,1,0,native,0
+PCA-C,budget_full,Unevaluable_episodes,0,0,0,native,NA
+PCA-C,budget_full,Unmatched_episodes,45,64,19,native,42.222222222222221
+PCA-C,budget_full,Unmatched_episodes_per_monitored_day,1.4758623621693356,1.5365437657659962,0.060681403596660521,native,4.1115896137812165
+PCA-C,budget_full,Zero_coverage_events,0,0,0,native,NA
+PCA-C,budget_full,average_precision,0.025507015875313892,0.11306865152446204,0.087561635649148151,native,343.28451464952332
+PCA-C,budget_full,balanced_accuracy,0.49870921774847621,0.52205580672575036,0.023346588977274152,native,4.6814031396245408
+PCA-C,budget_full,coverage,0.99305960063198373,0.99239086355615469,-0.066873707582904007,percentage points,-0.067341081582963952
+PCA-C,budget_full,episodes,48,74,26,native,54.166666666666664
+PCA-C,budget_full,f1,0.009677713868346571,0.068950657185951308,0.059272943317604736,native,612.46844165823086
+PCA-C,budget_full,fn,8663,5834,-2829,native,-32.656123744661201
+PCA-C,budget_full,fp,2184,2808,624,native,28.571428571428569
+PCA-C,budget_full,lead_seconds,31933,5996,-25937,native,-81.223186045783365
+PCA-C,budget_full,normal_exceedance,0.0086623354989172081,0.0078870865809985251,-0.077524891791868306,percentage points,-8.9496524120497192
+PCA-C,budget_full,persistent,1083,1117,34,native,3.1394275161588179
+PCA-C,budget_full,precision,0.023692445239159587,0.10230179028132992,7.8609345042170338,percentage points,331.79076388553784
+PCA-C,budget_full,prevalence,0.033414864170647367,0.016991598077193873,-1.6423266093453495,percentage points,-49.149582082934785
+PCA-C,budget_full,raw,2237,3128,891,native,39.830129637907916
+PCA-C,budget_full,recall,0.0060807709958696646,0.051998700032499186,4.5917929036629523,percentage points,755.13333864766594
+PCA-C,budget_full,roc_auc,0.39758605849358664,0.89634593293583487,0.49875987444224823,native,125.44702305005335
+PCA-C,budget_full,rows,260842,362179,101337,native,38.849955145260353
+PCA-C,budget_full,specificity,0.99133766450108274,0.99211291341900143,0.077524891791869166,percentage points,0.078202306406753602
+PCA-C,budget_full,suppressed,1154,2011,857,native,74.263431542461007
+PCA-C,budget_full,suppression_pct,51.586946803755026,64.290281329923275,12.703334526168248,percentage points,24.62509474440067
+PCA-C,budget_full,tn,249942,353217,103275,native,41.319586143985404
+PCA-C,budget_full,tp,53,320,267,native,503.77358490566041
+PCA-C,budget_full,warning_pct,99.993055555555557,70.600694444444443,-29.392361111111114,percentage points,-29.394402389054797
+Global,primary_common,Detected_failure_events,1,1,0,native,0
+Global,primary_common,Eligible_failure_events,1,1,0,native,0
+Global,primary_common,Episode_precision_pct,2.3809523809523809,39.130434782608695,36.749482401656316,percentage points,1543.4782608695652
+Global,primary_common,Evaluable_monitored_days,30.490648148148146,41.651921296296294,11.161273148148148,native,36.605562118318005
+Global,primary_common,Evaluable_monitored_seconds,2634392,3598726,964334,native,36.605562118318005
+Global,primary_common,Event_recall_pct,100,100,0,percentage points,0
+Global,primary_common,Matched_episodes,1,9,8,native,800
+Global,primary_common,Mean_lead_time_minutes,9.1833333333333336,67.38333333333334,58.200000000000003,native,633.75680580762253
+Global,primary_common,Missed_failure_events,0,0,0,native,NA
+Global,primary_common,Monitoring_coverage_pct,99.315114197271384,99.243578942433516,-0.071535254837868933,percentage points,-0.072028568275899249
+Global,primary_common,Partial_coverage_events,1,1,0,native,0
+Global,primary_common,Total_alert_episodes,42,23,-19,native,-45.238095238095241
+Global,primary_common,Total_failure_events,1,1,0,native,0
+Global,primary_common,Unevaluable_episodes,0,0,0,native,NA
+Global,primary_common,Unmatched_episodes,41,14,-27,native,-65.853658536585371
+Global,primary_common,Unmatched_episodes_per_monitored_day,1.3446745966431723,0.33611894876131165,-1.0085556478818607,native,-75.003696091203437
+Global,primary_common,Zero_coverage_events,0,0,0,native,NA
+Global,primary_common,average_precision,0.027504683410566923,0.059497238388988904,0.031992554978421982,native,116.31675413551889
+Global,primary_common,balanced_accuracy,0.49974180150249181,0.51280387202453914,0.013062070522047331,native,2.6137638442042959
+Global,primary_common,coverage,0.99305960063198373,0.99239086355615469,-0.066873707582904007,percentage points,-0.067341081582963938
+Global,primary_common,episodes,42,23,-19,native,-45.238095238095241
+Global,primary_common,f1,0.012943213927627381,0.046234335077260005,0.033291121149632626,native,257.2090775581828
+Global,primary_common,fn,8645,5964,-2681,native,-31.012145748987852
+Global,primary_common,fp,2184,1875,-309,native,-14.148351648351648
+Global,primary_common,lead_seconds,551,4043,3492,native,633.75680580762253
+Global,primary_common,normal_exceedance,0.0086623354989172081,0.0052664840952180323,-0.33958514036991755,percentage points,-39.202492262319524
+Global,primary_common,persistent,1440,1006,-434,native,-30.138888888888886
+Global,primary_common,precision,0.03148558758314856,0.092009685230024216,6.0524097646875656,percentage points,192.22794393479521
+Global,primary_common,prevalence,0.033414864170647367,0.016991598077193873,-1.6423266093453495,percentage points,-49.149582082934785
+Global,primary_common,raw,2255,2065,-190,native,-8.4257206208425721
+Global,primary_common,recall,0.0081459385039008726,0.030874228144296391,2.2728289640395518,percentage points,279.01376409251736
+Global,primary_common,roc_auc,0.40637024009866907,0.84480397759384007,0.43843373749517101,native,107.89021789310083
+Global,primary_common,rows,260842,362179,101337,native,38.849955145260353
+Global,primary_common,specificity,0.99133766450108274,0.99473351590478198,0.3395851403699246,percentage points,0.34255244457077089
+Global,primary_common,suppressed,815,1059,244,native,29.938650306748464
+Global,primary_common,suppression_pct,36.14190687361419,51.28329297820823,15.141386104594041,percentage points,41.894264620686585
+Global,primary_common,tn,249942,354150,104208,native,41.692872746477185
+Global,primary_common,tp,71,190,119,native,167.6056338028169
+Global,primary_common,warning_pct,99.993055555555557,70.600694444444443,-29.392361111111114,percentage points,-29.394402389054797
+IF-C,primary_common,Detected_failure_events,1,1,0,native,0
+IF-C,primary_common,Eligible_failure_events,1,1,0,native,0
+IF-C,primary_common,Episode_precision_pct,5.2631578947368425,33.734939759036145,28.471781864299302,percentage points,540.96385542168673
+IF-C,primary_common,Evaluable_monitored_days,30.490648148148146,41.651921296296294,11.161273148148148,native,36.605562118318005
+IF-C,primary_common,Evaluable_monitored_seconds,2634392,3598726,964334,native,36.605562118318005
+IF-C,primary_common,Event_recall_pct,100,100,0,percentage points,0
+IF-C,primary_common,Matched_episodes,6,56,50,native,833.33333333333337
+IF-C,primary_common,Mean_lead_time_minutes,772.29999999999995,777.2166666666667,4.9166666666667425,native,0.63662652682464616
+IF-C,primary_common,Missed_failure_events,0,0,0,native,NA
+IF-C,primary_common,Monitoring_coverage_pct,99.315114197271384,99.243578942433516,-0.071535254837868933,percentage points,-0.072028568275899249
+IF-C,primary_common,Partial_coverage_events,1,1,0,native,0
+IF-C,primary_common,Total_alert_episodes,114,166,52,native,45.614035087719294
+IF-C,primary_common,Total_failure_events,1,1,0,native,0
+IF-C,primary_common,Unevaluable_episodes,0,0,0,native,NA
+IF-C,primary_common,Unmatched_episodes,108,110,2,native,1.8518518518518516
+IF-C,primary_common,Unmatched_episodes_per_monitored_day,3.5420696692064055,2.6409345974103058,-0.90113507179609975,native,-25.440918896380644
+IF-C,primary_common,Zero_coverage_events,0,0,0,native,NA
+IF-C,primary_common,average_precision,0.027897496226854727,0.098230501231724845,0.070333005004870122,native,252.11224847183979
+IF-C,primary_common,balanced_accuracy,0.50314447098369275,0.5435730509553075,0.040428579971614753,native,8.0351831935215827
+IF-C,primary_common,coverage,0.99305960063198373,0.99239086355615469,-0.066873707582904007,percentage points,-0.067341081582963938
+IF-C,primary_common,episodes,114,166,52,native,45.614035087719294
+IF-C,primary_common,f1,0.024956063268892794,0.12030228758169935,0.095346224312806552,native,382.05634953511918
+IF-C,primary_common,fn,8574,5565,-3009,native,-35.094471658502449
+IF-C,primary_common,fp,2522,3049,527,native,20.896114195083268
+IF-C,primary_common,lead_seconds,46338,46633,295,native,0.63662652682463639
+IF-C,primary_common,normal_exceedance,0.0100029350404163,0.0085640053367038831,-0.14389297037124166,percentage points,-14.38507495948441
+IF-C,primary_common,persistent,941,882,-59,native,-6.2699256110520727
+IF-C,primary_common,precision,0.053303303303303302,0.16190214403518416,10.859884073188086,percentage points,203.7375434575568
+IF-C,primary_common,prevalence,0.033414864170647367,0.016991598077193873,-1.6423266093453495,percentage points,-49.149582082934785
+IF-C,primary_common,raw,2664,3638,974,native,36.561561561561561
+IF-C,primary_common,recall,0.016291877007801745,0.095710107247318821,7.9418230239517076,percentage points,487.47133434340196
+IF-C,primary_common,roc_auc,0.38318796773259017,0.86510720133478303,0.48191923360219285,native,125.7657531508147
+IF-C,primary_common,rows,260842,362179,101337,native,38.849955145260353
+IF-C,primary_common,specificity,0.98999706495958373,0.99143599466329613,0.14389297037123994,percentage points,0.14534686562642921
+IF-C,primary_common,suppressed,1723,2756,1033,native,59.953569355774817
+IF-C,primary_common,suppression_pct,64.677177177177171,75.755909840571746,11.078732663394575,percentage points,17.129276735509663
+IF-C,primary_common,tn,249604,352976,103372,native,41.414400410249833
+IF-C,primary_common,tp,142,589,447,native,314.78873239436621
+IF-C,primary_common,warning_pct,99.993055555555557,70.600694444444443,-29.392361111111114,percentage points,-29.394402389054797
+PCA-C,primary_common,Detected_failure_events,1,1,0,native,0
+PCA-C,primary_common,Eligible_failure_events,1,1,0,native,0
+PCA-C,primary_common,Episode_precision_pct,6.1224489795918364,15.384615384615385,9.2621664050235495,percentage points,151.28205128205133
+PCA-C,primary_common,Evaluable_monitored_days,30.490648148148146,41.651921296296294,11.161273148148148,native,36.605562118318005
+PCA-C,primary_common,Evaluable_monitored_seconds,2634392,3598726,964334,native,36.605562118318005
+PCA-C,primary_common,Event_recall_pct,100,100,0,percentage points,0
+PCA-C,primary_common,Matched_episodes,3,12,9,native,300
+PCA-C,primary_common,Mean_lead_time_minutes,532.2166666666667,368.26666666666665,-163.95000000000005,native,-30.805123226756027
+PCA-C,primary_common,Missed_failure_events,0,0,0,native,NA
+PCA-C,primary_common,Monitoring_coverage_pct,99.315114197271384,99.243578942433516,-0.071535254837868933,percentage points,-0.072028568275899249
+PCA-C,primary_common,Partial_coverage_events,1,1,0,native,0
+PCA-C,primary_common,Total_alert_episodes,49,78,29,native,59.183673469387756
+PCA-C,primary_common,Total_failure_events,1,1,0,native,0
+PCA-C,primary_common,Unevaluable_episodes,0,0,0,native,NA
+PCA-C,primary_common,Unmatched_episodes,46,66,20,native,43.478260869565219
+PCA-C,primary_common,Unmatched_episodes_per_monitored_day,1.5086593035508764,1.5845607584461836,0.075901454895307197,native,5.0310533807507571
+PCA-C,primary_common,Zero_coverage_events,0,0,0,native,NA
+PCA-C,primary_common,average_precision,0.025507015875313892,0.11306865152446204,0.087561635649148151,native,343.28451464952332
+PCA-C,primary_common,balanced_accuracy,0.49861799351932096,0.52413855461843206,0.025520561099111105,native,5.1182591544647513
+PCA-C,primary_common,coverage,0.99305960063198373,0.99239086355615469,-0.066873707582904007,percentage points,-0.067341081582963938
+PCA-C,primary_common,episodes,49,78,29,native,59.183673469387756
+PCA-C,primary_common,f1,0.0096372397490680963,0.073924158500213041,0.06428691875114495,native,667.06775409796546
+PCA-C,primary_common,fn,8663,5807,-2856,native,-32.967794066720536
+PCA-C,primary_common,fp,2230,2887,657,native,29.461883408071749
+PCA-C,primary_common,lead_seconds,31933,22096,-9837,native,-30.80512322675602
+PCA-C,primary_common,normal_exceedance,0.0088447839572277347,0.0081089811108770449,-0.073580284635068993,percentage points,-8.3190595712562345
+PCA-C,primary_common,persistent,1091,1143,52,native,4.7662694775435384
+PCA-C,primary_common,precision,0.023215067893123085,0.10729746444032158,8.4082396547198499,percentage points,362.18888927783803
+PCA-C,primary_common,prevalence,0.033414864170647367,0.016991598077193873,-1.6423266093453495,percentage points,-49.149582082934785
+PCA-C,primary_common,raw,2283,3234,951,native,41.655716162943499
+PCA-C,primary_common,recall,0.0060807709958696646,0.056386090347741308,5.030531935187164,percentage points,827.28521409606287
+PCA-C,primary_common,roc_auc,0.39758605849358664,0.89634593293583487,0.49875987444224823,native,125.44702305005335
+PCA-C,primary_common,rows,260842,362179,101337,native,38.849955145260353
+PCA-C,primary_common,specificity,0.99115521604277224,0.9918910188891229,0.073580284635066384,percentage points,0.074236893923475156
+PCA-C,primary_common,suppressed,1192,2091,899,native,75.419463087248317
+PCA-C,primary_common,suppression_pct,52.212001752080596,64.656771799628942,12.444770047548346,percentage points,23.835075518920195
+PCA-C,primary_common,tn,249896,353138,103242,native,41.313986618433269
+PCA-C,primary_common,tp,53,347,294,native,554.71698113207549
+PCA-C,primary_common,warning_pct,99.993055555555557,70.600694444444443,-29.392361111111114,percentage points,-29.394402389054797
+Global,primary_full,Detected_failure_events,1,1,0,native,0
+Global,primary_full,Eligible_failure_events,1,1,0,native,0
+Global,primary_full,Episode_precision_pct,2,21.428571428571427,19.428571428571427,percentage points,971.42857142857133
+Global,primary_full,Evaluable_monitored_days,30.700914351851853,41.969386574074072,11.268472222222218,native,36.704028072514113
+Global,primary_full,Evaluable_monitored_seconds,2652559,3626155,973596,native,36.704028072514127
+Global,primary_full,Event_recall_pct,100,100,0,percentage points,0
+Global,primary_full,Matched_episodes,1,9,8,native,800
+Global,primary_full,Mean_lead_time_minutes,9.1833333333333336,67.38333333333334,58.200000000000003,native,633.75680580762253
+Global,primary_full,Missed_failure_events,0,0,0,native,NA
+Global,primary_full,Monitoring_coverage_pct,100,100,0,percentage points,0
+Global,primary_full,Partial_coverage_events,1,1,0,native,0
+Global,primary_full,Total_alert_episodes,50,42,-8,native,-16
+Global,primary_full,Total_failure_events,1,1,0,native,0
+Global,primary_full,Unevaluable_episodes,0,0,0,native,NA
+Global,primary_full,Unmatched_episodes,49,33,-16,native,-32.653061224489797
+Global,primary_full,Unmatched_episodes_per_monitored_day,1.5960436695281801,0.78628740359968075,-0.80975626592849936,native,-50.735219930910681
+Global,primary_full,Zero_coverage_events,0,0,0,native,NA
+Global,primary_full,average_precision,0.027101780624161985,0.057369235235396998,0.030267454611235013,native,111.68068633929811
+Global,primary_full,balanced_accuracy,0.49910346750159901,0.51206100741923166,0.012957539917632654,native,2.5961630726581042
+Global,primary_full,coverage,1,1,0,percentage points,0
+Global,primary_full,episodes,50,42,-8,native,-16
+Global,primary_full,f1,0.012554150826628946,0.043278394438838436,0.03072424361220949,native,244.73374612514195
+Global,primary_full,fn,8645,5992,-2653,native,-30.688259109311737
+Global,primary_full,fp,2524,2541,17,native,0.67353407290015854
+Global,primary_full,lead_seconds,551,4043,3492,native,633.75680580762253
+Global,primary_full,normal_exceedance,0.0099390035007028976,0.0070825122431857649,-0.28564912575171325,percentage points,-28.740217842916731
+Global,primary_full,persistent,1745,1587,-158,native,-9.0544412607449853
+Global,primary_full,precision,0.027360308285163778,0.070592538405267011,4.323223012010323,percentage points,158.01075656572939
+Global,primary_full,prevalence,0.033182951668475055,0.016947248435427831,-1.6235703233047225,percentage points,-48.927845223822267
+Global,primary_full,raw,2595,2734,139,native,5.3564547206165702
+Global,primary_full,recall,0.0081459385039008726,0.031204527081649152,2.3058588577748278,percentage points,283.06853245585069
+Global,primary_full,roc_auc,0.40515320682882361,0.84301945052796301,0.4378662436991394,native,108.07423866303914
+Global,primary_full,rows,262665,364956,102291,native,38.943521215236139
+Global,primary_full,specificity,0.99006099649929713,0.99291748775681421,0.28564912575170798,percentage points,0.28851669418522619
+Global,primary_full,suppressed,850,1147,297,native,34.941176470588239
+Global,primary_full,suppression_pct,32.75529865125241,41.95318215069495,9.1978834994425398,percentage points,28.080597271827518
+Global,primary_full,tn,251425,356230,104805,native,41.684398926121105
+Global,primary_full,tp,71,193,122,native,171.83098591549296
+Global,primary_full,warning_pct,99.993055555555557,70.956018518518519,-29.037037037037038,percentage points,-29.039053637984118
+IF-C,primary_full,Detected_failure_events,1,1,0,native,0
+IF-C,primary_full,Eligible_failure_events,1,1,0,native,0
+IF-C,primary_full,Episode_precision_pct,5.2631578947368425,33.734939759036145,28.471781864299302,percentage points,540.96385542168673
+IF-C,primary_full,Evaluable_monitored_days,30.490648148148146,41.651921296296294,11.161273148148148,native,36.605562118318005
+IF-C,primary_full,Evaluable_monitored_seconds,2634392,3598726,964334,native,36.605562118318005
+IF-C,primary_full,Event_recall_pct,100,100,0,percentage points,0
+IF-C,primary_full,Matched_episodes,6,56,50,native,833.33333333333337
+IF-C,primary_full,Mean_lead_time_minutes,772.29999999999995,777.2166666666667,4.9166666666667425,native,0.63662652682464616
+IF-C,primary_full,Missed_failure_events,0,0,0,native,NA
+IF-C,primary_full,Monitoring_coverage_pct,99.315114197271384,99.243578942433516,-0.071535254837868933,percentage points,-0.072028568275899249
+IF-C,primary_full,Partial_coverage_events,1,1,0,native,0
+IF-C,primary_full,Total_alert_episodes,114,166,52,native,45.614035087719294
+IF-C,primary_full,Total_failure_events,1,1,0,native,0
+IF-C,primary_full,Unevaluable_episodes,0,0,0,native,NA
+IF-C,primary_full,Unmatched_episodes,108,110,2,native,1.8518518518518516
+IF-C,primary_full,Unmatched_episodes_per_monitored_day,3.5420696692064055,2.6409345974103058,-0.90113507179609975,native,-25.440918896380644
+IF-C,primary_full,Zero_coverage_events,0,0,0,native,NA
+IF-C,primary_full,average_precision,0.027897496226854727,0.098230501231724845,0.070333005004870122,native,252.11224847183979
+IF-C,primary_full,balanced_accuracy,0.50314447098369275,0.5435730509553075,0.040428579971614753,native,8.0351831935215827
+IF-C,primary_full,coverage,0.99305960063198373,0.99239086355615469,-0.066873707582904007,percentage points,-0.067341081582963952
+IF-C,primary_full,episodes,114,166,52,native,45.614035087719294
+IF-C,primary_full,f1,0.024956063268892794,0.12030228758169935,0.095346224312806552,native,382.05634953511918
+IF-C,primary_full,fn,8574,5565,-3009,native,-35.094471658502449
+IF-C,primary_full,fp,2522,3049,527,native,20.896114195083268
+IF-C,primary_full,lead_seconds,46338,46633,295,native,0.63662652682463639
+IF-C,primary_full,normal_exceedance,0.0100029350404163,0.0085640053367038831,-0.14389297037124166,percentage points,-14.38507495948441
+IF-C,primary_full,persistent,941,882,-59,native,-6.2699256110520727
+IF-C,primary_full,precision,0.053303303303303302,0.16190214403518416,10.859884073188086,percentage points,203.7375434575568
+IF-C,primary_full,prevalence,0.033414864170647367,0.016991598077193873,-1.6423266093453495,percentage points,-49.149582082934785
+IF-C,primary_full,raw,2664,3638,974,native,36.561561561561561
+IF-C,primary_full,recall,0.016291877007801745,0.095710107247318821,7.9418230239517076,percentage points,487.47133434340196
+IF-C,primary_full,roc_auc,0.38318796773259017,0.86510720133478303,0.48191923360219285,native,125.7657531508147
+IF-C,primary_full,rows,260842,362179,101337,native,38.849955145260353
+IF-C,primary_full,specificity,0.98999706495958373,0.99143599466329613,0.14389297037123994,percentage points,0.14534686562642921
+IF-C,primary_full,suppressed,1723,2756,1033,native,59.953569355774817
+IF-C,primary_full,suppression_pct,64.677177177177171,75.755909840571746,11.078732663394575,percentage points,17.129276735509663
+IF-C,primary_full,tn,249604,352976,103372,native,41.414400410249833
+IF-C,primary_full,tp,142,589,447,native,314.78873239436621
+IF-C,primary_full,warning_pct,99.993055555555557,70.600694444444443,-29.392361111111114,percentage points,-29.394402389054797
+PCA-C,primary_full,Detected_failure_events,1,1,0,native,0
+PCA-C,primary_full,Eligible_failure_events,1,1,0,native,0
+PCA-C,primary_full,Episode_precision_pct,6.1224489795918364,15.384615384615385,9.2621664050235495,percentage points,151.28205128205133
+PCA-C,primary_full,Evaluable_monitored_days,30.490648148148146,41.651921296296294,11.161273148148148,native,36.605562118318005
+PCA-C,primary_full,Evaluable_monitored_seconds,2634392,3598726,964334,native,36.605562118318005
+PCA-C,primary_full,Event_recall_pct,100,100,0,percentage points,0
+PCA-C,primary_full,Matched_episodes,3,12,9,native,300
+PCA-C,primary_full,Mean_lead_time_minutes,532.2166666666667,368.26666666666665,-163.95000000000005,native,-30.805123226756027
+PCA-C,primary_full,Missed_failure_events,0,0,0,native,NA
+PCA-C,primary_full,Monitoring_coverage_pct,99.315114197271384,99.243578942433516,-0.071535254837868933,percentage points,-0.072028568275899249
+PCA-C,primary_full,Partial_coverage_events,1,1,0,native,0
+PCA-C,primary_full,Total_alert_episodes,49,78,29,native,59.183673469387756
+PCA-C,primary_full,Total_failure_events,1,1,0,native,0
+PCA-C,primary_full,Unevaluable_episodes,0,0,0,native,NA
+PCA-C,primary_full,Unmatched_episodes,46,66,20,native,43.478260869565219
+PCA-C,primary_full,Unmatched_episodes_per_monitored_day,1.5086593035508764,1.5845607584461836,0.075901454895307197,native,5.0310533807507571
+PCA-C,primary_full,Zero_coverage_events,0,0,0,native,NA
+PCA-C,primary_full,average_precision,0.025507015875313892,0.11306865152446204,0.087561635649148151,native,343.28451464952332
+PCA-C,primary_full,balanced_accuracy,0.49861799351932096,0.52413855461843206,0.025520561099111105,native,5.1182591544647513
+PCA-C,primary_full,coverage,0.99305960063198373,0.99239086355615469,-0.066873707582904007,percentage points,-0.067341081582963952
+PCA-C,primary_full,episodes,49,78,29,native,59.183673469387756
+PCA-C,primary_full,f1,0.0096372397490680963,0.073924158500213041,0.06428691875114495,native,667.06775409796546
+PCA-C,primary_full,fn,8663,5807,-2856,native,-32.967794066720536
+PCA-C,primary_full,fp,2230,2887,657,native,29.461883408071749
+PCA-C,primary_full,lead_seconds,31933,22096,-9837,native,-30.80512322675602
+PCA-C,primary_full,normal_exceedance,0.0088447839572277347,0.0081089811108770449,-0.073580284635068993,percentage points,-8.3190595712562345
+PCA-C,primary_full,persistent,1091,1143,52,native,4.7662694775435384
+PCA-C,primary_full,precision,0.023215067893123085,0.10729746444032158,8.4082396547198499,percentage points,362.18888927783803
+PCA-C,primary_full,prevalence,0.033414864170647367,0.016991598077193873,-1.6423266093453495,percentage points,-49.149582082934785
+PCA-C,primary_full,raw,2283,3234,951,native,41.655716162943499
+PCA-C,primary_full,recall,0.0060807709958696646,0.056386090347741308,5.030531935187164,percentage points,827.28521409606287
+PCA-C,primary_full,roc_auc,0.39758605849358664,0.89634593293583487,0.49875987444224823,native,125.44702305005335
+PCA-C,primary_full,rows,260842,362179,101337,native,38.849955145260353
+PCA-C,primary_full,specificity,0.99115521604277224,0.9918910188891229,0.073580284635066384,percentage points,0.074236893923475156
+PCA-C,primary_full,suppressed,1192,2091,899,native,75.419463087248317
+PCA-C,primary_full,suppression_pct,52.212001752080596,64.656771799628942,12.444770047548346,percentage points,23.835075518920195
+PCA-C,primary_full,tn,249896,353138,103242,native,41.313986618433269
+PCA-C,primary_full,tp,53,347,294,native,554.71698113207549
+PCA-C,primary_full,warning_pct,99.993055555555557,70.600694444444443,-29.392361111111114,percentage points,-29.394402389054797

@@ -1,0 +1,7 @@
+phase,utc,status,functions,seconds,peak_process_bytes,tests,integrity,access,limitations
+1,2026-12-29T04:05:37.954984+00:00,passed,"Run.phase1, audit, helpers",0.49876149999909097,178515968,pending phase 5,449 + 84 and frozen inputs verified,none,Earlier full-dataset EDA
+2,2026-12-29T04:06:57.738862+00:00,passed,"Run.phase2, load, frozen scoring",4.812094499997329,503144448,pending phase 5,449 + 84 and frozen inputs verified,four logged projections,G assumed. No upstream regeneration
+3,2026-12-29T04:07:40.038271+00:00,passed,"phase3, points, if_episodes, evaluate_alerts",4.3001062999974238,503144448,pending phase 5,449 + 84 and frozen inputs verified,in memory only,Conditional coverage
+4,2026-12-29T04:08:47.315128+00:00,passed,"phase4, episode_detail, delta",1.3576842000038596,503144448,pending phase 5,449 + 84 and frozen inputs verified,memory and validation reports,Historical common set used eight models. Test uses three.
+5,2026-12-29T04:11:56.748532+00:00,passed,"comparable, figures, tests, inspect_outputs, manifest",86.424153900006786,503144448,193 passed,449 + 84 and frozen inputs verified,memory and historical summaries,Instrumented reads only. Includes interactive time between figures and test execution.
+6,2026-12-29T04:16:33.096372+00:00,passed,"phase6, report and artifact verification",0.28967769999871962,503144448,see automated_test_summary,449 + 84 and frozen inputs verified,none,Timing covers final verification only

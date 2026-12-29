@@ -1,0 +1,12 @@
+{
+  "documents": {
+    "CODEX_STEP_14_COMPLETE_REPORT.md": "6564619cce6c0901fb8c64badf3843ee1a45d718ba1136046fb768ddbaaddc3a",
+    "CODEX_STEP_14_INTERVIEW_PREP.md": "d90472228c30b66ddf917ce4d5cdd2d0055321124563de14e8295eed3c6d414c",
+    "CODEX_STEP_14_PREFLIGHT_REPORT.md": "d1fb68649ca4b46fd1bcd586b6702b37c17e6ad4f12e4951cf1dd185d3765b6b"
+  },
+  "markdown_equal": true,
+  "original_status": "PENDING_HUMAN_APPROVAL",
+  "policy": "strict >, 30 s, 20 s gap, 24 h",
+  "raw": "3d393f73ebd0c0bda7cbe3b601ab5c255514aba2f597036f9fe20698c5528c95",
+  "serialized": "3d393f73ebd0c0bda7cbe3b601ab5c255514aba2f597036f9fe20698c5528c95"
+}

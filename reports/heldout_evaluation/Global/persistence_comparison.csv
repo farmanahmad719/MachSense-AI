@@ -1,0 +1,5 @@
+model,scenario,raw,persistent,suppressed,episodes,suppression_pct
+Global,primary_full,2734,1587,1147,42,41.95318215069495
+Global,primary_common,2065,1006,1059,23,51.28329297820823
+Global,budget_common,2065,1006,1059,23,51.28329297820823
+Global,budget_full,2734,1587,1147,42,41.95318215069495

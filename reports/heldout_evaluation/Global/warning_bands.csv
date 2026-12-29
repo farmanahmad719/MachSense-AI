@@ -1,0 +1,25 @@
+model,scenario,event,band,count,exists,earliest_lead_s,first_confirmation,confirmed_lead_s
+Global,primary_full,F4,single,1,True,1288,NA,NA
+Global,primary_full,F4,multi_under_30,0,False,NA,NA,NA
+Global,primary_full,F4,30,8,True,4043,2020-07-15 13:23:07,4013
+Global,primary_full,F4,60,8,True,4043,2020-07-15 13:23:46,3974
+Global,primary_full,F4,120,4,True,3052,2020-07-15 13:41:17,2923
+Global,primary_full,F4,300,0,False,NA,NA,NA
+Global,primary_common,F4,single,1,True,1288,NA,NA
+Global,primary_common,F4,multi_under_30,0,False,NA,NA,NA
+Global,primary_common,F4,30,8,True,4043,2020-07-15 13:23:07,4013
+Global,primary_common,F4,60,8,True,4043,2020-07-15 13:23:46,3974
+Global,primary_common,F4,120,4,True,3052,2020-07-15 13:41:17,2923
+Global,primary_common,F4,300,0,False,NA,NA,NA
+Global,budget_common,F4,single,1,True,1288,NA,NA
+Global,budget_common,F4,multi_under_30,0,False,NA,NA,NA
+Global,budget_common,F4,30,8,True,4043,2020-07-15 13:23:07,4013
+Global,budget_common,F4,60,8,True,4043,2020-07-15 13:23:46,3974
+Global,budget_common,F4,120,4,True,3052,2020-07-15 13:41:17,2923
+Global,budget_common,F4,300,0,False,NA,NA,NA
+Global,budget_full,F4,single,1,True,1288,NA,NA
+Global,budget_full,F4,multi_under_30,0,False,NA,NA,NA
+Global,budget_full,F4,30,8,True,4043,2020-07-15 13:23:07,4013
+Global,budget_full,F4,60,8,True,4043,2020-07-15 13:23:46,3974
+Global,budget_full,F4,120,4,True,3052,2020-07-15 13:41:17,2923
+Global,budget_full,F4,300,0,False,NA,NA,NA

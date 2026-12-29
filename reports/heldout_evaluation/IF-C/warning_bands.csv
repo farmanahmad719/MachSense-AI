@@ -1,0 +1,25 @@
+model,scenario,event,band,count,exists,earliest_lead_s,first_confirmation,confirmed_lead_s
+IF-C,primary_full,F4,single,10,True,23840,NA,NA
+IF-C,primary_full,F4,multi_under_30,35,True,46633,NA,NA
+IF-C,primary_full,F4,30,11,True,44095,2020-07-15 02:15:35,44065
+IF-C,primary_full,F4,60,0,False,NA,NA,NA
+IF-C,primary_full,F4,120,0,False,NA,NA,NA
+IF-C,primary_full,F4,300,0,False,NA,NA,NA
+IF-C,primary_common,F4,single,10,True,23840,NA,NA
+IF-C,primary_common,F4,multi_under_30,35,True,46633,NA,NA
+IF-C,primary_common,F4,30,11,True,44095,2020-07-15 02:15:35,44065
+IF-C,primary_common,F4,60,0,False,NA,NA,NA
+IF-C,primary_common,F4,120,0,False,NA,NA,NA
+IF-C,primary_common,F4,300,0,False,NA,NA,NA
+IF-C,budget_common,F4,single,4,True,23840,NA,NA
+IF-C,budget_common,F4,multi_under_30,30,True,46633,NA,NA
+IF-C,budget_common,F4,30,8,True,44095,2020-07-15 02:15:35,44065
+IF-C,budget_common,F4,60,0,False,NA,NA,NA
+IF-C,budget_common,F4,120,0,False,NA,NA,NA
+IF-C,budget_common,F4,300,0,False,NA,NA,NA
+IF-C,budget_full,F4,single,4,True,23840,NA,NA
+IF-C,budget_full,F4,multi_under_30,30,True,46633,NA,NA
+IF-C,budget_full,F4,30,8,True,44095,2020-07-15 02:15:35,44065
+IF-C,budget_full,F4,60,0,False,NA,NA,NA
+IF-C,budget_full,F4,120,0,False,NA,NA,NA
+IF-C,budget_full,F4,300,0,False,NA,NA,NA

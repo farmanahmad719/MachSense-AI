@@ -1,0 +1,29 @@
+{
+  "B": "2020-09-01 03:59:50.000000001",
+  "G": "2020-09-01 03:59:50",
+  "assumed_G": true,
+  "common": 362179,
+  "dtype": "datetime64[ns]",
+  "duplicates": 0,
+  "expected_rows": 364956,
+  "feature_provenance": {
+    "causality": "reports/final_temporal_causality_summary.csv",
+    "preparation": "Notebook 04 segment-aware temporal features required upstream",
+    "registry": "reports/baseline_feature_registry.csv",
+    "selection": "feature_selection_audit.csv"
+  },
+  "first": "2020-07-11 00:00:06",
+  "full_horizon": 364956,
+  "gaps": 91,
+  "invalid_states": 0,
+  "last": "2020-08-31 03:59:44",
+  "max_gap_s": 88833.0,
+  "median_s": 10.0,
+  "negative": 358771,
+  "positive": 6185,
+  "prevalence": 0.01694724843542783,
+  "processed_rows": 372979,
+  "rows": 364956,
+  "segments": 92,
+  "start": "2020-07-11 00:00:00"
+}

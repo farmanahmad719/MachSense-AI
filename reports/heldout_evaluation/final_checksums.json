@@ -1,0 +1,9 @@
+{
+  "checkpoints": "b4620b235d078a4be91ac361f06ee620fc1da222f72416a011cb3f78ec93410f",
+  "documents": {
+    "CODEX_STEP_15_COMPLETE_REPORT.md": "f1b955e14e0d500ffb3dbcc123d3e16b10b2311c25df489973225429045b5d6e",
+    "CODEX_STEP_15_INTERVIEW_PREP.md": "335a9221b150d4b4b097b9c48d8b45c9d5cf2ae8b98281bce3fa8f5052e4f465",
+    "notebooks/05_anomaly_detection.ipynb": "009326793df2cfbef35a344e0c7527b727be0bc8302fe7ecf0fbd6774688e1b9"
+  },
+  "manifest": "11349c7bdb5666897b355b288c9a31783cb00d7208b78a996acd360890c19ab3"
+}

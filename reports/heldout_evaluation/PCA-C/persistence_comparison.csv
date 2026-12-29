@@ -1,0 +1,5 @@
+model,scenario,raw,persistent,suppressed,episodes,suppression_pct
+PCA-C,primary_full,3234,1143,2091,78,64.656771799628942
+PCA-C,primary_common,3234,1143,2091,78,64.656771799628942
+PCA-C,budget_common,3128,1117,2011,74,64.290281329923275
+PCA-C,budget_full,3128,1117,2011,74,64.290281329923275

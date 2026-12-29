@@ -1,0 +1,17 @@
+{
+  "challengers": [
+    "IF-C",
+    "PCA-C"
+  ],
+  "conclusion": "One partially observed event. Earliest and sustained warning differ. No general reliability estimate.",
+  "eligible": [
+    "Global",
+    "IF-C",
+    "PCA-C"
+  ],
+  "production_ready": false,
+  "reference": [
+    "Global"
+  ],
+  "winner": null
+}

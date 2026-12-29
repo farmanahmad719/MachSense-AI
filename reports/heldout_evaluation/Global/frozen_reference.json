@@ -1,0 +1,47 @@
+{
+  "artifacts": {
+    "reports/statistical_baseline/baseline_parameters.csv": "44b0f2a922fa9e10414608a865c4f7571e1e23865906d5d53721814679ba9f13"
+  },
+  "budget_threshold": 3.1443386793426074,
+  "calibration": "finite validation normal, both labels zero, linear P99",
+  "configuration": "reports/statistical_baseline_v2/evaluation_configuration.json",
+  "configuration_sha256": "a26b160e37ca758d1e09969f1aaf7393945bd093a0193f33fad21a5cd086c227",
+  "direction": "higher, strict >",
+  "experiment": "Global",
+  "explanation": "signed Z",
+  "fallback": "none",
+  "family": "statistical_baseline_v2",
+  "feature_count": 6,
+  "features": [
+    "TP2",
+    "H1",
+    "DV_pressure",
+    "Reservoirs",
+    "Oil_temperature",
+    "Motor_current"
+  ],
+  "historical_report": "reports/statistical_baseline_v2",
+  "horizon_hours": 24,
+  "max_gap_seconds": 20,
+  "missing": "break runs and exposure for unavailable scores",
+  "model": "Global",
+  "persistence_seconds": 30,
+  "preprocessing": "float64 global Z",
+  "reference": "eligible normal training, both labels zero",
+  "reference_rows": 824754,
+  "representation": "analog",
+  "runtime": {
+    "bottleneck": "1.4.2",
+    "joblib": "1.4.2",
+    "matplotlib": "3.10.0",
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "psutil": "7.2.2",
+    "pyarrow": "19.0.0",
+    "python": "3.13.5",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.15.3"
+  },
+  "schema_sha256": "a2b9559e60ef0b675f90bb56cd01cff75d2ee661dbee9e3bc203901a246e27f8",
+  "threshold": 3.1443386793426074
+}

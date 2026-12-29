@@ -1,0 +1,30 @@
+file,title,scope,interpretation
+sampling.png,Recording coverage and interval distributions,"Global / IF-C / PCA-C   |   Primary, available rows",Median 10 s. The 91 long gaps exclude time from exposure.
+quality.png,Temporal inputs and evaluation labels,"Global / IF-C / PCA-C   |   Primary, available rows","Longer rolling features lose 2,777 rows. Positives occupy 1.69% of all rows."
+availability.png,Scoring availability and missing positions,"Global / IF-C / PCA-C   |   Primary, available rows",Temporal availability equals the common mask. Available rows sampled for display.
+Global_scores.png,"Global score distribution, timeline and activations","Global   |   Primary available, dashed cutoff",30 ties remain below the strict decision boundary.
+IF-C_scores.png,"IF-C score distribution, timeline and activations","IF-C   |   Primary available, dashed cutoff","166 episodes follow 3,638 crossings."
+PCA-C_scores.png,"PCA-C score distribution, timeline and activations","PCA-C   |   Primary available, dashed cutoff","78 episodes follow 3,234 crossings."
+z.png,Global sensor deviations,"Global / IF-C / PCA-C   |   Primary, available rows",DV_pressure dominates the first matched peak. Attribution does not identify cause.
+residual.png,PCA-C first matched peak,"Global / IF-C / PCA-C   |   Primary, available rows",Motor current rolling variation contributes the largest squared residual.
+spe.png,PCA-C subspace and residual diagnostics,"Global / IF-C / PCA-C   |   Primary, available rows",Every 50th row. Only SPE divided by 30 drives alerts.
+curves.png,ROC and precision–recall curves,"Global / IF-C / PCA-C   |   Primary, available rows",All AP values exceed prevalence. No operating point selected from curves.
+confusion.png,Point classification counts,All frozen scenarios,Negative rows dominate every scenario. Shading uses log counts.
+rates.png,Point metrics and prevalence,"Global / IF-C / PCA-C   |   Primary, available rows",Low point recall coexists with event detection.
+persistence.png,Readings and episodes,"Global / IF-C / PCA-C   |   Primary, available rows",IF-C suppresses the greatest share of raw readings.
+workload.png,Episodes per monitored day,"Global / IF-C / PCA-C   |   Primary, available rows",Global generated the lowest review workload.
+matches.png,Episode counts,"Global / IF-C / PCA-C   |   Primary, available rows",56 IF-C matches refer to one event.
+coverage.png,Coverage (%),"Global / IF-C / PCA-C   |   Primary, available rows","Row availability exceeds 99%, yet only about 71% of F4 was monitored."
+reliability.png,"Duration, lead and exposure","Global / IF-C / PCA-C   |   Primary, available rows",IF-C warns first but no matched episode lasts beyond 30 s.
+daily.png,Daily activations,"Global / IF-C / PCA-C   |   Primary, available rows",Matches cluster on F4. Blank dates may lack exposure.
+F4_1440.png,F4  |  Final 1440 minutes,"Global / IF-C / PCA-C   |   Primary, available rows",Dots show observed rows only. Dashed cutoffs alone do not establish persistence.
+F4_60.png,F4  |  Final 60 minutes,"Global / IF-C / PCA-C   |   Primary, available rows",Dots show observed rows only. Dashed cutoffs alone do not establish persistence.
+F4_30.png,F4  |  Final 30 minutes,"Global / IF-C / PCA-C   |   Primary, available rows",Dots show observed rows only. Dashed cutoffs alone do not establish persistence.
+F4_10.png,F4  |  Final 10 minutes,"Global / IF-C / PCA-C   |   Primary, available rows",Dots show observed rows only. Dashed cutoffs alone do not establish persistence.
+ties.png,Threshold ties and strict crossings,"Primary and diagnostic, full and common",Global alone has exact ties on available rows.
+transfer.png,Diagnostic cutoffs and operational transfer,"Primary and diagnostic, full and common","All detect F4. PCA-C lead falls to 5,996 s under its diagnostic cutoff."
+shift.png,Validation to test,"Global / IF-C / PCA-C   |   Primary, available rows",Normal exceedance fell for all three. PCA-C unmatched rate rose slightly.
+lead.png,Lead and ranking across periods,"Global / IF-C / PCA-C   |   Primary, available rows",PCA-C lost lead while ranking improved. Each period has a different event.
+heatmap.png,Test point metrics and absolute changes,"Global / IF-C / PCA-C   |   Primary, available rows",ROC areas improved substantially. Correlated points limit inference.
+distributions.png,Temporal score distributions,IF-C and PCA-C   |   Available rows before thresholding,PCA-C mean fell more than its median. No test cutoff estimated.
+tradeoff.png,"Workload, lead and suppression","Global / IF-C / PCA-C   |   Primary, available rows",IF-C combines the earliest activation with the highest daily burden.
