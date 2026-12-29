@@ -1,0 +1,39 @@
+{
+  "start": "2020-02-01 00:00:00",
+  "horizons_hours": [
+    1,
+    6,
+    12,
+    24
+  ],
+  "exclusive": true,
+  "folds": [
+    {
+      "fold": 1,
+      "train_end": "2020-05-01 00:00:00",
+      "evaluation_start": "2020-05-01 00:00:00",
+      "evaluation_end": "2020-06-01 00:00:00",
+      "train_events": [
+        "F1"
+      ],
+      "evaluation_event": "F2"
+    },
+    {
+      "fold": 2,
+      "train_end": "2020-06-01 00:00:00",
+      "evaluation_start": "2020-06-01 00:00:00",
+      "evaluation_end": "2020-07-11 00:00:00",
+      "train_events": [
+        "F1",
+        "F2"
+      ],
+      "evaluation_event": "F3"
+    }
+  ],
+  "maturity": "Known binary target, inactive, t+H strictly before side end, t+H <= sensor proxy G",
+  "G": "2020-09-01 03:59:50",
+  "maintenance_verified": false,
+  "history": "Full ordered side before target masks. Reset at side start, segment change or gap >20s. Missing input invalidates dependent windows.",
+  "recovery": "No verified release times. Retain inactive rows provisionally, audit first post-event sample and flag possible recovery effects.",
+  "unavailable": "Exclude unknown outcomes. Abstain on unavailable features and break exposure and alert runs."
+}

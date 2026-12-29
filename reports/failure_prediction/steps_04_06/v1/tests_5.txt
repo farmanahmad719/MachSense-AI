@@ -1,0 +1,15 @@
+test_blocked (test_forecast_features.FeatureTests.test_blocked) ... ok
+test_exact_gap_limit (test_forecast_features.FeatureTests.test_exact_gap_limit) ... ok
+test_fold_reset (test_forecast_features.FeatureTests.test_fold_reset) ... ok
+test_formula (test_forecast_features.FeatureTests.test_formula) ... ok
+test_future_invariance (test_forecast_features.FeatureTests.test_future_invariance) ... ok
+test_gap (test_forecast_features.FeatureTests.test_gap) ... ok
+test_keys (test_forecast_features.FeatureTests.test_keys) ... ok
+test_missing (test_forecast_features.FeatureTests.test_missing) ... ok
+test_order (test_forecast_features.FeatureTests.test_order) ... ok
+test_segment (test_forecast_features.FeatureTests.test_segment) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.039s
+
+OK

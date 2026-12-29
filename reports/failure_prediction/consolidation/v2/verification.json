@@ -1,0 +1,31 @@
+{
+  "verified_records": {
+    "archives": 9,
+    "prior_records": 8,
+    "reports/failure_prediction/consolidation/v1/integrity_verification.json": 8,
+    "reports/failure_prediction/feasibility/v1/before.json": 756,
+    "reports/failure_prediction/target_verification/v1/input_hashes.json": 33,
+    "reports/failure_prediction/feasibility/v1/artifact_integrity_manifest.json": 33,
+    "reports/failure_prediction/target_verification/v1/manifest.json": 11,
+    "reports/failure_prediction/class_imbalance/v1/manifest.json": 8,
+    "reports/failure_prediction/steps_04_06/v1/artifact_integrity_manifest.json": 24
+  },
+  "step2_inputs": 33,
+  "step4_history": 808,
+  "rejected_wrong_digests": 5,
+  "cells": 112,
+  "mapped": 111,
+  "code": 40,
+  "outputs": 40,
+  "links": 17,
+  "structural_validation": "pass",
+  "historical_notebook_execution": false,
+  "migration_files_sha256": {
+    "scripts/notebook06_archive.py": "0eb5a5294438c64bfe8f3d4bc6f599f87caaa98673695a9aa37bc02922d5003e",
+    "scripts/verify_targets.py": "93ed52970ffc2cb8b8624d13444fe30912eb974535b45c3cea367d95fba75ff6",
+    "scripts/forecast_folds.py": "83a80e7bd7132cc2d4625184757688c3ecadc3af8f2e7d6f6374141f9a010990",
+    "scripts/publish_feasibility.py": "e8d28e33ccccb4983e57aac2c72ac21568c36d841766959da9d42daa38d59c6c",
+    "reports/failure_prediction/consolidation/v2/migration_manifest.json": "120349473ae098527f33544079c13bae7a9434d4046b07430a0f94c33403b55d",
+    "reports/failure_prediction/consolidation/v2/cell_mapping.csv": "9e718556e60228d2af68afd23c9667598f38014c657ca73541ec11dc418c499b"
+  }
+}

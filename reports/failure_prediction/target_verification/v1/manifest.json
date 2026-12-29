@@ -1,0 +1,22 @@
+{
+  "historical_files_matched": 756,
+  "step1_files_matched": 33,
+  "tests": {
+    "passed": 15,
+    "failed": 0,
+    "skipped": 0
+  },
+  "sha256": {
+    "notebooks/06_failure_prediction_step_02.ipynb": "0c4ea59912dc40d386c1377854070c5c112140c12567b84d6be57e4d2a331d8b",
+    "scripts/verify_targets.py": "72d14fb81b13f30e03b887aeab5bb4dadbd545b40265f3818bd3d7daa65e6402",
+    "tests/test_target_verification.py": "1ae819473f7854ca4dca680ea1bac850e058a09706711ad0714e34ca99ca7db7",
+    "CODEX_NOTEBOOK_06_STEP_02_REPORT.md": "5544493ca3ed17f6b6d52e91a5867acad429b27231272faa80b08ab47a063635",
+    "reports/failure_prediction/target_verification/v1/automated_tests.txt": "55bfae8bf70871aa5d5bafd946e72bc71e212bff6a70b61ca4a7aa7de8b6f894",
+    "reports/failure_prediction/target_verification/v1/excluded_rows.png": "be141636e8d54e7f801eab1629a221138a9a0ade754ebe0bb00adae64542676f",
+    "reports/failure_prediction/target_verification/v1/input_hashes.json": "0a3b91eefa4ff7136246d333e41ba6e86396b28987057cf5383c90f5b522f076",
+    "reports/failure_prediction/target_verification/v1/lag_checks.csv": "a4746d5f4b940ce0ff83e1680d8ac80ef5b90fb834b26bc9f327e1086eed22ab",
+    "reports/failure_prediction/target_verification/v1/target_eligibility_summary.csv": "9da54d5a72adc4543de2a7acbfe0068c56b6d091b15c480801c14a2f322c2731",
+    "reports/failure_prediction/target_verification/v1/target_specification.json": "7e51f5e99e5c55df128d4a90de12e6594726ca7a839fed122d692d4930aa9ed6",
+    "reports/failure_prediction/target_verification/v1/timestamp_alignment.csv": "e6d8a90c1457a85199bda7d3ff7fcb0d741c8313301c4ae329c7b3ed631d2094"
+  }
+}

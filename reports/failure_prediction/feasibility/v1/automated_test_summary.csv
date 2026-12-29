@@ -1,0 +1,11 @@
+suite,passed,failed,skipped
+scripts.check_feasibility,26,0,0
+tests.test_anomaly_inference.Alerts,21,0,0
+tests.test_anomaly_inference.Inference,39,0,0
+tests.test_anomaly_inference.Registry,21,0,0
+tests.test_evaluation.EvaluationTests,12,0,0
+tests.test_heldout_evaluation.FrozenTests,47,0,0
+tests.test_isolation_forest.ForestTests,0,0,27
+tests.test_model_comparison.ComparisonTests,36,0,0
+tests.test_pca_detector.PCATests,0,0,45
+tests.test_state_aware.StateTests,0,0,26

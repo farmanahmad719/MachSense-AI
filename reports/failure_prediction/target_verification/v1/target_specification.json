@@ -1,0 +1,64 @@
+{
+  "status": "PENDING_HUMAN_APPROVAL",
+  "scope": "Historical reproduction on train and validation only",
+  "heldout_locked": true,
+  "source": "processed partition before any feature or model-ready filtering",
+  "key": [
+    "dataset_split",
+    "timestamp"
+  ],
+  "require": "Unique increasing timestamps and matching segment_id",
+  "active": "Unavailable throughout inclusive [start,end]",
+  "positive": "Nearest documented onset f satisfies t < f <= t+H on eligible rows",
+  "negative": "Eligible with no documented onset in (t,t+H]",
+  "eligibility": "Outside active failure and t+H < B and t+H <= G. Otherwise NA, even for a known onset.",
+  "historical_G": "2020-09-01 03:59:50 from saved sensor endpoint only",
+  "maintenance_log_coverage_verified": false,
+  "prospective_rule": "Require confirmed log coverage throughout (t,t+H]. With incomplete or unknown coverage abstain.",
+  "boundaries_exclusive": {
+    "train": "2020-06-01 00:00:00",
+    "validation": "2020-07-11 00:00:00"
+  },
+  "horizons": [
+    {
+      "hours": 1,
+      "column": "failure_within_1h",
+      "dtype": "nullable binary",
+      "exclusive_observation_cutoffs": {
+        "train": "2020-05-31 23:00:00",
+        "validation": "2020-07-10 23:00:00"
+      },
+      "model_ready_complete": false
+    },
+    {
+      "hours": 6,
+      "column": "failure_within_6h",
+      "dtype": "nullable binary",
+      "exclusive_observation_cutoffs": {
+        "train": "2020-05-31 18:00:00",
+        "validation": "2020-07-10 18:00:00"
+      },
+      "model_ready_complete": false
+    },
+    {
+      "hours": 12,
+      "column": "failure_within_12h",
+      "dtype": "nullable binary",
+      "exclusive_observation_cutoffs": {
+        "train": "2020-05-31 12:00:00",
+        "validation": "2020-07-10 12:00:00"
+      },
+      "model_ready_complete": false
+    },
+    {
+      "hours": 24,
+      "column": "failure_within_24h",
+      "dtype": "nullable binary",
+      "exclusive_observation_cutoffs": {
+        "train": "2020-05-31 00:00:00",
+        "validation": "2020-07-10 00:00:00"
+      },
+      "model_ready_complete": true
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+test_active_unknown (test_forecast_folds.FoldTests.test_active_unknown) ... ok
+test_duplicate (test_forecast_folds.FoldTests.test_duplicate) ... ok
+test_event_overlap (test_forecast_folds.FoldTests.test_event_overlap) ... ok
+test_long_purge (test_forecast_folds.FoldTests.test_long_purge) ... ok
+test_maturity_equality (test_forecast_folds.FoldTests.test_maturity_equality) ... ok
+test_no_support (test_forecast_folds.FoldTests.test_no_support) ... ok
+test_reversed (test_forecast_folds.FoldTests.test_reversed) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.008s
+
+OK

@@ -1,0 +1,32 @@
+{
+  "processed/train": {
+    "rows": 856832,
+    "targets": [
+      "failure_within_1h",
+      "failure_within_6h",
+      "failure_within_12h",
+      "failure_within_24h"
+    ]
+  },
+  "model_ready/train": {
+    "rows": 838521,
+    "targets": [
+      "failure_within_24h"
+    ]
+  },
+  "processed/validation": {
+    "rows": 287137,
+    "targets": [
+      "failure_within_1h",
+      "failure_within_6h",
+      "failure_within_12h",
+      "failure_within_24h"
+    ]
+  },
+  "model_ready/validation": {
+    "rows": 262665,
+    "targets": [
+      "failure_within_24h"
+    ]
+  }
+}

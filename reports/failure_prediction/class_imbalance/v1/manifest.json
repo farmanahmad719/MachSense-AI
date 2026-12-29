@@ -1,0 +1,18 @@
+{
+  "prior_outputs_matched": 44,
+  "tests": {
+    "passed": 12,
+    "failed": 0,
+    "skipped": 0
+  },
+  "sha256": {
+    "notebooks/06_failure_prediction_step_03.ipynb": "de9bf74e784319ad90e434b76c34fb403a51bbb7da29d6b3fc77d00870eba6be",
+    "scripts/imbalance_strategy.py": "eceb1c7e018d3ecc3ec2824e0e61e2c94baca659c2dbee33533d6bcb4bd6592a",
+    "tests/test_imbalance_strategy.py": "c209080280735b86aaa630e2e94f5912ff7402717f340f3052250f7835522a93",
+    "CODEX_NOTEBOOK_06_STEP_03_REPORT.md": "aa2377d1d2146c90c050827341511faec3671562330e1d8bba8e315a95ab2a90",
+    "reports/failure_prediction/class_imbalance/v1/automated_tests.txt": "8beabb65bd94765774b71f1292b021e1ec45f2720b05cf7c118a3548d57e7d28",
+    "reports/failure_prediction/class_imbalance/v1/class_weight_comparison.csv": "a27928ff52395430297d142e001fc6cfa201cdf2cbffabdb95961f4dd6289c3a",
+    "reports/failure_prediction/class_imbalance/v1/event_shares.png": "e0a5b41b05b9b21b09ff4f35db4983d34dd4567d2956477eefa6c175ea4a2a35",
+    "reports/failure_prediction/class_imbalance/v1/weighting_specification.json": "c959278800750044f749f6414c56dd94fe7a8dbfeabe5c6d752bf06e7a4b563f"
+  }
+}

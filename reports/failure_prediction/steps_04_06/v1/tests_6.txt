@@ -1,0 +1,13 @@
+test_analytical (test_forecast_baselines.ReferenceTests.test_analytical) ... ok
+test_constant (test_forecast_baselines.ReferenceTests.test_constant) ... ok
+test_empty_training (test_forecast_baselines.ReferenceTests.test_empty_training) ... ok
+test_evaluation_independence (test_forecast_baselines.ReferenceTests.test_evaluation_independence) ... ok
+test_invalid (test_forecast_baselines.ReferenceTests.test_invalid) ... ok
+test_no_exposure (test_forecast_baselines.ReferenceTests.test_no_exposure) ... ok
+test_one_class (test_forecast_baselines.ReferenceTests.test_one_class) ... ok
+test_silence (test_forecast_baselines.ReferenceTests.test_silence) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.035s
+
+OK

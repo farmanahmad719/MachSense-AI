@@ -1,0 +1,3 @@
+split,adjacent_pairs,breaks,TP2_lag1,COMP_changes
+train,856637,194,0.9426096238774977,19484
+validation,287074,62,0.9543927077613433,5974

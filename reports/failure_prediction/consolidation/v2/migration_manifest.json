@@ -1,0 +1,71 @@
+{
+  "version": 2,
+  "canonical": "notebooks/06_failure_prediction.ipynb",
+  "purpose": "Digests identify archived snapshots only. The active notebook is appendable.",
+  "snapshots": {
+    "notebooks/06_failure_prediction.ipynb": {
+      "archive": "archive/notebooks/failure_prediction/06_failure_prediction.ipynb",
+      "sha256": "dc910f54696df7c40b4c8ad29f489dce805d10cd1f7f1cf6941033ee8b855741",
+      "bytes": 1092058,
+      "previously_manifested": true
+    },
+    "notebooks/06_failure_prediction_consolidated.ipynb": {
+      "archive": "archive/notebooks/failure_prediction/06_failure_prediction_consolidated.ipynb",
+      "sha256": "c75f4d950c46da780996e5505903b578ed871a71c11ea71543baead7b6e4b6b3",
+      "bytes": 1146334,
+      "previously_manifested": false
+    },
+    "notebooks/06_failure_prediction_step_02.ipynb": {
+      "archive": "archive/notebooks/failure_prediction/06_failure_prediction_step_02.ipynb",
+      "sha256": "0c4ea59912dc40d386c1377854070c5c112140c12567b84d6be57e4d2a331d8b",
+      "bytes": 6395,
+      "previously_manifested": true
+    },
+    "notebooks/06_failure_prediction_step_03.ipynb": {
+      "archive": "archive/notebooks/failure_prediction/06_failure_prediction_step_03.ipynb",
+      "sha256": "de9bf74e784319ad90e434b76c34fb403a51bbb7da29d6b3fc77d00870eba6be",
+      "bytes": 4178,
+      "previously_manifested": true
+    },
+    "notebooks/06_failure_prediction_steps_04_06.ipynb": {
+      "archive": "archive/notebooks/failure_prediction/06_failure_prediction_steps_04_06.ipynb",
+      "sha256": "bea736f5639b97a68aadf3f7e0b24c70372c872eee758f21a0e04d6cb081141b",
+      "bytes": 18990,
+      "previously_manifested": true
+    },
+    "scripts/verify_targets.py": {
+      "archive": "archive/notebooks/failure_prediction/support/verify_targets.py.snapshot",
+      "sha256": "72d14fb81b13f30e03b887aeab5bb4dadbd545b40265f3818bd3d7daa65e6402",
+      "bytes": 7575,
+      "previously_manifested": true
+    },
+    "scripts/forecast_folds.py": {
+      "archive": "archive/notebooks/failure_prediction/support/forecast_folds.py.snapshot",
+      "sha256": "52c97e3c1c2a27565549a281b1df1f7424a01ad37fac142a184bd15a27da9b89",
+      "bytes": 7711,
+      "previously_manifested": true
+    },
+    "scripts/publish_feasibility.py": {
+      "archive": "archive/notebooks/failure_prediction/support/publish_feasibility.py.snapshot",
+      "sha256": "ab3f88643ef9e3e5576db3b686f19e87bb9ca89b2ddcfaa04f19773f580c5c62",
+      "bytes": 31015,
+      "previously_manifested": true
+    },
+    "CODEX_NOTEBOOK_06_CONSOLIDATION_REPORT.md": {
+      "archive": "archive/notebooks/failure_prediction/support/CODEX_NOTEBOOK_06_CONSOLIDATION_REPORT.md",
+      "sha256": "5894a1c307edf1fd6503436256ffb12b1e950106037cdf535309fda2f6da9689",
+      "bytes": 2798,
+      "previously_manifested": false
+    }
+  },
+  "prior_records": {
+    "reports/failure_prediction/consolidation/v1/integrity_verification.json": "5ab0b307548c503079dddc875fe9ef57301cb196db3cd1bbfecad70d6de6e43d",
+    "reports/failure_prediction/consolidation/v1/cell_mapping.csv": "c3f44c7f5809b4fa3097d4861db3f9558d68f596e833d0ca5d95d6b9a71c1ac2",
+    "reports/failure_prediction/feasibility/v1/before.json": "bf4481cc705e6aa1f61f4a0ce7a3abfb39139924ef31083929382ab536486539",
+    "reports/failure_prediction/target_verification/v1/input_hashes.json": "0a3b91eefa4ff7136246d333e41ba6e86396b28987057cf5383c90f5b522f076",
+    "reports/failure_prediction/feasibility/v1/artifact_integrity_manifest.json": "c0e88374d96461c24f828560e0c1e940998b2c722caa60fb4129e6cba89d7af6",
+    "reports/failure_prediction/target_verification/v1/manifest.json": "5f22179880f3a29d030fd42fedebc43facb8ec90516278424184373c6df44645",
+    "reports/failure_prediction/class_imbalance/v1/manifest.json": "7075ca43ced6ba855fcd91078b8be23362996739a70bc0fddb78297778edce0e",
+    "reports/failure_prediction/steps_04_06/v1/artifact_integrity_manifest.json": "985c45041f94f13e76a904e4fb4e4ff3f83b3f22ca0da871182ad82169e576f3"
+  }
+}

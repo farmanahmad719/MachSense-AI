@@ -1,2 +1,24 @@
 # Preserve the exact bytes covered by the comparison manifest.
 reports/model_comparison/** -text
+
+# Preserve Notebook 06 evidence and hashed sources across checkout platforms.
+archive/notebooks/failure_prediction/** -text whitespace=cr-at-eol
+reports/failure_prediction/** -text whitespace=cr-at-eol
+CODEX_NOTEBOOK_06_STEP_*.md -text whitespace=cr-at-eol
+scripts/check_feasibility.py -text whitespace=cr-at-eol
+scripts/forecast_baselines.py -text whitespace=cr-at-eol
+scripts/forecast_features.py -text whitespace=cr-at-eol
+scripts/forecast_folds.py -text whitespace=cr-at-eol
+scripts/imbalance_strategy.py -text whitespace=cr-at-eol
+tests/test_forecast_*.py -text whitespace=cr-at-eol
+tests/test_imbalance_strategy.py -text whitespace=cr-at-eol
+tests/test_target_verification.py -text whitespace=cr-at-eol
+
+# These six SHA-256-pinned files include original blank lines at EOF.
+# Keep their exact bytes and check all other whitespace normally.
+archive/notebooks/failure_prediction/support/publish_feasibility.py.snapshot -text whitespace=cr-at-eol,-blank-at-eof
+archive/notebooks/failure_prediction/support/verify_targets.py.snapshot -text whitespace=cr-at-eol,-blank-at-eof
+scripts/failure_feasibility.py -text whitespace=cr-at-eol,-blank-at-eof
+scripts/notebook06_archive.py -text whitespace=cr-at-eol,-blank-at-eof
+scripts/publish_feasibility.py -text whitespace=cr-at-eol,-blank-at-eof
+scripts/verify_targets.py -text whitespace=cr-at-eol,-blank-at-eof

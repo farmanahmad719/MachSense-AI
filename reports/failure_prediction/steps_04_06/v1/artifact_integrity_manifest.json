@@ -1,0 +1,36 @@
+{
+  "prior_entries_verified": 808,
+  "tests_passed": [
+    7,
+    10,
+    8
+  ],
+  "failed": 0,
+  "skipped": 0,
+  "sha256": {
+    "notebooks/06_failure_prediction_steps_04_06.ipynb": "bea736f5639b97a68aadf3f7e0b24c70372c872eee758f21a0e04d6cb081141b",
+    "CODEX_NOTEBOOK_06_STEP_04_REPORT.md": "a6bf84e0ad6fb4056b6c94165a97f11b43699a7081c09866b794c54d9cee9bed",
+    "CODEX_NOTEBOOK_06_STEP_05_REPORT.md": "773c547c350fb6d07cfa4bc7901bfd84097a90b9848d345f38acb291fb517c4b",
+    "CODEX_NOTEBOOK_06_STEP_06_REPORT.md": "503c2a2cf1db4b156a4d9a10e3e664451df81ddbd763b97d856cc1184112fe98",
+    "scripts/forecast_folds.py": "52c97e3c1c2a27565549a281b1df1f7424a01ad37fac142a184bd15a27da9b89",
+    "tests/test_forecast_folds.py": "47afd4322716a0922390cdd2c2f15c68c72fbd3f4e53b9191b20ab9de6ac973a",
+    "scripts/forecast_features.py": "b6761ad983704a16dedb9bc1110f6176fd59ad85020f4a1d32520611287d2bbd",
+    "tests/test_forecast_features.py": "1226544f2d83aa0191218b04ff4dcb9f79f07c7a5ea7b6e9e21385f0992cee61",
+    "scripts/forecast_baselines.py": "3a55c087245fe4d80a1c91b0c61e6e7c02b8fbc3427d75e3197e4dd77aac1143",
+    "tests/test_forecast_baselines.py": "18ecaa6210045dff0672ff1a67f6618a37e5eeaf1e518a4d885534059c0b5dda",
+    "reports/failure_prediction/steps_04_06/v1/feature_availability.csv": "fa38c0c848ad327c66ee3b04b6b977b6e88f3c04f7f59230e90486163f398e1a",
+    "reports/failure_prediction/steps_04_06/v1/feature_coverage.csv": "4001918357c0915644c1f02aef236d6097ac293e4af8dcacc87cb02fe3b3e7ee",
+    "reports/failure_prediction/steps_04_06/v1/feature_leakage_audit.csv": "5bc57abaa9ca0150201b1fd97a7e9e1e25b0d2a8fe97664091122e2293fccce2",
+    "reports/failure_prediction/steps_04_06/v1/feature_specification.json": "f9d0b2f0a8e5b34787829cf8f2c63826452981a114803ec308405de7293d5b90",
+    "reports/failure_prediction/steps_04_06/v1/fold_coverage.csv": "bbe3d4ed5e7a37eec6e3f9d144693731074528ac9589de08c208bb0342282b6a",
+    "reports/failure_prediction/steps_04_06/v1/fold_specification.json": "61b35cdeeeaf91324c389882eb0b3e9b1ded943c8f9258a20e9c1a655e64e11b",
+    "reports/failure_prediction/steps_04_06/v1/fold_summary.csv": "5529c8b092d0a478a6e0a722982e228065fcbb0047066fb165d097d18b33d2f6",
+    "reports/failure_prediction/steps_04_06/v1/naive_baseline_comparison.csv": "e8efa040c4398f843a0d68c1d0ec59692db31d21058c5053582f8b0f4daa58ad",
+    "reports/failure_prediction/steps_04_06/v1/proposed_supervised_evaluation_protocol.json": "44a2aeeafbf7ea3e62366d727430fe8eb584d962890aefd4e71238f46eeb77d7",
+    "reports/failure_prediction/steps_04_06/v1/proposed_supervised_evaluation_protocol.md": "6f5b95ba03fc9ef9d455682908f3e852351fa574fc48eec2fa964244c1be67ed",
+    "reports/failure_prediction/steps_04_06/v1/recovery.csv": "de740abea9ea16c809f19b5056c86ab46fcceb95a04a3c74aa0d1b1c13b3a5c3",
+    "reports/failure_prediction/steps_04_06/v1/tests_4.txt": "a95a117086d8ede3b2bafbbc98c2f7e3e56c5665081f620470cc7b3a3cda0add",
+    "reports/failure_prediction/steps_04_06/v1/tests_5.txt": "18a435b0a4c4a128d5d803e4652dcc79945538a49ef80e3587db09d18c79f750",
+    "reports/failure_prediction/steps_04_06/v1/tests_6.txt": "6c4ee392544ef528709797e6752b6f5f9bb46557cbbcdf860c42672b010e0871"
+  }
+}
