@@ -8,7 +8,9 @@ def evidence():
     _,_,hashes,_ = verify_runs()
     require(hashes==read(OUT/'artifact_hashes.json'),'artifact set')
     notebook=ROOT/'notebooks/06_failure_prediction.ipynb'
-    doc=read(notebook)
+    from scripts.notebook_history import evidence as historical
+    sealed=read(OUT/'manifest.json')['shared']
+    doc=read(historical(notebook.relative_to(ROOT).as_posix(),sealed[notebook.relative_to(ROOT).as_posix()]))
     cells=doc['cells']
     require(len(set(c['id'] for c in cells))==len(cells),'duplicate cells')
     nbformat.validate(nbformat.from_dict(doc))
@@ -30,7 +32,7 @@ def evidence():
     paths=[notebook,PLAN,PRE/'audit.json',PRE/'comparison.csv',ROOT/'src/evaluate.py',
         ROOT/'src/anomaly_alerts.py']+[ROOT/'scripts'/f'{name}.py' for name in
         ['append_review','development_diagnostics','ranking_contract','verify_development_review']]
-    result['shared']={f.relative_to(ROOT).as_posix():digest(f) for f in paths}
+    result['shared']={name:digest(historical(name,sealed[name])) for name in (f.relative_to(ROOT).as_posix() for f in paths)}
     result['through_step_9_cells_sha256']=sha256(json.dumps(cells[:-9],sort_keys=True).encode()).hexdigest()
     return result
 

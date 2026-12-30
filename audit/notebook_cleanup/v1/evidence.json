@@ -1,0 +1,58 @@
+{
+ "notebooks/05_anomaly_detection.ipynb": {
+  "89d120813989870206ea0c61eca0269aa1111ab0ca21cef0471436d2a04b2bbe": "archive/notebooks/anomaly_detection/steps_01_16/v1/05_anomaly_detection.ipynb"
+ },
+ "notebooks/06_failure_prediction.ipynb": {
+  "22b8785bf0e858cd569a6662a0ec84480736f3e5ea7daac8a3686dad4241c74c": "archive/notebooks/failure_prediction/steps_01_16/v1/06_failure_prediction.ipynb",
+  "89818578943130e151abec61156c3012e042b5184a23ecbc74db3956a68cffe0": "archive/notebooks/failure_prediction/steps_01_12/v1/06_failure_prediction.ipynb",
+  "9562fc461edac611d0af82e235632591c8d7b5054ee1ca7bb0aabc6b6c8dd0f2": "archive/notebooks/failure_prediction/steps_01_15/v1/06_failure_prediction.ipynb"
+ },
+ "src/heldout_evaluation.py": {
+  "c8464542f3b215dbede6fcc9a04e100277fa1102b22443c6d3e6fa2ed9f9ffb7": "audit/notebook_cleanup/v1/sources/heldout_evaluation.py.snapshot"
+ },
+ "src/model_comparison.py": {
+  "de88d7211e34b5e1759ef57b46016cedba28957e76159761e44c667c9bb7ad2b": "audit/notebook_cleanup/v1/sources/model_comparison.py.snapshot"
+ },
+ "tests/test_model_comparison.py": {
+  "246feb5aa1484577d1c8105f53cd515aa4c3e34a1616a84245a2764b9eff6357": "audit/notebook_cleanup/v1/sources/test_model_comparison.py.snapshot"
+ },
+ "scripts/anomaly_audit.py": {
+  "c5ab2882f60ef4e8e9ee4a982666e554ed90ba8cafffbaba314a0c5649ece922": "audit/notebook_cleanup/v1/sources/anomaly_audit.py.snapshot"
+ },
+ "scripts/notebook06_archive.py": {
+  "0eb5a5294438c64bfe8f3d4bc6f599f87caaa98673695a9aa37bc02922d5003e": "audit/notebook_cleanup/v1/sources/notebook06_archive.py.snapshot"
+ },
+ "scripts/verify_development_review.py": {
+  "47031d7c5827c16817370e240aee9fb9080263e0b4d35d3dbecc8aec820ad31b": "audit/notebook_cleanup/v1/sources/verify_development_review.py.snapshot"
+ },
+ "scripts/operational_freeze.py": {
+  "b9836163b7111aaf8d5c7e93ca053b9127022e0cd057781553d1a1899a62529a": "audit/notebook_cleanup/v1/sources/operational_freeze.py.snapshot"
+ },
+ "scripts/verify_mentor_review.py": {
+  "65935fed3057accf8d7cd8fe779500d95fae7bce7cdef3bc2e2a68ed9ffa2b4d": "audit/notebook_cleanup/v1/sources/verify_mentor_review.py.snapshot"
+ },
+ "scripts/inference_package.py": {
+  "2efe5a56761355c3bbaa675ffc93e466fe47661a3f38d85a8e8c506e41e6821a": "audit/notebook_cleanup/v1/sources/inference_package.py.snapshot"
+ },
+ "scripts/failure_audit.py": {
+  "2063b5612f38248f187bfbe3737b9cd5b6ff7e631e57caecf852122a157ffc7e": "audit/notebook_cleanup/v1/sources/failure_audit.py.snapshot"
+ },
+ "scripts/failure_feasibility.py": {
+  "3369ece57a9eeb8ebbbe396bcbbd9a530f191b1023b4ee211d340fd67d5ed488": "audit/notebook_cleanup/v1/sources/failure_feasibility.py.snapshot"
+ },
+ "scripts/append_review.py": {
+  "6f2fc49de66a4c2817066ed7f797f1e432e3debde355beaa12907ef323b241d4": "audit/notebook_cleanup/v1/sources/append_review.py.snapshot"
+ },
+ "scripts/review_sections.py": {
+  "42bea31f36e062e3450f27391a643279288073193fb983d856d0d3bb79d2ba07": "audit/notebook_cleanup/v1/sources/review_sections.py.snapshot"
+ },
+ "scripts/step16_sections.py": {
+  "64ae9c92f43f686b811ab1172249b503ee34e99e9774b8415454a857085ac876": "audit/notebook_cleanup/v1/sources/step16_sections.py.snapshot"
+ },
+ "scripts/ranking_notebook.py": {
+  "ea76ff1fb3d88d47dfdb398e9b2bf3402bdc39e8ac955f407ccbf1f6d1a49d9a": "audit/notebook_cleanup/v1/sources/ranking_notebook.py.snapshot"
+ },
+ "scripts/publish_feasibility.py": {
+  "e8d28e33ccccb4983e57aac2c72ac21568c36d841766959da9d42daa38d59c6c": "audit/notebook_cleanup/v1/sources/publish_feasibility.py.snapshot"
+ }
+}

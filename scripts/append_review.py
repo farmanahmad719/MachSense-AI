@@ -2,7 +2,6 @@
 
 import json
 from pathlib import Path
-import nbformat
 from IPython.core.interactiveshell import InteractiveShell
 from IPython.utils.capture import capture_output
 
@@ -21,6 +20,8 @@ evidence = root / 'reports/failure_prediction/steps_10_12/v1'
 
 def append(step, title, code, note):
     doc = json.loads(FILE.read_bytes())
+    from scripts.validate_notebooks import validate
+    validate(doc)
     completed = doc["metadata"]["mach_sense"]["completed_steps"]
     if completed != list(range(1, step)):
         raise ValueError("Unexpected prior step")
@@ -37,29 +38,10 @@ def append(step, title, code, note):
     outputs.extend(
         dict(output_type="display_data", metadata=o.metadata, data=o.data) for o in cap.outputs
     )
-    old.extend(
-        [
-            dict(
-                id=prefix + "-intro",
-                metadata={},
-                cell_type="markdown",
-                source=[f"## Step {step} · {title}"],
-            ),
-            dict(
-                id=prefix,
-                metadata={},
-                cell_type="code",
-                source=(SETUP + code).splitlines(True),
-                execution_count=count,
-                outputs=outputs,
-            ),
-            dict(
-                id=prefix + "-note", metadata={}, cell_type="markdown", source=note.splitlines(True)
-            ),
-        ]
-    )
+    old.insert(-1, dict(id=prefix, cell_type="code", metadata={},
+        source=(SETUP + code).splitlines(True), execution_count=count, outputs=outputs))
     completed.append(step)
-    nbformat.validate(nbformat.from_dict(doc))
+    validate(doc)
     FILE.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
     print(cap.stdout)
 

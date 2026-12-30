@@ -188,7 +188,7 @@ report=export/'CODEX_NOTEBOOK_06_STEP_01_REPORT.md'
 write(report,'# MachSense AI · Notebook 06 · Step 1\n\n'+summary+'\n\n**'+status+'**\n\n'+'\n\n'.join('## '+a+'\n\n'+b for a,b in sections))
 book=nb.v4.new_notebook()
 cells=book.cells
-cells.append(nb.v4.new_markdown_cell('# Notebook 06 · Step 1 · Failure prediction feasibility\n\n'+summary))
+cells.append(nb.v4.new_markdown_cell('# Goal\n\nCheck failure target quality and chronological support from saved summaries.'))
 def code(x): cells.append(nb.v4.new_code_cell(x))
 code(f"""from pathlib import Path
 import json
@@ -203,13 +203,12 @@ def read(name):
 assert read('historical_verification').match.all()
 display(json.loads((folder/'schemas.json').read_text()))""")
 for i,(title,body) in enumerate(sections,1):
-    cells.append(nb.v4.new_markdown_cell('## '+title+'\n\n'+(body.split('\n\n|')[0] if i!=11 else 'Development evidence only.').replace(']('+base,'](../'+base).replace('](CODEX_','](../CODEX_')))
     if i==11:
         for label,file,note in captions:
             code(f"display(Image(filename=str(folder / '{file}'), width=800))")
-            cells.append(nb.v4.new_markdown_cell(note))
     if i in [5,6,8,9,12,13]:
         code({5:"q = read('target_quality_summary')\nassert not q[['active_errors','label_errors','id_errors','inversions']].any().any()\ndisplay(q)",6:"z = read('horizon_feasibility')\nassert (z.eligible == z.positive + z.negative).all()\ndisplay(z)",8:"f = read('proposed_temporal_folds')\nassert f.separate.all()\ndisplay(f)",9:"display(read('feature_leakage_audit').decision.value_counts())",12:"display(read('automated_test_summary'))",13:"display(read('feasibility_decision_matrix'))"}[i])
+cells.append(nb.v4.new_markdown_cell('# Final Conclusion\n\nTarget checks passed. Limited event support restricts comparison to exploratory analysis.'))
 book.metadata.kernelspec=dict(name='python3',display_name='Python 3',language='python')
 for i,c in enumerate(cells): c.id=f'audit-{i:02}'
 # Execute the aggregate-only review in an isolated namespace in this interpreter.

@@ -27,15 +27,14 @@ def rel(p):
     return p.relative_to(ROOT).as_posix()
 
 def gate():
+    from scripts.notebook_history import evidence
     require(__debug__ and digest(APP)=='41fb2eb5856fc71e1090987762e4a35e0766afeda23922bd09b31e2a74ee7e37','approval')
     auth=read(APP)
     require(digest(ROOT/auth['policy'])==auth['sha256'],'policy')
     old=read(PRIOR/'manifest.json')
     for group in ['10','11','12','shared']:
         for name,val in old[group].items():
-            p=ROOT/name
-            if p==BOOK and SNAP.exists(): p=SNAP
-            require(digest(p)==val,name)
+            require(digest(evidence(name,val))==val,name)
     df,records,hashes,plan=verify_runs()
     require(hashes==read(PRIOR/'artifact_hashes.json') and ENV==plan['environment'],'history/environment')
     require(plan['features']==SETS and plan['folds']==read(SPEC/'fold_specification.json'),'specifications')

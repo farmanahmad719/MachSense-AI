@@ -11,6 +11,8 @@ from scripts.operational_review import FROZEN
 from scripts.review_sections import verify_seal
 from scripts.independent_review import verify_protocol
 
+from scripts.notebook_history import notebook, evidence
+
 def verify_complete():
     df,records=gate()
     require(digest(REG)==FROZEN and len(confirm()['rows'])==len(records)==96,'registry')
@@ -18,7 +20,7 @@ def verify_complete():
         verify_seal(folder)
     verify_protocol()
     snapshot=read(SNAP)
-    doc=read(BOOK)
+    doc=notebook(6,15)
     prior=snapshot['cells']
     require(doc['cells'][:len(prior)]==prior,'historical cell changed')
     require(doc['metadata']['mach_sense']['completed_steps']==list(range(1,16)),'steps')
@@ -53,7 +55,7 @@ def verify_complete():
     require(d.lead_min.isna().equals(d.detected.eq(0)) and (d.longest_s<=d.active_before_s).all(),'lead')
     for path in [ROOT/'mentor_review_v1.json']:
         if path.exists():
-            for f,h in read(path)['sha256'].items():require(digest(ROOT/f)==h,f)
+            for f,h in read(path)['sha256'].items():require(digest(evidence(f,h))==h,f)
     subprocess.run(['git','diff','--check'],cwd=ROOT,check=True)
     print(dict(original_cells=len(prior),total_cells=len(doc['cells']),executed_new=code,embedded=images,plots=len(plots),
         configurations=len(records),episodes=len(eps),verified=True))

@@ -6,6 +6,7 @@ import pandas as pd
 import psutil
 from src import heldout_evaluation as h
 
+from scripts.notebook_history import notebook
 ROOT=h.ROOT
 BASE='ea12006dc813bc1a4554bc967d95cedbb214b440'
 OUT=ROOT/'reports/anomaly_detection_final'
@@ -23,7 +24,7 @@ def step15():
     for path,digest in final['documents'].items():
         if path==h.NB:
             blob=h.git('show',BASE+':'+path)
-            h.check(h.sha(blob)==digest and json.loads(blob)['cells']==h.read(path)['cells'][:407],'Step 15 prefix')
+            h.check(h.sha(blob)==digest and json.loads(blob)['cells']==notebook(5)['cells'][:407],'Step 15 prefix')
         else: h.verify(path,digest)
     manifest=h.read(h.OUT/'artifact_integrity_manifest.json')
     for path,digest in manifest.items(): h.verify(h.OUT/path,digest)
@@ -42,9 +43,9 @@ def phase1():
     status=h.git('status','-sb').decode()
     d,env,entries=h.audit()
     evidence=step15()
-    h.verify(h.NB,evidence['final']['documents'][h.NB])
+    h.check(h.sha(h.git('show',BASE+':'+h.NB))==evidence['final']['documents'][h.NB],'Step 15 digest')
     cfg=h.read(h.MC+'model_registry.json')
-    h.check(len(cfg)==8 and len(h.read(h.NB)['cells'])==407,'inventory')
+    h.check(len(cfg)==8 and len(json.loads(h.git('show',BASE+':'+h.NB))['cells'])==407,'inventory')
     OUT.mkdir(exist_ok=False)
     save('governance_record',dict(commit=h.git('rev-parse','HEAD').decode().strip(),status=status,
         candidates=h.IDS,scope='Immutable references, synthetic and projected validation checks only',
@@ -372,7 +373,7 @@ def phase6():
     import re
     from PIL import Image
     start=time.perf_counter()
-    cells=h.read(h.NB)['cells']
+    cells=notebook(5)['cells']
     h.check(len(cells)==455 and 'id' not in cells[6],'cell history')
     source=[ROOT/h.NB,ROOT/'configs/anomaly_inference_registry.json',ROOT/'examples/anomaly_inference_example.py',
             ROOT/'tests/test_anomaly_inference.py',*ROOT.glob('src/anomaly_*.py'),*ROOT.glob('scripts/anomaly_*.py')]

@@ -30,6 +30,7 @@ FIELDS = ["timestamp", "stream_id", "segment_id"] + SETS["A"]
 
 
 def historical():
+    from scripts.notebook_history import evidence
     require(
         digest(OLD) == "f792192e31c42caa1203be1ec075f99e9470b3dc959d77bd2c771e561016b67d",
         "mentor record",
@@ -39,10 +40,7 @@ def historical():
         "registry or protocol",
     )
     for name, h in read(OLD)["sha256"].items():
-        path = ROOT / name
-        if path == BOOK and ARCH.exists():
-            path = ARCH
-        require(digest(path) == h, name)
+        require(digest(evidence(name, h)) == h, name)
     copies = {}
     for step, key, phrase in [
         ("13", "RF-U-F2-1h-A", "85 true-positive"),

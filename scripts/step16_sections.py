@@ -1,7 +1,6 @@
 """Append executed evidence views without rerunning any historical cell."""
 
 import json
-import nbformat
 from IPython.core.interactiveshell import InteractiveShell
 from IPython.utils.capture import capture_output
 from scripts.operational_freeze import BOOK, OP, FORM, IND, rel, digest, ROOT, read, write, require
@@ -9,6 +8,8 @@ from scripts.operational_freeze import BOOK, OP, FORM, IND, rel, digest, ROOT, r
 
 def append(step, sections):
     doc = read(BOOK)
+    from scripts.validate_notebooks import validate
+    validate(doc)
     completed = doc["metadata"]["mach_sense"]["completed_steps"]
     require(completed == list(range(1, step)), "step order")
     cells = doc["cells"]
@@ -30,7 +31,6 @@ def figure(name):
 """
     for j, (title, objective, code, note) in enumerate(sections, 1):
         key = f"mach-review-{step}-{j}"
-        heading = ("## " if j == 1 else "### ") + f"{step}.{j} · {title}\n{objective}"
         if j == 1:
             code = setup + code
         with capture_output() as cap:
@@ -43,34 +43,12 @@ def figure(name):
         out.extend(
             dict(output_type="display_data", metadata=o.metadata, data=o.data) for o in cap.outputs
         )
-        cells.extend(
-            [
-                dict(
-                    id=key + "-intro",
-                    cell_type="markdown",
-                    metadata={},
-                    source=heading.splitlines(True),
-                ),
-                dict(
-                    id=key,
-                    cell_type="code",
-                    metadata={},
-                    source=code.splitlines(True),
-                    execution_count=count,
-                    outputs=out,
-                ),
-                dict(
-                    id=key + "-note",
-                    cell_type="markdown",
-                    metadata={},
-                    source=note.splitlines(True),
-                ),
-            ]
-        )
+        cells.insert(-1, dict(id=key, cell_type="code", metadata={},
+            source=code.splitlines(True), execution_count=count, outputs=out))
         count += 1
     completed.append(step)
     require(len({c["id"] for c in cells}) == len(cells), "ids")
-    nbformat.validate(nbformat.from_dict(doc))
+    validate(doc)
     BOOK.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
 
 

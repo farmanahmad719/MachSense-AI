@@ -71,3 +71,15 @@ tests/test_review_12.py -text whitespace=cr-at-eol
 # These two pinned generators contain intentional two-space Markdown hard breaks.
 scripts/append_review.py -text whitespace=cr-at-eol,-blank-at-eol
 scripts/ranking_review.py -text whitespace=cr-at-eol,-blank-at-eol
+
+# Preserve the cleanup records and working notebook SHA-256 digests.
+audit/notebook_cleanup/v1/** -text whitespace=cr-at-eol
+notebooks/05_anomaly_detection.ipynb -text
+notebooks/06_failure_prediction.ipynb -text whitespace=cr-at-eol
+
+# Retain CRLF, Markdown hard breaks and final blank lines in frozen copies.
+archive/notebooks/anomaly_detection/.gitattributes whitespace=cr-at-eol
+audit/notebook_cleanup/v1/sources/append_review.py.snapshot whitespace=cr-at-eol,-blank-at-eol
+audit/notebook_cleanup/v1/sources/failure_feasibility.py.snapshot whitespace=cr-at-eol,-blank-at-eof
+audit/notebook_cleanup/v1/sources/notebook06_archive.py.snapshot whitespace=cr-at-eol,-blank-at-eof
+audit/notebook_cleanup/v1/sources/publish_feasibility.py.snapshot whitespace=cr-at-eol,-blank-at-eof

@@ -25,7 +25,11 @@ def digest(p):
 def history():
     paths=list(Path('notebooks').glob('0[1-5]*'))+list(Path('configs').glob('*.*'))+list(Path('models').rglob('*.*'))+list(Path('src').rglob('*.py'))
     paths += [p for p in R.rglob('*') if p.is_file() and 'failure_prediction' not in p.parts]
-    return {p.as_posix():digest(p) for p in paths if p.is_file()}
+    from scripts.notebook_history import evidence
+    prior = D / 'before.json'
+    frozen = json.loads(prior.read_bytes()) if prior.exists() else {}
+    return {k:digest(evidence(k, frozen[k]) if k in frozen else p)
+            for p in paths if p.is_file() for k in [p.as_posix()]}
 def verify(snapshot):
     checks=[]
     def add(source,k,v):

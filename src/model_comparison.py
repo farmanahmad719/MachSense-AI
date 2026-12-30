@@ -1,4 +1,5 @@
 """Frozen model comparison. Only the projected validation partition is permitted."""
+from scripts.notebook_history import notebook
 import ast
 import hashlib
 import json
@@ -218,7 +219,7 @@ class Comparison:
               'Boundary changed')
         scope = dict(np=np,pd=pd,json=json,iso=iso,sa_metrics=metrics,if_val=v,
                      if_states={'validation':self.states},if_cfg=self.cfg)
-        cells = read(self.notebook)['cells']
+        cells = notebook(5)['cells']
         names = {'calculate_zscore_anomalies','apply_alert_persistence','identify_alert_episodes',
                  'sa_ratio','sa_evaluate_points','if_episodes'}
         for i in (135,165,178,248,280):
@@ -804,7 +805,7 @@ class Study(Decision):
             reports=['access audit','replay checks','population and threshold tables','point and operational tables','episodes and event matches','all negative findings'],
             acceptance='Require technical gates and preserve missing lead as undefined. Industrial limits and safety approval absent. No deployment or unique winner from sparse events.',
             sources={k:v for k,v in self.history.items() if k.startswith(('src/','configs/'))},
-            helper_hashes={str(i):digest(''.join(read(self.notebook)['cells'][i]['source']).encode()) for i in [135,165,178,248,280]})
+            helper_hashes={str(i):digest(''.join(notebook(5)['cells'][i]['source']).encode()) for i in [135,165,178,248,280]})
         validate_protocol(doc,self.rows)
         self.save('heldout_test_protocol',doc)
         self.protocol_hash = digest(serialize(doc))
@@ -842,7 +843,7 @@ class Study(Decision):
         from PIL import Image
         import nbformat
         import copy
-        doc = read(self.notebook)
+        doc = notebook(5)
         nbformat.validate(nbformat.from_dict(copy.deepcopy(doc)))
         # Compare against the Step 13 notebook even after Step 14 is committed.
         baseline = 'deb9065677d88db754e62f438fe1d59484034e72'

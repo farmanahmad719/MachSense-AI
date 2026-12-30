@@ -10,6 +10,7 @@ from . import isolation_forest as iso, pca_detector as pca, state_aware as state
 from . import evaluate as ev
 
 ROOT=Path(__file__).resolve().parents[1]
+from scripts.notebook_history import notebook
 NB='notebooks/05_anomaly_detection.ipynb'
 BASE='0ba27987d794e47427336f61821c5281b8e09357'
 MC='reports/model_comparison/'
@@ -79,7 +80,7 @@ def audit():
     roles(read(MC+'model_selection_decision.json'))
     check(d['scenarios']==SC and [r['model'] for r in d['models']]==IDS,'order')
     check(git('rev-parse','deb9065^{commit}').decode().strip()=='deb9065677d88db754e62f438fe1d59484034e72','baseline')
-    cells=read(NB)['cells']
+    cells=notebook(5)['cells']
     old=json.loads(git('show',BASE+':'+NB))['cells']
     check(cells[:len(old)]==old,'notebook history')
     entries=[]
@@ -113,7 +114,7 @@ def audit():
 
 def helpers():
     scope=dict(pd=pd,np=np,json=json,iso=iso,Path=Path)
-    cells=read(NB)['cells']
+    cells=notebook(5)['cells']
     for i in [1,3,135,165,178,280]:
         for node in ast.parse(''.join(cells[i]['source'])).body:
             if isinstance(node,ast.FunctionDef) and node.name in {
@@ -755,7 +756,7 @@ def phase6(run):
     for suffix in ['COMPLETE_REPORT','INTERVIEW_PREP']:
         path=ROOT/('CODEX_STEP_15_'+suffix+'.md')
         check(path.exists(),path)
-    check(len(read(NB)['cells'])>=407,'append')
+    check(len(notebook(5)['cells'])>=407,'append')
     inspect_outputs(run)
     for path,h in read(run.out/'phase5_manifest.json').items():verify(run.out/path,h)
     run.checkpoint(6,'phase6, report and artifact verification','none','Timing covers final verification only','see automated_test_summary')

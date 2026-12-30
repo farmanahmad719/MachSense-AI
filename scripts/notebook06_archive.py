@@ -26,11 +26,16 @@ def migration():
 def historical_path(name, expected):
     """Resolve only explicitly migrated keys. Never substitute a different digest."""
     entry = migration()['snapshots'].get(name)
-    if entry is None:
-        path = ROOT / name
-        if not path.resolve().is_relative_to(ROOT) or path.resolve().is_relative_to(ROOT/'data'):
-            raise ValueError(name)
-        return path
+    if entry is None or expected != entry["sha256"]:
+        if __package__:
+            from .notebook_history import AUDIT, evidence
+        else:
+            from notebook_history import AUDIT, evidence
+        if entry is not None:
+            versions = json.loads((AUDIT / "evidence.json").read_bytes())
+            if expected not in versions.get(name, {}):
+                raise ValueError("Historical identity mismatch: " + name)
+        return evidence(name, expected)
     path = ROOT / entry['archive']
     if expected != entry['sha256'] or path.resolve() != path or not path.is_relative_to(ARCHIVE):
         raise ValueError('Historical identity mismatch: ' + name)

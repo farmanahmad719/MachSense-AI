@@ -16,7 +16,8 @@ from src import model_comparison as mc
 class ComparisonTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cells = json.loads((Path(__file__).resolve().parents[1]/'notebooks/05_anomaly_detection.ipynb').read_bytes())['cells']
+        from scripts.notebook_history import notebook
+        cells = notebook(5)['cells']
         cls.scope = dict(pd=pd,np=np,json=json,iso=mc.iso,sa_metrics=metrics)
         for i in (165,178,248,280):
             for node in ast.parse(''.join(cells[i]['source'])).body:

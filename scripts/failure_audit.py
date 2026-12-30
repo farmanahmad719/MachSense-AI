@@ -211,7 +211,8 @@ def verify():
     require(digest(ARCH) == read(OUT / "preflight.json")["snapshot_sha256"], "archive")
     for name, h in read(OP / "score_replay_verification.json")["traces"].items():
         require(digest(ROOT / name) == h, name)
-    doc = read(BOOK)
+    from scripts.notebook_history import notebook
+    doc = notebook(6)
     old = read(ARCH)["cells"]
     require(doc["cells"][: len(old)] == old, "prior cells")
     require(len(set(c["id"] for c in doc["cells"])) == len(doc["cells"]), "IDs")
