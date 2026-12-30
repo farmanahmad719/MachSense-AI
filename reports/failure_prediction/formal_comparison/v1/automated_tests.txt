@@ -1,0 +1,14 @@
+test_complete (test_formal_review.Comparison.test_complete) ... ok
+test_coordinates (test_formal_review.Comparison.test_coordinates) ... ok
+test_denominators (test_formal_review.Comparison.test_denominators) ... ok
+test_deterministic (test_formal_review.Comparison.test_deterministic) ... ok
+test_dominance (test_formal_review.Comparison.test_dominance) ... ok
+test_misses (test_formal_review.Comparison.test_misses) ... ok
+test_prior (test_formal_review.Comparison.test_prior) ... ok
+test_relative (test_formal_review.Comparison.test_relative) ... ok
+test_support (test_formal_review.Comparison.test_support) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.857s
+
+OK

@@ -1,0 +1,17 @@
+{
+  "threshold_registry": "reports/failure_prediction/operational_evaluation/v1/threshold_registry.json",
+  "sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b",
+  "comparison": "strict >",
+  "persistence_seconds": 30,
+  "max_gap_seconds": 20,
+  "history": "seven observations, reset on segment, explicit reset or excessive gap",
+  "activation": "first observed, no backdating",
+  "persistence_reset": [
+    "unavailable",
+    "non-exceedance",
+    "segment",
+    "gap",
+    "explicit reset"
+  ],
+  "purpose": "offline research only"
+}

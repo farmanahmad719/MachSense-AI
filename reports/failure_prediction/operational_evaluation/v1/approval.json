@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-30",
+  "source": "Separate user message after read-only preflight",
+  "policy": "reports/failure_prediction/steps_10_12/v1/threshold_policy.json",
+  "sha256": "33fadb3639cd13b4d5c5a946c8277fda89855579f6399507845029854443b0d7",
+  "authorization": "I approve the Step 12 operational threshold policy and authorize Step 13 frozen-model training-score generation, training-only threshold calculation and exploratory operational evaluation of all 96 configurations on the two defined development folds.\n\nNo retraining, hyperparameter optimization, probability calibration, evaluation-driven threshold tuning, final model selection or held-out data access is authorized.\n\nProceed with Steps 13, 14 and 15 according to the previously provided prompt. Preserve all historical benchmarks and continue in the canonical 06_failure_prediction.ipynb notebook.\n\nStop after Step 15 and provide the complete reports for mentor review. Do not commit or push."
+}

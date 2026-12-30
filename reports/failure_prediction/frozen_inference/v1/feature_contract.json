@@ -1,0 +1,134 @@
+{
+  "ordered_sets": {
+    "A": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "B": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ]
+  },
+  "policy": {
+    "missing": "Require complete finite vector. No filling. Abstain and count losses.",
+    "scaling": "If approved, estimate imputation and scaling on eligible training rows only.",
+    "selection": "Fit variance, correlation filters, selection and any future state references on each eligible training side only. Freeze before evaluation. State features and anomaly scores excluded.",
+    "weights": "After all masks recount training classes and events. Recalculate N/(2 Nc) or negative/positive per fold, horizon and set. Stop on lost class or event.",
+    "history": "Use full side before masks. Restart on side start, changed segment or gap over 20 s. Seven consecutive recorded rows for B. Missing values invalidate dependent statistics.",
+    "inference": "Assume same-time sensors have arrived by decision time. Confirm latency before deployment."
+  },
+  "verification": "Positive backward offsets, full prefix comparison and synthetic discontinuity checks. Conditional on as-of arrival.",
+  "blocked": "Deny every non-allowlisted input including all labels, event identifiers, time-to-failure variants, future, post-event, anomaly and state features. Metadata for alignment only.",
+  "columns": [
+    {
+      "name": "TP2",
+      "dtype": "float64",
+      "source": "TP2",
+      "provenance": "Global schema, processed same-time sensor",
+      "history_rows": 0,
+      "formula": "x[i]"
+    },
+    {
+      "name": "H1",
+      "dtype": "float64",
+      "source": "H1",
+      "provenance": "Global schema, processed same-time sensor",
+      "history_rows": 0,
+      "formula": "x[i]"
+    },
+    {
+      "name": "DV_pressure",
+      "dtype": "float64",
+      "source": "DV_pressure",
+      "provenance": "Global schema, processed same-time sensor",
+      "history_rows": 0,
+      "formula": "x[i]"
+    },
+    {
+      "name": "Reservoirs",
+      "dtype": "float64",
+      "source": "Reservoirs",
+      "provenance": "Global schema, processed same-time sensor",
+      "history_rows": 0,
+      "formula": "x[i]"
+    },
+    {
+      "name": "Oil_temperature",
+      "dtype": "float64",
+      "source": "Oil_temperature",
+      "provenance": "Global schema, processed same-time sensor",
+      "history_rows": 0,
+      "formula": "x[i]"
+    },
+    {
+      "name": "Motor_current",
+      "dtype": "float64",
+      "source": "Motor_current",
+      "provenance": "Global schema, processed same-time sensor",
+      "history_rows": 0,
+      "formula": "x[i]"
+    },
+    {
+      "name": "TP2_prior6",
+      "dtype": "float64",
+      "source": "TP2",
+      "provenance": "Step 5 local transform of processed sensor",
+      "history_rows": 6,
+      "formula": "x[i-6]"
+    },
+    {
+      "name": "TP2_mean7",
+      "dtype": "float64",
+      "source": "TP2",
+      "provenance": "Step 5 local transform of processed sensor",
+      "history_rows": 6,
+      "formula": "sum(x[i-6:i+1])/7"
+    },
+    {
+      "name": "TP2_delta6",
+      "dtype": "float64",
+      "source": "TP2",
+      "provenance": "Step 5 local transform of processed sensor",
+      "history_rows": 6,
+      "formula": "x[i]-x[i-6]"
+    },
+    {
+      "name": "Motor_current_prior6",
+      "dtype": "float64",
+      "source": "Motor_current",
+      "provenance": "Step 5 local transform of processed sensor",
+      "history_rows": 6,
+      "formula": "x[i-6]"
+    },
+    {
+      "name": "Motor_current_mean7",
+      "dtype": "float64",
+      "source": "Motor_current",
+      "provenance": "Step 5 local transform of processed sensor",
+      "history_rows": 6,
+      "formula": "sum(x[i-6:i+1])/7"
+    },
+    {
+      "name": "Motor_current_delta6",
+      "dtype": "float64",
+      "source": "Motor_current",
+      "provenance": "Step 5 local transform of processed sensor",
+      "history_rows": 6,
+      "formula": "x[i]-x[i-6]"
+    }
+  ]
+}

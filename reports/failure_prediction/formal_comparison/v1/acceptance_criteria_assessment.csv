@@ -1,0 +1,10 @@
+criterion,status,evidence,open_requirement
+Documented warnings,observed,0 of 48 on F2 and 31 of 48 on F3,independent replication
+Sustained warning,observed,7 detections with zero active span and maximum 159 seconds,asset owner required duration
+Intervention time,unverified,1.58 to 1326.73 minutes among hits,response procedures and minimum time
+Workload,unverified,3.37 to 40.10 unmatched per day among hits,staff capacity and inspection cost
+Coverage,observed,all warning windows partial,minimum monitoring availability
+Transfer,inadequate,no matching configuration detected both,independent assets and events
+Reproduction,verified,historical reload parity and saved evaluation arrays matched rankings,online replay under latency
+Missing sensors,offline only,abstention and continuity resets tested,delayed and reordered stream trials
+Safety,unresolved,no industrial acceptance,independent safety assessment

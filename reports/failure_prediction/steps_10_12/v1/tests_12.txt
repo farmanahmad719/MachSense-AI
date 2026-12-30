@@ -1,0 +1,13 @@
+test_activation_no_backdate (test_review_12.ThresholdTests.test_activation_no_backdate) ... ok
+test_coverage_and_matching (test_review_12.ThresholdTests.test_coverage_and_matching) ... ok
+test_episode_restart (test_review_12.ThresholdTests.test_episode_restart) ... ok
+test_equal_constant (test_review_12.ThresholdTests.test_equal_constant) ... ok
+test_gate (test_review_12.ThresholdTests.test_gate) ... ok
+test_missing_reference (test_review_12.ThresholdTests.test_missing_reference) ... ok
+test_resets (test_review_12.ThresholdTests.test_resets) ... ok
+test_ties_and_attainability (test_review_12.ThresholdTests.test_ties_and_attainability) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.045s
+
+OK

@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "scope": "descriptive only",
+  "groups": [
+    "fold",
+    "hours",
+    "support",
+    "population"
+  ],
+  "population": "native by configuration, common across A and B",
+  "primary": {
+    "event_recall": 1,
+    "longest_s": 1,
+    "lift": 1,
+    "workload": -1
+  },
+  "conditional_detected_only": {
+    "lead_min": 1,
+    "longest_s": 1,
+    "workload": -1
+  },
+  "missing": "retain record, mark incomplete, no dominance claim",
+  "dominance": "multiply by direction, all >= and at least one >, no weighting",
+  "secondary": "Coverage fixed within strata. Report offline throughput, fit time and bytes separately.",
+  "selection": false
+}

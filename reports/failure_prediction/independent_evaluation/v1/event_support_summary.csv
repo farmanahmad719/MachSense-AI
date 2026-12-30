@@ -1,0 +1,4 @@
+event,fold1,fold2,unique_development_event,interpretation
+F1,training,training,1,reused training history
+F2,evaluation,training,1,dependent across folds
+F3,absent,evaluation,1,development outcome already reviewed

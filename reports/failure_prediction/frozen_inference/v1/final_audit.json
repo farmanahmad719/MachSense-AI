@@ -1,0 +1,188 @@
+{
+  "steps": [
+    {
+      "step": 1,
+      "purpose": "Feasibility",
+      "implementation": "Audit recorded events and leakage",
+      "status": "complete",
+      "deliverable": "CODEX_NOTEBOOK_06_STEP_01_REPORT.md",
+      "verification": "reports/failure_prediction/feasibility/v1/artifact_integrity_manifest.json",
+      "sha256": "c0e88374d96461c24f828560e0c1e940998b2c722caa60fb4129e6cba89d7af6",
+      "finding": "Three development events",
+      "limitation": "Log completeness unknown"
+    },
+    {
+      "step": 2,
+      "purpose": "Target verification",
+      "implementation": "Check horizon maturity and active exclusions",
+      "status": "complete",
+      "deliverable": "CODEX_NOTEBOOK_06_STEP_02_REPORT.md",
+      "verification": "reports/failure_prediction/target_verification/v1/manifest.json",
+      "sha256": "5f22179880f3a29d030fd42fedebc43facb8ec90516278424184373c6df44645",
+      "finding": "Strict boundary censoring",
+      "limitation": "Sensor endpoint proxy"
+    },
+    {
+      "step": 3,
+      "purpose": "Class imbalance",
+      "implementation": "Specify cost comparisons",
+      "status": "complete",
+      "deliverable": "CODEX_NOTEBOOK_06_STEP_03_REPORT.md",
+      "verification": "reports/failure_prediction/class_imbalance/v1/manifest.json",
+      "sha256": "7075ca43ced6ba855fcd91078b8be23362996739a70bc0fddb78297778edce0e",
+      "finding": "Compare one weighting correction with unweighted fitting",
+      "limitation": "Positive rows cluster"
+    },
+    {
+      "step": 4,
+      "purpose": "Temporal validation",
+      "implementation": "Define expanding histories",
+      "status": "complete",
+      "deliverable": "CODEX_NOTEBOOK_06_STEP_04_REPORT.md",
+      "verification": "reports/failure_prediction/steps_04_06/v1/fold_specification.json",
+      "sha256": "61b35cdeeeaf91324c389882eb0b3e9b1ded943c8f9258a20e9c1a655e64e11b",
+      "finding": "May F2 and June to July F3",
+      "limitation": "F2 reused"
+    },
+    {
+      "step": 5,
+      "purpose": "Feature eligibility",
+      "implementation": "Specify ordered causal inputs",
+      "status": "complete",
+      "deliverable": "CODEX_NOTEBOOK_06_STEP_05_REPORT.md",
+      "verification": "reports/failure_prediction/steps_04_06/v1/feature_specification.json",
+      "sha256": "f9d0b2f0a8e5b34787829cf8f2c63826452981a114803ec308405de7293d5b90",
+      "finding": "6 raw or 12 including histories",
+      "limitation": "Seven observations for B"
+    },
+    {
+      "step": 6,
+      "purpose": "Analytical baselines",
+      "implementation": "Establish reference denominators",
+      "status": "complete",
+      "deliverable": "CODEX_NOTEBOOK_06_STEP_06_REPORT.md",
+      "verification": "reports/failure_prediction/steps_04_06/v1/naive_baseline_comparison.csv",
+      "sha256": "e8efa040c4398f843a0d68c1d0ec59692db31d21058c5053582f8b0f4daa58ad",
+      "finding": "Constant AP equals local prevalence",
+      "limitation": "Silence misses covered events"
+    },
+    {
+      "step": 7,
+      "purpose": "Logistic Regression",
+      "implementation": "Fit historical linear references",
+      "status": "complete",
+      "deliverable": "CODEX_NOTEBOOK_06_STEP_07_REPORT.md",
+      "verification": "reports/failure_prediction/logistic_regression/v1/results.csv",
+      "sha256": "2fa3f6faedf9bb8c75743022eadc299fb9e397eccbbe4fda2f15841cd1a93854",
+      "finding": "32 converged models with training scalers",
+      "limitation": "52 of 144 sign flips"
+    },
+    {
+      "step": 8,
+      "purpose": "Random Forest",
+      "implementation": "Assess nonlinear rankings",
+      "status": "complete",
+      "deliverable": "CODEX_NOTEBOOK_06_STEP_08_REPORT.md",
+      "verification": "reports/failure_prediction/random_forest/v1/results.csv",
+      "sha256": "81f6b0fa8d9c6728a441dfc5c0a1213460e9ba249e310f30ed4871ab5e4b5d0c",
+      "finding": "32 models, 12 near-constant F2 outputs",
+      "limitation": "Late F3 concentration"
+    },
+    {
+      "step": 9,
+      "purpose": "XGBoost",
+      "implementation": "Assess boosted margins",
+      "status": "complete",
+      "deliverable": "CODEX_NOTEBOOK_06_STEP_09_REPORT.md",
+      "verification": "reports/failure_prediction/xgboost/v1/results.csv",
+      "sha256": "5f5f71961833c262498bf3f60bfa79cd65826ce4e458b63c7af62662b4ec02a0",
+      "finding": "32 models, 150 rounds each",
+      "limitation": "Uncalibrated margins"
+    },
+    {
+      "step": 10,
+      "purpose": "Optimization feasibility",
+      "implementation": "Review stability without search",
+      "status": "complete",
+      "deliverable": "CODEX_NOTEBOOK_06_STEP_10_REPORT.md",
+      "verification": "reports/failure_prediction/steps_10_12/v1/scores.csv",
+      "sha256": "68c033ccc554aee5342544837ea391387011c4b8883effbacbeea9092ec69613",
+      "finding": "All 24-hour AP below prevalence",
+      "limitation": "No independent nested validation"
+    },
+    {
+      "step": 11,
+      "purpose": "Calibration feasibility",
+      "implementation": "Define score meaning",
+      "status": "complete",
+      "deliverable": "CODEX_NOTEBOOK_06_STEP_11_REPORT.md",
+      "verification": "reports/failure_prediction/steps_10_12/v1/output_contract.json",
+      "sha256": "ce8bd55e033b577426ed0c16185afe96ba1bff95b034601ab93d246f343cd34a",
+      "finding": "Calibration deferred",
+      "limitation": "Insufficient event diversity"
+    },
+    {
+      "step": 12,
+      "purpose": "Threshold policy",
+      "implementation": "Declare training-only rule",
+      "status": "complete",
+      "deliverable": "CODEX_NOTEBOOK_06_STEP_12_REPORT.md",
+      "verification": "reports/failure_prediction/steps_10_12/v1/threshold_policy.json",
+      "sha256": "33fadb3639cd13b4d5c5a946c8277fda89855579f6399507845029854443b0d7",
+      "finding": "Linear 99th percentile, strict exceedance",
+      "limitation": "No industrial workload limit"
+    },
+    {
+      "step": 13,
+      "purpose": "Operational evaluation",
+      "implementation": "Evaluate frozen development decisions",
+      "status": "complete",
+      "deliverable": "CODEX_NOTEBOOK_06_STEP_13_REPORT_CLARIFIED.md",
+      "verification": "reports/failure_prediction/operational_evaluation/v1/operational_metrics.csv",
+      "sha256": "9e3a87adf69a629df02fd87435574619e57052436515ab2fd56ac22226b233f1",
+      "finding": "F2 0/48 and F3 31/48 detected",
+      "limitation": "Seven isolated-only detections"
+    },
+    {
+      "step": 14,
+      "purpose": "Formal comparison",
+      "implementation": "Compare matched cases and frontiers",
+      "status": "complete",
+      "deliverable": "CODEX_NOTEBOOK_06_STEP_14_REPORT_CLARIFIED.md",
+      "verification": "reports/failure_prediction/formal_comparison/v1/decision_matrix.csv",
+      "sha256": "c8ea7cb1ed96b8729456f927f0b131be387241530ef2a9ffea3e9779242c7d81",
+      "finding": "12 AP gains without detection",
+      "limitation": "No production selection"
+    },
+    {
+      "step": 15,
+      "purpose": "Independent feasibility",
+      "implementation": "Specify independent evidence needs",
+      "status": "complete",
+      "deliverable": "CODEX_NOTEBOOK_06_STEP_15_REPORT.md",
+      "verification": "reports/failure_prediction/independent_evaluation/v1/prospective_evaluation_protocol.json",
+      "sha256": "bfd7156eba89d997ad75c0d76336a7e544e9d119c363eb0101d2049f9a788e01",
+      "finding": "No isolated validation available",
+      "limitation": "Separate authorization and data required"
+    },
+    {
+      "step": 16,
+      "purpose": "Inference audit",
+      "implementation": "Verify loading, synthetic parity and saved windows",
+      "status": "complete",
+      "deliverable": "CODEX_NOTEBOOK_06_STEP_16_REPORT.md",
+      "verification": "reports/failure_prediction/frozen_inference/v1/deterministic_replay.json",
+      "sha256": "7878999615b7492ffaca86f495f7d50c587eff1924e22d42dad9c396d372bf97",
+      "finding": "96 verified configurations, 203 matched episodes reproduced",
+      "limitation": "Full-fold continuity unavailable"
+    }
+  ],
+  "readiness": "REPRODUCIBLE_OFFLINE_RESEARCH_CANDIDATE",
+  "selection": null,
+  "operational_status": [
+    "NOT_INDEPENDENTLY_VALIDATED",
+    "NOT_APPROVED_FOR_PRODUCTION"
+  ],
+  "engineering_status": "FAILURE_PREDICTION_RESEARCH_PHASE_COMPLETE",
+  "scope": "Offline verification with partial historical replay only"
+}

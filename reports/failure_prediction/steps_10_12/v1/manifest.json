@@ -1,0 +1,42 @@
+{
+  "10": {
+    "reports/failure_prediction/steps_10_12/v1/artifact_hashes.json": "25af68a9e6f5caf59099a63e63e36ea095e4c8895f274c129bbf0fa9e9fe59e6",
+    "reports/failure_prediction/steps_10_12/v1/scores.csv": "68c033ccc554aee5342544837ea391387011c4b8883effbacbeea9092ec69613",
+    "reports/failure_prediction/steps_10_12/v1/ap_components.csv": "795870229bc7b0d2f2dba1f94176a051ce1725c969363994fc2368dc234db841",
+    "reports/failure_prediction/steps_10_12/v1/forest_blocks.csv": "4653b022a642d0be9aa486e545df2e4e0581cc929edcfdadd6d583dbf644f0b3",
+    "reports/failure_prediction/steps_10_12/v1/matched.csv": "ccb86a2ac3d5b6aef2ccd70de2afb0652d724706de99a49e3b589d8f83eb2ebe",
+    "reports/failure_prediction/steps_10_12/v1/stability.csv": "b3cc82217d06671c8e9e408b9586601788f05321d51907359d061ff67d4861a5",
+    "reports/failure_prediction/steps_10_12/v1/ties.png": "5805e6a18759fe8ff23c6614849b2b634aa9a9bd63985798dd0ccb160d707733",
+    "reports/failure_prediction/steps_10_12/v1/bands.png": "2e9c43cb45ace0b3a72f42ba806f6e0bfa6be810e558e5804c206de23223e45e",
+    "reports/failure_prediction/steps_10_12/v1/tests_10.txt": "4474727b196ecf1d42f542c0b6ef093084262f15c28506e30c99e27273e61e1b",
+    "tests/test_review_10.py": "8545031441a1b1afc26cc98455ad08959160035ef9a0aa9be812745e128d99aa",
+    "CODEX_NOTEBOOK_06_STEP_10_REPORT.md": "62785740d673424b1d35b102d8a13c748c1f4fcdd71c797e4ab9576ed672046c"
+  },
+  "11": {
+    "reports/failure_prediction/steps_10_12/v1/output_contract.json": "ce8bd55e033b577426ed0c16185afe96ba1bff95b034601ab93d246f343cd34a",
+    "reports/failure_prediction/steps_10_12/v1/tests_11.txt": "59bad2bf6f7f5b4eca7299bf3a253fe169cfb4fcd3733857b43998f6c376fc83",
+    "tests/test_review_11.py": "f782059c9ff7ac5a3f1ed8b75c717c176805d29f3113f29336ee6ddf25af384b",
+    "CODEX_NOTEBOOK_06_STEP_11_REPORT.md": "6b51f5304fb89f7334fdf25c163e3052edd0a4a540035fe627c4bde960e435f9"
+  },
+  "12": {
+    "reports/failure_prediction/steps_10_12/v1/threshold_policy.json": "33fadb3639cd13b4d5c5a946c8277fda89855579f6399507845029854443b0d7",
+    "reports/failure_prediction/steps_10_12/v1/threshold_policy.md": "2f8695c84208a0ea12f10ce00f77d55e5b2fe76cb1adc05e82de2026ab6cc7f7",
+    "reports/failure_prediction/steps_10_12/v1/operational_specification.md": "5d5ee51a96119d30a5c37b493a2f9aa3ea412bcf24a8fa2a3eae1e664b656d60",
+    "reports/failure_prediction/steps_10_12/v1/tests_12.txt": "51ea01059af2f1d480e5408106c94b1c5cb1a8f9826f11a444a468b36f23cd52",
+    "tests/test_review_12.py": "57ddf8b8d729a55a5971dc480b636bd7666510c20b740991a6d3487b3b5fc4c8",
+    "CODEX_NOTEBOOK_06_STEP_12_REPORT.md": "f9bb5be4017eaaffa75dd43ffd7bbf993580e15ea8af3242eb23e17cd85ca015"
+  },
+  "shared": {
+    "notebooks/06_failure_prediction.ipynb": "89818578943130e151abec61156c3012e042b5184a23ecbc74db3956a68cffe0",
+    "reports/failure_prediction/ranking_protocol/v1/settings.json": "4908f2059e38fb38d28b7ff597f9da4a5d387c7fad39c47551ac0e50e6488f46",
+    "reports/failure_prediction/ranking_comparison/v1/audit.json": "f3b83830e8f0216343bcd62498f504990de93f6676be88f1b5bdb25c5a75d754",
+    "reports/failure_prediction/ranking_comparison/v1/comparison.csv": "a1a93472203f6c5972c4242dea8260b95b4d37142ec045ee81f4745a4d026f2d",
+    "src/evaluate.py": "9fc0e4f4ac488d2f591ccc3d9d7b47fd8774c115ace30890475b615555fff8b3",
+    "src/anomaly_alerts.py": "77b1e4a6e65cea77d11c960da5c5004963b0af450b5f3a6771382ef054c1849f",
+    "scripts/append_review.py": "6f2fc49de66a4c2817066ed7f797f1e432e3debde355beaa12907ef323b241d4",
+    "scripts/development_diagnostics.py": "2ad820087965915c2db4bd6e88d6dfa006129bf4d600a1263b5fab0ff6feff4d",
+    "scripts/ranking_contract.py": "b879d70f14d4eec72ba697f7db496e49e3a1a86075fa73e1155f66c9b393245d",
+    "scripts/verify_development_review.py": "47031d7c5827c16817370e240aee9fb9080263e0b4d35d3dbecc8aec820ad31b"
+  },
+  "through_step_9_cells_sha256": "d55ebb21e990cf7407684698d643315dc4d8620c8743e55f0e95e8c4f1f7125a"
+}

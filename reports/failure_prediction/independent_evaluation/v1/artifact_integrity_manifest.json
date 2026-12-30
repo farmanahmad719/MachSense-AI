@@ -1,0 +1,23 @@
+{
+  "step": 15,
+  "sha256": {
+    "CODEX_NOTEBOOK_06_STEP_15_REPORT.md": "a03c261eb9373eef03b584ec2a9378b081a61476a69d16ee15815de1d72661e7",
+    "reports/failure_prediction/independent_evaluation/v1/automated_tests.txt": "513814cc5b82df374be1ab9808b8e0da5b49a1250112d306c9293617a3e10845",
+    "reports/failure_prediction/independent_evaluation/v1/event_support_summary.csv": "c3a46437aeab2c15e1a6195634d0643c5eadab6ae7b88dcda70ba02109b4c023",
+    "reports/failure_prediction/independent_evaluation/v1/evidence_gap_matrix.csv": "c0ba09244f053180464b1e850fabec32b501d3ec75151a469d2494aa71bef1af",
+    "reports/failure_prediction/independent_evaluation/v1/independence_audit.md": "689ca964a7b35a48f139bdff047426db217970a97c9d31a4d841084956bad497",
+    "reports/failure_prediction/independent_evaluation/v1/operational_acceptance_template.md": "fb92bdac6bba79cab7464e0964718008b6d8e1bd288f90f644c0e2051ccd8212",
+    "reports/failure_prediction/independent_evaluation/v1/plots/gaps.png": "bcc8f2792db4dea248254f840a83953caf89a76dca85252941a521ca45b767a7",
+    "reports/failure_prediction/independent_evaluation/v1/plots/history.png": "b52c3a693ad087434db99f113f3daf9a4f96051f34a6044f6027d435b9b7c19b",
+    "reports/failure_prediction/independent_evaluation/v1/plots/prospective.png": "499a9b9b9bb44ba6c5e5b458ce94a1410c5c5d5109aa67556cb928fe17ad6b4c",
+    "reports/failure_prediction/independent_evaluation/v1/plots/readiness.png": "a0adff457ec969d3a7781b82dd923233f0dbcbc3b4a5cd11e60c9450eb7d9175",
+    "reports/failure_prediction/independent_evaluation/v1/plots/support.png": "82760b4a0e152d827fb1ba0eda721a5b903fc47970929d550c9452cb1f3ba64d",
+    "reports/failure_prediction/independent_evaluation/v1/prospective_evaluation_protocol.json": "bfd7156eba89d997ad75c0d76336a7e544e9d119c363eb0101d2049f9a788e01",
+    "reports/failure_prediction/independent_evaluation/v1/prospective_evaluation_protocol.md": "64d134f83ec5ab3a59d601b15d4bf3c01c6e52bea38b15a8e4ca1d42df529b6d",
+    "reports/failure_prediction/independent_evaluation/v1/protocol.sha256": "b833c9cb2afbc6b96fede27347c9d372577e0d23442b22266e09166e763d8309",
+    "reports/failure_prediction/independent_evaluation/v1/readiness_assessment.json": "cd352ad4466db3c06512dd589b0a41032be49a21541926e5fe0a9219c3cb0912",
+    "scripts/independent_review.py": "9c7d9501df95ffc2ace1ccda975ea48af3caa105015131c318beec8382b9e3bb",
+    "scripts/step15_sections.py": "3f0d4bda45e0f20fe3a9337c174b921a02f1cb13ad3dd9c57cb3bd8f7fbde818",
+    "tests/test_independent_review.py": "6e9aecb89194b0ebe80004a933a956c592dac07157b6431228cf1672eadfdcad"
+  }
+}

@@ -1,0 +1,8 @@
+domain,available,missing,required_owner
+Reproducibility,96 frozen configurations and exact archived scores,independent runtime replay,ML engineering
+Event transfer,two dependent evaluation outcomes,isolated events across regimes and assets,independent evaluator
+Maintenance truth,documented historical onsets,verified completeness and release times,maintenance lead
+Warning duration,observed offline spans,actionable minimum,asset owner
+Workload,unmatched episodes per monitored day,capacity and inspection costs,maintenance planner
+Monitoring,development coverage,latency and availability limits,operations
+Safety,none,independent hazard review and approval,safety authority

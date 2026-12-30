@@ -1,0 +1,10 @@
+test_constant (test_review_10.ScoreTests.test_constant) ... ok
+test_contribution (test_review_10.ScoreTests.test_contribution) ... ok
+test_exact_and_rounded (test_review_10.ScoreTests.test_exact_and_rounded) ... ok
+test_invalid (test_review_10.ScoreTests.test_invalid) ... ok
+test_tie_order (test_review_10.ScoreTests.test_tie_order) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.006s
+
+OK

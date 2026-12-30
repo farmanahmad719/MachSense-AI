@@ -1,0 +1,12 @@
+test_digest (test_independent_review.Independent.test_digest) ... ok
+test_history (test_independent_review.Independent.test_history) ... ok
+test_locked (test_independent_review.Independent.test_locked) ... ok
+test_order (test_independent_review.Independent.test_order) ... ok
+test_schema (test_independent_review.Independent.test_schema) ... ok
+test_separation (test_independent_review.Independent.test_separation) ... ok
+test_unresolved (test_independent_review.Independent.test_unresolved) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.028s
+
+OK

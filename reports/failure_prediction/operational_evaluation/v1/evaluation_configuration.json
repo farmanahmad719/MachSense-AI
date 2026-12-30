@@ -1,0 +1,190 @@
+{
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "packages": {
+      "numpy": "2.1.3",
+      "scipy": "1.15.3",
+      "pandas": "2.2.3",
+      "pyarrow": "19.0.0",
+      "scikit-learn": "1.6.1",
+      "joblib": "1.4.2",
+      "xgboost": "3.4.1",
+      "matplotlib": "3.10.0",
+      "threadpoolctl": "3.5.0"
+    }
+  },
+  "registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b",
+  "git": [
+    "## feature/state-aware-anomaly-detection...origin/feature/state-aware-anomaly-detection",
+    " M CODEX_STEP_14_COMPLETE_REPORT.md",
+    " M notebooks/06_failure_prediction.ipynb",
+    "?? CODEX_AUDIT.md",
+    "?? CODEX_NOTEBOOK_05_READABILITY_REPORT.md",
+    "?? CODEX_NOTEBOOK_06_STEPS_07_09_INTERVIEW_PREP.md",
+    "?? CODEX_NOTEBOOK_06_STEP_07_REPORT.md",
+    "?? CODEX_NOTEBOOK_06_STEP_08_REPORT.md",
+    "?? CODEX_NOTEBOOK_06_STEP_09_REPORT.md",
+    "?? CODEX_NOTEBOOK_06_STEP_10_REPORT.md",
+    "?? CODEX_NOTEBOOK_06_STEP_11_REPORT.md",
+    "?? CODEX_NOTEBOOK_06_STEP_12_REPORT.md",
+    "?? CODEX_STEP_10_14_REPORT.md",
+    "?? CODEX_STEP_10_15_REPORT.md",
+    "?? CODEX_STEP_11_COMPLETE_REPORT.md",
+    "?? CODEX_STEP_12_COMPLETE_REPORT.md",
+    "?? CODEX_STEP_13_COMPLETE_REPORT.md",
+    "?? CODEX_STEP_14_INTERVIEW_PREP.md",
+    "?? CODEX_STEP_14_PREFLIGHT_REPORT.md",
+    "?? archive/notebooks/failure_prediction/steps_01_12/",
+    "?? reports/failure_prediction/logistic_regression/",
+    "?? reports/failure_prediction/operational_evaluation/",
+    "?? reports/failure_prediction/random_forest/",
+    "?? reports/failure_prediction/ranking_comparison/",
+    "?? reports/failure_prediction/ranking_protocol/",
+    "?? reports/failure_prediction/steps_10_12/",
+    "?? reports/failure_prediction/xgboost/",
+    "?? scripts/append_review.py",
+    "?? scripts/check_ranking.py",
+    "?? scripts/development_diagnostics.py",
+    "?? scripts/forecast_ranking.py",
+    "?? scripts/operational_freeze.py",
+    "?? scripts/ranking_contract.py",
+    "?? scripts/ranking_figures.py",
+    "?? scripts/ranking_notebook.py",
+    "?? scripts/ranking_review.py",
+    "?? scripts/ranking_runs.py",
+    "?? scripts/verify_development_review.py",
+    "?? tests/test_forecast_ranking.py",
+    "?? tests/test_review_10.py",
+    "?? tests/test_review_11.py",
+    "?? tests/test_review_12.py"
+  ],
+  "policy": {
+    "version": "v1",
+    "status": "PENDING_HUMAN_APPROVAL",
+    "scope": "research only",
+    "authorized_real_actions": [],
+    "separate_authorization_required": [
+      "frozen model training score generation",
+      "real threshold calculation",
+      "Step 13 operational evaluation"
+    ],
+    "reference": {
+      "split": "train",
+      "eligible": true,
+      "documented_label": 0,
+      "finite": true,
+      "per": [
+        "model_id",
+        "model_version",
+        "fold",
+        "horizon_hours",
+        "configuration",
+        "weight"
+      ],
+      "exclude": [
+        "active failure",
+        "immature",
+        "censored",
+        "missing inputs",
+        "nonfinite scores",
+        "evaluation",
+        "held-out"
+      ],
+      "empty": "unavailable"
+    },
+    "q": 0.99,
+    "quantile_method": "linear",
+    "nominal_point_fraction": 0.01,
+    "strict_operator": ">",
+    "break_ties": false,
+    "persistence_seconds": 30,
+    "max_gap_seconds": 20,
+    "reset": [
+      "segment change",
+      "gap over 20 seconds",
+      "unavailable",
+      "at or below threshold"
+    ],
+    "backdate": false,
+    "matching_horizon": "model horizon",
+    "industrial_requirements": {
+      "minimum_actionable_duration": null,
+      "maximum_workload": null,
+      "miss_cost": null,
+      "inspection_cost": null,
+      "log_completeness": null,
+      "independent_safety_acceptance": null
+    }
+  },
+  "snapshot": "archive/notebooks/failure_prediction/steps_01_12/v1/06_failure_prediction.ipynb",
+  "snapshot_sha256": "89818578943130e151abec61156c3012e042b5184a23ecbc74db3956a68cffe0",
+  "paths": [
+    "data/processed/train.parquet",
+    "data/processed/validation.parquet"
+  ],
+  "folds": {
+    "start": "2020-02-01 00:00:00",
+    "horizons_hours": [
+      1,
+      6,
+      12,
+      24
+    ],
+    "exclusive": true,
+    "folds": [
+      {
+        "fold": 1,
+        "train_end": "2020-05-01 00:00:00",
+        "evaluation_start": "2020-05-01 00:00:00",
+        "evaluation_end": "2020-06-01 00:00:00",
+        "train_events": [
+          "F1"
+        ],
+        "evaluation_event": "F2"
+      },
+      {
+        "fold": 2,
+        "train_end": "2020-06-01 00:00:00",
+        "evaluation_start": "2020-06-01 00:00:00",
+        "evaluation_end": "2020-07-11 00:00:00",
+        "train_events": [
+          "F1",
+          "F2"
+        ],
+        "evaluation_event": "F3"
+      }
+    ],
+    "maturity": "Known binary target, inactive, t+H strictly before side end, t+H <= sensor proxy G",
+    "G": "2020-09-01 03:59:50",
+    "maintenance_verified": false,
+    "history": "Full ordered side before target masks. Reset at side start, segment change or gap >20s. Missing input invalidates dependent windows.",
+    "recovery": "No verified release times. Retain inactive rows provisionally, audit first post-event sample and flag possible recovery effects.",
+    "unavailable": "Exclude unknown outcomes. Abstain on unavailable features and break exposure and alert runs."
+  },
+  "features": {
+    "A": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "B": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ]
+  },
+  "ground_end": "2020-09-01 03:59:50"
+}

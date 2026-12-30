@@ -1,0 +1,39 @@
+{
+  "synthetic": {
+    "models": 96,
+    "fixture": "scripts.inference_exercise.fixture",
+    "observations": 36,
+    "warm_repeats": 3,
+    "comparison": "absolute + relative 1e-12 on scores only; exact discrete states",
+    "exact_repeat_batches": 254,
+    "maximum_repeat_error": 1.1102230246251563e-16,
+    "maximum_single_error": 5.684341886080803e-14,
+    "maximum_chunk_error": 4.263256414560601e-14,
+    "episodes": 55,
+    "decisions_mismatched": 0,
+    "independent_reload_state_digests_matched": 96,
+    "equal_threshold_scores": 322,
+    "minimum_nonzero_distance": 0.0006349396653320127
+  },
+  "historical": {
+    "source": "Step 13 verified compressed native warning traces",
+    "runs": 96,
+    "rows": 359784,
+    "unavailable": 108,
+    "matched": 203,
+    "exact_checks": {
+      "raw_exact": 96,
+      "active_exact": 96,
+      "activation_exact": 96,
+      "span_exact": 96,
+      "counts_exact": 96,
+      "duration_exact": 96,
+      "lead_exact": 96
+    },
+    "onset_seconds": "minutes x 60 checked within 1e-9 seconds of integer; lead agreement within 1e-10 minutes",
+    "complete_fold_replay": "UNAVAILABLE",
+    "missing": "full timeline of unavailable rows and segment identities outside windows; no complete shared traces",
+    "left_edge": "no initial exceedances, no carry-ins",
+    "new_scores": false
+  }
+}

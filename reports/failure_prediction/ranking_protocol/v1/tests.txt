@@ -1,0 +1,38 @@
+test_analytical (test_forecast_baselines.ReferenceTests.test_analytical) ... ok
+test_constant (test_forecast_baselines.ReferenceTests.test_constant) ... ok
+test_empty_training (test_forecast_baselines.ReferenceTests.test_empty_training) ... ok
+test_evaluation_independence (test_forecast_baselines.ReferenceTests.test_evaluation_independence) ... ok
+test_invalid (test_forecast_baselines.ReferenceTests.test_invalid) ... ok
+test_no_exposure (test_forecast_baselines.ReferenceTests.test_no_exposure) ... ok
+test_one_class (test_forecast_baselines.ReferenceTests.test_one_class) ... ok
+test_silence (test_forecast_baselines.ReferenceTests.test_silence) ... ok
+test_blocked (test_forecast_features.FeatureTests.test_blocked) ... ok
+test_exact_gap_limit (test_forecast_features.FeatureTests.test_exact_gap_limit) ... ok
+test_fold_reset (test_forecast_features.FeatureTests.test_fold_reset) ... ok
+test_formula (test_forecast_features.FeatureTests.test_formula) ... ok
+test_future_invariance (test_forecast_features.FeatureTests.test_future_invariance) ... ok
+test_gap (test_forecast_features.FeatureTests.test_gap) ... ok
+test_keys (test_forecast_features.FeatureTests.test_keys) ... ok
+test_missing (test_forecast_features.FeatureTests.test_missing) ... ok
+test_order (test_forecast_features.FeatureTests.test_order) ... ok
+test_segment (test_forecast_features.FeatureTests.test_segment) ... ok
+test_active_unknown (test_forecast_folds.FoldTests.test_active_unknown) ... ok
+test_duplicate (test_forecast_folds.FoldTests.test_duplicate) ... ok
+test_event_overlap (test_forecast_folds.FoldTests.test_event_overlap) ... ok
+test_long_purge (test_forecast_folds.FoldTests.test_long_purge) ... ok
+test_maturity_equality (test_forecast_folds.FoldTests.test_maturity_equality) ... ok
+test_no_support (test_forecast_folds.FoldTests.test_no_support) ... ok
+test_reversed (test_forecast_folds.FoldTests.test_reversed) ... ok
+test_boundary_and_horizon (test_forecast_ranking.TestDevelopment.test_boundary_and_horizon) ... ok
+test_contract (test_forecast_ranking.TestDevelopment.test_contract) ... ok
+test_development_only (test_forecast_ranking.TestDevelopment.test_development_only) ... ok
+test_evidence (test_forecast_ranking.TestDevelopment.test_evidence) ... ok
+test_metrics (test_forecast_ranking.TestDevelopment.test_metrics) ... ok
+test_reproducibility_and_parity (test_forecast_ranking.TestDevelopment.test_reproducibility_and_parity) ... ok
+test_scale_and_orientation (test_forecast_ranking.TestDevelopment.test_scale_and_orientation) ... ok
+test_weights (test_forecast_ranking.TestDevelopment.test_weights) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 1.272s
+
+OK

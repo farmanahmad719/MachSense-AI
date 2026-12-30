@@ -22,3 +22,52 @@ scripts/failure_feasibility.py -text whitespace=cr-at-eol,-blank-at-eof
 scripts/notebook06_archive.py -text whitespace=cr-at-eol,-blank-at-eof
 scripts/publish_feasibility.py -text whitespace=cr-at-eol,-blank-at-eof
 scripts/verify_targets.py -text whitespace=cr-at-eol,-blank-at-eof
+
+# Keep Notebook 06 Steps 7-16 manifest inputs byte-identical across checkouts.
+CODEX_NOTEBOOK_06_COMPLETE_REPORT.md -text whitespace=cr-at-eol
+CODEX_NOTEBOOK_06_FINAL_INTERVIEW_PREP.md -text whitespace=cr-at-eol
+CODEX_NOTEBOOK_06_STEPS_07_09_INTERVIEW_PREP.md -text whitespace=cr-at-eol
+CODEX_NOTEBOOK_06_STEPS_13_15_COMPLETE_REPORT.md -text whitespace=cr-at-eol
+CODEX_NOTEBOOK_06_STEPS_13_15_COMPLETE_REPORT_CLARIFIED.md -text whitespace=cr-at-eol
+CODEX_NOTEBOOK_06_STEPS_13_15_INTERVIEW_PREP.md -text whitespace=cr-at-eol
+mentor_review_v1.json -text whitespace=cr-at-eol
+notebooks/06_failure_prediction.ipynb -text whitespace=cr-at-eol
+scripts/check_ranking.py -text whitespace=cr-at-eol
+scripts/development_diagnostics.py -text whitespace=cr-at-eol
+scripts/failure_audit.py -text whitespace=cr-at-eol
+scripts/forecast_ranking.py -text whitespace=cr-at-eol
+# The Step 14 manifest pins the final blank line in this source.
+scripts/formal_review.py -text whitespace=cr-at-eol,-blank-at-eof
+scripts/independent_review.py -text whitespace=cr-at-eol
+scripts/inference_checks.py -text whitespace=cr-at-eol
+scripts/inference_exercise.py -text whitespace=cr-at-eol
+scripts/inference_guard.py -text whitespace=cr-at-eol
+scripts/inference_package.py -text whitespace=cr-at-eol
+scripts/inference_replay.py -text whitespace=cr-at-eol
+scripts/inference_summary.py -text whitespace=cr-at-eol
+scripts/operational_freeze.py -text whitespace=cr-at-eol
+scripts/operational_plots.py -text whitespace=cr-at-eol
+scripts/operational_review.py -text whitespace=cr-at-eol
+scripts/ranking_contract.py -text whitespace=cr-at-eol
+scripts/ranking_figures.py -text whitespace=cr-at-eol
+scripts/ranking_notebook.py -text whitespace=cr-at-eol
+scripts/ranking_runs.py -text whitespace=cr-at-eol
+scripts/review_sections.py -text whitespace=cr-at-eol
+scripts/step13_sections.py -text whitespace=cr-at-eol
+scripts/step14_sections.py -text whitespace=cr-at-eol
+scripts/step15_sections.py -text whitespace=cr-at-eol
+scripts/step16_sections.py -text whitespace=cr-at-eol
+scripts/verify_development_review.py -text whitespace=cr-at-eol
+scripts/verify_mentor_review.py -text whitespace=cr-at-eol
+src/failure_inference.py -text whitespace=cr-at-eol
+tests/test_failure_inference.py -text whitespace=cr-at-eol
+tests/test_formal_review.py -text whitespace=cr-at-eol
+tests/test_independent_review.py -text whitespace=cr-at-eol
+tests/test_operational_review.py -text whitespace=cr-at-eol
+tests/test_review_10.py -text whitespace=cr-at-eol
+tests/test_review_11.py -text whitespace=cr-at-eol
+tests/test_review_12.py -text whitespace=cr-at-eol
+
+# These two pinned generators contain intentional two-space Markdown hard breaks.
+scripts/append_review.py -text whitespace=cr-at-eol,-blank-at-eol
+scripts/ranking_review.py -text whitespace=cr-at-eol,-blank-at-eol

@@ -1,0 +1,158 @@
+{
+  "opens": [
+    "data/processed/train.parquet",
+    "data/processed/validation.parquet",
+    "data/processed/train.parquet",
+    "data/processed/validation.parquet"
+  ],
+  "hashes": {
+    "data/processed/train.parquet": "25dc98f8650f3c526b1c843dba455eff46dea1bf0d4b2eab88883daaee2ada60",
+    "data/processed/validation.parquet": "2621cf96795bbf43d78a6e040cc8958725486b86d45ba3622f520acd04ded214"
+  },
+  "populations": [
+    {
+      "fold": 1,
+      "hours": 1,
+      "configuration": "A",
+      "total": 644032,
+      "eligible": 635346,
+      "ready": 635346,
+      "feature_unavailable": 0
+    },
+    {
+      "fold": 1,
+      "hours": 1,
+      "configuration": "B",
+      "total": 644032,
+      "eligible": 635346,
+      "ready": 634506,
+      "feature_unavailable": 840
+    },
+    {
+      "fold": 1,
+      "hours": 6,
+      "configuration": "A",
+      "total": 644032,
+      "eligible": 635346,
+      "ready": 635346,
+      "feature_unavailable": 0
+    },
+    {
+      "fold": 1,
+      "hours": 6,
+      "configuration": "B",
+      "total": 644032,
+      "eligible": 635346,
+      "ready": 634506,
+      "feature_unavailable": 840
+    },
+    {
+      "fold": 1,
+      "hours": 12,
+      "configuration": "A",
+      "total": 644032,
+      "eligible": 634897,
+      "ready": 634897,
+      "feature_unavailable": 0
+    },
+    {
+      "fold": 1,
+      "hours": 12,
+      "configuration": "B",
+      "total": 644032,
+      "eligible": 634897,
+      "ready": 634069,
+      "feature_unavailable": 828
+    },
+    {
+      "fold": 1,
+      "hours": 24,
+      "configuration": "A",
+      "total": 644032,
+      "eligible": 631485,
+      "ready": 631485,
+      "feature_unavailable": 0
+    },
+    {
+      "fold": 1,
+      "hours": 24,
+      "configuration": "B",
+      "total": 644032,
+      "eligible": 631485,
+      "ready": 630669,
+      "feature_unavailable": 816
+    },
+    {
+      "fold": 2,
+      "hours": 1,
+      "configuration": "A",
+      "total": 856832,
+      "eligible": 845513,
+      "ready": 845513,
+      "feature_unavailable": 0
+    },
+    {
+      "fold": 2,
+      "hours": 1,
+      "configuration": "B",
+      "total": 856832,
+      "eligible": 845513,
+      "ready": 844349,
+      "feature_unavailable": 1164
+    },
+    {
+      "fold": 2,
+      "hours": 6,
+      "configuration": "A",
+      "total": 856832,
+      "eligible": 843698,
+      "ready": 843698,
+      "feature_unavailable": 0
+    },
+    {
+      "fold": 2,
+      "hours": 6,
+      "configuration": "B",
+      "total": 856832,
+      "eligible": 843698,
+      "ready": 842534,
+      "feature_unavailable": 1164
+    },
+    {
+      "fold": 2,
+      "hours": 12,
+      "configuration": "A",
+      "total": 856832,
+      "eligible": 841518,
+      "ready": 841518,
+      "feature_unavailable": 0
+    },
+    {
+      "fold": 2,
+      "hours": 12,
+      "configuration": "B",
+      "total": 856832,
+      "eligible": 841518,
+      "ready": 840354,
+      "feature_unavailable": 1164
+    },
+    {
+      "fold": 2,
+      "hours": 24,
+      "configuration": "A",
+      "total": 856832,
+      "eligible": 838521,
+      "ready": 838521,
+      "feature_unavailable": 0
+    },
+    {
+      "fold": 2,
+      "hours": 24,
+      "configuration": "B",
+      "total": 856832,
+      "eligible": 838521,
+      "ready": 837369,
+      "feature_unavailable": 1152
+    }
+  ]
+}

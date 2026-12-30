@@ -1,0 +1,10 @@
+{
+  "scope": "all 96 development configurations",
+  "research_artifacts": true,
+  "maximum_supported": "REPRODUCIBLE_OFFLINE_CANDIDATE",
+  "independently_validated": false,
+  "operationally_validated": false,
+  "production_approved": false,
+  "heldout_access": false,
+  "status": "PENDING_INDEPENDENT_DATA_AND_HUMAN_APPROVAL"
+}

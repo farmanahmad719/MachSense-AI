@@ -1,0 +1,133 @@
+{
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "packages": {
+      "numpy": "2.1.3",
+      "scipy": "1.15.3",
+      "pandas": "2.2.3",
+      "pyarrow": "19.0.0",
+      "scikit-learn": "1.6.1",
+      "joblib": "1.4.2",
+      "xgboost": "3.4.1",
+      "matplotlib": "3.10.0",
+      "threadpoolctl": "3.5.0"
+    }
+  },
+  "parameters": {
+    "LR": {
+      "penalty": "l2",
+      "C": 1.0,
+      "solver": "lbfgs",
+      "max_iter": 1000,
+      "tol": 0.0001,
+      "fit_intercept": true
+    },
+    "RF": {
+      "n_estimators": 100,
+      "criterion": "gini",
+      "max_depth": 12,
+      "min_samples_split": 2,
+      "min_samples_leaf": 50,
+      "max_features": "sqrt",
+      "bootstrap": true,
+      "random_state": 42,
+      "n_jobs": 2
+    },
+    "XGB": {
+      "objective": "binary:logistic",
+      "n_estimators": 150,
+      "learning_rate": 0.05,
+      "max_depth": 4,
+      "min_child_weight": 10,
+      "gamma": 0,
+      "subsample": 1.0,
+      "colsample_bytree": 1.0,
+      "reg_alpha": 0,
+      "reg_lambda": 1.0,
+      "tree_method": "hist",
+      "max_bin": 256,
+      "random_state": 42,
+      "n_jobs": 2,
+      "device": "cpu"
+    }
+  },
+  "folds": {
+    "start": "2020-02-01 00:00:00",
+    "horizons_hours": [
+      1,
+      6,
+      12,
+      24
+    ],
+    "exclusive": true,
+    "folds": [
+      {
+        "fold": 1,
+        "train_end": "2020-05-01 00:00:00",
+        "evaluation_start": "2020-05-01 00:00:00",
+        "evaluation_end": "2020-06-01 00:00:00",
+        "train_events": [
+          "F1"
+        ],
+        "evaluation_event": "F2"
+      },
+      {
+        "fold": 2,
+        "train_end": "2020-06-01 00:00:00",
+        "evaluation_start": "2020-06-01 00:00:00",
+        "evaluation_end": "2020-07-11 00:00:00",
+        "train_events": [
+          "F1",
+          "F2"
+        ],
+        "evaluation_event": "F3"
+      }
+    ],
+    "maturity": "Known binary target, inactive, t+H strictly before side end, t+H <= sensor proxy G",
+    "G": "2020-09-01 03:59:50",
+    "maintenance_verified": false,
+    "history": "Full ordered side before target masks. Reset at side start, segment change or gap >20s. Missing input invalidates dependent windows.",
+    "recovery": "No verified release times. Retain inactive rows provisionally, audit first post-event sample and flag possible recovery effects.",
+    "unavailable": "Exclude unknown outcomes. Abstain on unavailable features and break exposure and alert runs."
+  },
+  "features": {
+    "A": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "B": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ]
+  },
+  "integrity": {
+    "archives": 9,
+    "prior_records": 8,
+    "reports/failure_prediction/consolidation/v1/integrity_verification.json": 8,
+    "reports/failure_prediction/feasibility/v1/before.json": 756,
+    "reports/failure_prediction/target_verification/v1/input_hashes.json": 33,
+    "reports/failure_prediction/feasibility/v1/artifact_integrity_manifest.json": 33,
+    "reports/failure_prediction/target_verification/v1/manifest.json": 11,
+    "reports/failure_prediction/class_imbalance/v1/manifest.json": 8,
+    "reports/failure_prediction/steps_04_06/v1/artifact_integrity_manifest.json": 24
+  },
+  "weighting": "U none (XGB ratio 1), B N/(2 Nc) LR/RF or negative/positive XGB after masking",
+  "scores": "LR decision, RF class 1, XGB margin. AP and ROC AUC only. LR StandardScaler. BLAS 1.",
+  "amendment": "1bcff539521a298c09a0fecedd63ec648d815e4de1a6ec7ddd52937c0593161b",
+  "base_commit": "832b1e3a1a61107c7544adbed7f9fa0a47cd3d71"
+}

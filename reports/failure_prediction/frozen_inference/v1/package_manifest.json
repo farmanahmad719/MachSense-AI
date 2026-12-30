@@ -1,0 +1,17 @@
+{
+  "version": "v1",
+  "mode": "repository-relative verified references",
+  "models": 96,
+  "scalers": 32,
+  "files": {
+    "model_registry.json": "c4f7409277f322194dd6e511cf1ffcdee635103a4b81cea707caf5f733de2014",
+    "input_schema.json": "32b0aaa3846ce4442f36aef9d2bad828e7e8ca50315e4218fd87e19787d64ef9",
+    "output_schema.json": "b84fea877df4b6d837edd4b8964754498ae52a30a27522596587ec423774e779",
+    "feature_contract.json": "f9d0b2f0a8e5b34787829cf8f2c63826452981a114803ec308405de7293d5b90",
+    "alert_policy.json": "9a1d53beb44f0e533ffb72eb4048729815545bb65e15dc7a2daa37be5a28ecac",
+    "runtime.json": "d2ab82097eaeb923fcbeab5f85ff692648332e8efbd274ac5e6d24546238ed20",
+    "readiness_assessment.json": "77ca42dbff628bfe01fc4e746dfe2692e63585f171cc4a505246862e255e3813"
+  },
+  "thresholds": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b",
+  "trust": "Only trusted local project files. Hashes detect changes but cannot establish pickle safety."
+}

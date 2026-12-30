@@ -1,0 +1,109 @@
+{
+  "id": "LR-B-F1-1h-A",
+  "algorithm": "LR",
+  "weight": "B",
+  "fold": 1,
+  "hours": 1,
+  "configuration": "A",
+  "features": [
+    "TP2",
+    "H1",
+    "DV_pressure",
+    "Reservoirs",
+    "Oil_temperature",
+    "Motor_current"
+  ],
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "packages": {
+      "numpy": "2.1.3",
+      "scipy": "1.15.3",
+      "pandas": "2.2.3",
+      "pyarrow": "19.0.0",
+      "scikit-learn": "1.6.1",
+      "joblib": "1.4.2",
+      "xgboost": "3.4.1",
+      "matplotlib": "3.10.0",
+      "threadpoolctl": "3.5.0"
+    }
+  },
+  "protocol": "4908f2059e38fb38d28b7ff597f9da4a5d387c7fad39c47551ac0e50e6488f46",
+  "train_n": 635346,
+  "eval_n": 210138,
+  "train_pos": 298,
+  "train_neg": 635048,
+  "eval_pos": 363,
+  "eval_neg": 209775,
+  "train_events": "F1",
+  "eval_events": "F2",
+  "available_pct": 100.0,
+  "window_pct": 99.94444444444444,
+  "attempt": "attempt1",
+  "parameters": {
+    "penalty": "l2",
+    "C": 1.0,
+    "solver": "lbfgs",
+    "max_iter": 1000,
+    "tol": 0.0001,
+    "fit_intercept": true,
+    "class_weight": {
+      "0": 0.5002346279336365,
+      "1": 1066.0167785234898
+    }
+  },
+  "train_s": 0.5153836000245064,
+  "warnings": [],
+  "score_s": 0.008864200004609302,
+  "mean": [
+    1.0231153418767098,
+    7.94199123941915,
+    0.016814718279488945,
+    9.014403591114133,
+    59.17750123554724,
+    1.6803199870621681
+  ],
+  "std": [
+    2.9085435670080613,
+    2.938541253791509,
+    0.23103559839585538,
+    0.6018574873360115,
+    6.265283663007418,
+    2.209837652590269
+  ],
+  "scale": [
+    2.9085435670080613,
+    2.938541253791509,
+    0.23103559839585538,
+    0.6018574873360115,
+    6.265283663007418,
+    2.209837652590269
+  ],
+  "intercept": -71.99180510025634,
+  "iterations": 23,
+  "converged": true,
+  "effects": {
+    "TP2": -26.769415925151492,
+    "H1": 37.10705356252454,
+    "DV_pressure": -4.648694079775365,
+    "Reservoirs": -16.187578928119656,
+    "Oil_temperature": -9.467594532750377,
+    "Motor_current": -34.56542245975923
+  },
+  "bytes": 2486,
+  "parity": true,
+  "max_error": 0.0,
+  "prevalence": 0.0017274362561745138,
+  "ap": 0.0013841828852205356,
+  "auc": 0.40723583217359016,
+  "constant_auc": 0.5,
+  "lift": -0.0003432533709539782,
+  "ratio": 0.8012931766789888,
+  "throughput": 23706369.428795625,
+  "status": "complete",
+  "hashes": {
+    "evaluation.npz": "d15f5e400c4ed00b8d853635a5b2dd39b2a4dc92d9bc1ad3bb33dcf69e175a18",
+    "model.joblib": "3db0bb9eacb92a625dc7f462e33f0b77bc4dbde8cc6fe5e821b82e29e2a346e3",
+    "scale.joblib": "acb4cc0595196a83aac0f13d0f098625e89bcbeb4cc0c041bc3ac97cac563c4d"
+  }
+}

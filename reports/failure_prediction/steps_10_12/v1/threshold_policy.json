@@ -1,0 +1,58 @@
+{
+  "version": "v1",
+  "status": "PENDING_HUMAN_APPROVAL",
+  "scope": "research only",
+  "authorized_real_actions": [],
+  "separate_authorization_required": [
+    "frozen model training score generation",
+    "real threshold calculation",
+    "Step 13 operational evaluation"
+  ],
+  "reference": {
+    "split": "train",
+    "eligible": true,
+    "documented_label": 0,
+    "finite": true,
+    "per": [
+      "model_id",
+      "model_version",
+      "fold",
+      "horizon_hours",
+      "configuration",
+      "weight"
+    ],
+    "exclude": [
+      "active failure",
+      "immature",
+      "censored",
+      "missing inputs",
+      "nonfinite scores",
+      "evaluation",
+      "held-out"
+    ],
+    "empty": "unavailable"
+  },
+  "q": 0.99,
+  "quantile_method": "linear",
+  "nominal_point_fraction": 0.01,
+  "strict_operator": ">",
+  "break_ties": false,
+  "persistence_seconds": 30,
+  "max_gap_seconds": 20,
+  "reset": [
+    "segment change",
+    "gap over 20 seconds",
+    "unavailable",
+    "at or below threshold"
+  ],
+  "backdate": false,
+  "matching_horizon": "model horizon",
+  "industrial_requirements": {
+    "minimum_actionable_duration": null,
+    "maximum_workload": null,
+    "miss_cost": null,
+    "inspection_cost": null,
+    "log_completeness": null,
+    "independent_safety_acceptance": null
+  }
+}

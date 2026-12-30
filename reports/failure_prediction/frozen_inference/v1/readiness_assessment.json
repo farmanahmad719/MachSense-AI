@@ -1,0 +1,7 @@
+{
+  "status": "REPRODUCIBLE_OFFLINE_RESEARCH_CANDIDATE",
+  "independent_validation": "NOT_INDEPENDENTLY_VALIDATED",
+  "deployment": "NOT_APPROVED_FOR_PRODUCTION",
+  "selection": null,
+  "scope": "synthetic inference plus stored development trace replay"
+}

@@ -1,0 +1,43 @@
+{
+  "required": [
+    "timestamp",
+    "stream_id",
+    "segment_id",
+    "model_id",
+    "model_version",
+    "horizon_hours",
+    "score_type",
+    "data_available",
+    "unavailability_reason",
+    "score",
+    "threshold",
+    "raw_alert",
+    "persistence_state",
+    "alert_active",
+    "elapsed_seconds",
+    "activation",
+    "episode_id",
+    "reset_reason",
+    "calibration_status",
+    "readiness"
+  ],
+  "nullable": [
+    "score",
+    "raw_alert",
+    "alert_active",
+    "elapsed_seconds",
+    "activation",
+    "episode_id",
+    "reset_reason",
+    "unavailability_reason"
+  ],
+  "unavailable": "null score, decisions and duration; reason required",
+  "states": [
+    "unavailable",
+    "below_or_equal",
+    "pending",
+    "active"
+  ],
+  "calibration_status": "uncalibrated",
+  "readiness": "REPRODUCIBLE_OFFLINE_RESEARCH_CANDIDATE"
+}

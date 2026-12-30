@@ -1,0 +1,31 @@
+{
+  "version": "v1",
+  "output": "uncalibrated failure-ranking score",
+  "fields": [
+    "model_id",
+    "horizon_hours",
+    "score",
+    "score_type",
+    "data_available",
+    "model_version",
+    "calibration_status"
+  ],
+  "model_id": "<family>-<U|B>-F<fold>-<hours>h-<A|B>",
+  "model_version": "v1",
+  "horizons": [
+    1,
+    6,
+    12,
+    24
+  ],
+  "score_types": {
+    "LR": "decision_margin",
+    "RF": "positive_class_score",
+    "XGB": "raw_margin"
+  },
+  "availability": "true requires finite score, false requires null. Zero is available.",
+  "orientation": "Higher ranks first within the same model and version.",
+  "calibration_status": "uncalibrated",
+  "calibration_decision": "DEFER",
+  "independent_verification": false
+}
