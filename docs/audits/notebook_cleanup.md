@@ -19,8 +19,8 @@ Word counts use whitespace splitting of the original Markdown, including heading
 - Read-only original is `archive/notebooks/anomaly_detection/steps_01_16/v1/05_anomaly_detection.ipynb` with its adjacent `.sha256` file
 - Original SHA-256 is `89d120813989870206ea0c61eca0269aa1111ab0ca21cef0471436d2a04b2bbe`
 - Working SHA-256 is `2ea334a63f98c15b4d6b6f35ccc097f8e405658e288741cec638b7a7fa2c2462`
-- [Full original index and ID to working index and ID mapping](audit/notebook_cleanup/v1/05_anomaly_detection.csv)
-- [Historical reading copy](audit/notebook_cleanup/v1/05_anomaly_detection.md)
+- [Full original index and ID to working index and ID mapping](../../audit/notebook_cleanup/v1/05_anomaly_detection.csv)
+- [Historical reading copy](../../audit/notebook_cleanup/v1/05_anomaly_detection.md)
 
 ### 06_failure_prediction
 
@@ -28,10 +28,10 @@ Word counts use whitespace splitting of the original Markdown, including heading
 - Read-only original is `archive/notebooks/failure_prediction/steps_01_16/v1/06_failure_prediction.ipynb` with its adjacent `.sha256` file
 - Original SHA-256 is `22b8785bf0e858cd569a6662a0ec84480736f3e5ea7daac8a3686dad4241c74c`
 - Working SHA-256 is `b3f052211f8e5ab34f116fb7973f3199e0bd8698bdbbde9e6217656582f22de7`
-- [Full original index and ID to working index and ID mapping](audit/notebook_cleanup/v1/06_failure_prediction.csv)
-- [Historical reading copy](audit/notebook_cleanup/v1/06_failure_prediction.md)
+- [Full original index and ID to working index and ID mapping](../../audit/notebook_cleanup/v1/06_failure_prediction.csv)
+- [Historical reading copy](../../audit/notebook_cleanup/v1/06_failure_prediction.md)
 
-The maps use zero-based indices. Blank destinations identify retired Markdown. The two new boundary texts replace the old narrative. The original and working JSON manifests in [audit version 1](audit/notebook_cleanup/v1/) record each code cell's index, ID, execution count, SHA-256 of joined UTF-8 source and SHA-256 of key-sorted JSON outputs. The verifier also compares complete parsed cells, including metadata and outputs.
+The maps use zero-based indices. Blank destinations identify retired Markdown. The two new boundary texts replace the old narrative. The original and working JSON manifests in [audit version 1](../../audit/notebook_cleanup/v1/) record each code cell's index, ID, execution count, SHA-256 of joined UTF-8 source and SHA-256 of key-sorted JSON outputs. The verifier also compares complete parsed cells, including metadata and outputs.
 
 ## Compatibility and source preservation
 
@@ -41,7 +41,7 @@ All 446 code cells retained their sequence and execution counts. All 413 output 
 - Original 258 and 292 read the original Step 16 snapshot and verify its SHA-256 before extracting definitions at historical indices 248 and 280. Removing only this path and digest adaptation for comparison yields identical Python syntax trees.
 - Original 6 received ID `anomaly-input-check-006`. All existing code IDs were retained. Historical validation still checks the original missing ID.
 
-The archive resolver uses original path and digest. [The evidence map](audit/notebook_cleanup/v1/evidence.json) records the versions and original source copies for modified Python files. Existing migration records remain authoritative for earlier versions. No historical expected digest was rewritten.
+The archive resolver uses original path and digest. [The evidence map](../../audit/notebook_cleanup/v1/evidence.json) records the versions and original source copies for modified Python files. Existing migration records remain authoritative for earlier versions. No historical expected digest was rewritten.
 
 | Dependency | Evidence used |
 |---|---|

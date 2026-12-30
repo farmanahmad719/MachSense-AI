@@ -1,20 +1,20 @@
 # MachSense AI · Notebook 06 · Mentor review of Steps 13–15
 
-> **Model ID guide.** The third field identifies the chronological fold. In model IDs, `F1` means Fold 1 (evaluates failure event F2) and `F2` means Fold 2 (trains on events F1 and F2, evaluates failure event F3). The event column identifies the documented failure. See the [fold specification](reports/failure_prediction/steps_04_06/v1/fold_specification.json) and [decision matrix](reports/failure_prediction/formal_comparison/v1/decision_matrix.csv).
+> **Model ID guide.** The third field identifies the chronological fold. In model IDs, `F1` means Fold 1 (evaluates failure event F2) and `F2` means Fold 2 (trains on events F1 and F2, evaluates failure event F3). The event column identifies the documented failure. See the [fold specification](../../../reports/failure_prediction/steps_04_06/v1/fold_specification.json) and [decision matrix](../../../reports/failure_prediction/formal_comparison/v1/decision_matrix.csv).
 >
-> Clarified reading copy of the [sealed original](CODEX_NOTEBOOK_06_STEPS_13_15_COMPLETE_REPORT.md). All identifiers and measurements are unchanged.
+> Clarified reading copy of the [sealed original](../../../CODEX_NOTEBOOK_06_STEPS_13_15_COMPLETE_REPORT.md). All identifiers and measurements are unchanged.
 
 ## 1. Executive summary
 
 **No supervised configuration demonstrated reliable warning across both development events.** Every configuration missed F2. Of 48 F3 configurations, 31 activated within the warning window. Seven of those detections had no measurable active span beyond isolated observations. Unmatched workload among detections ranged from 3.37 to 40.10 episodes per monitored day. There is no agreed industrial workload or intervention-time limit.
 
-[Canonical notebook](notebooks/06_failure_prediction.ipynb) · [Operational evaluation](CODEX_NOTEBOOK_06_STEP_13_REPORT.md) · [Formal comparison](CODEX_NOTEBOOK_06_STEP_14_REPORT.md) · [Independent validation](CODEX_NOTEBOOK_06_STEP_15_REPORT.md) · [38 interview questions](CODEX_NOTEBOOK_06_STEPS_13_15_INTERVIEW_PREP.md)
+[Canonical notebook](../../../notebooks/06_failure_prediction.ipynb) · [Operational evaluation](../../../CODEX_NOTEBOOK_06_STEP_13_REPORT.md) · [Formal comparison](../../../CODEX_NOTEBOOK_06_STEP_14_REPORT.md) · [Independent validation](../../../CODEX_NOTEBOOK_06_STEP_15_REPORT.md) · [38 interview questions](../../../CODEX_NOTEBOOK_06_STEPS_13_15_INTERVIEW_PREP.md)
 
 ## 2. Authority and provenance
 
-The [separate approval](reports/failure_prediction/operational_evaluation/v1/approval.json) authorizes frozen-model scoring of eligible training histories, training-only threshold calculation and exploratory operational evaluation on the two development folds. It binds Step 12 policy SHA-256 `33fadb3639cd13b4d5c5a946c8277fda89855579f6399507845029854443b0d7`. The original pending policy and historical approvals remain unchanged.
+The [separate approval](../../../reports/failure_prediction/operational_evaluation/v1/approval.json) authorizes frozen-model scoring of eligible training histories, training-only threshold calculation and exploratory operational evaluation on the two development folds. It binds Step 12 policy SHA-256 `33fadb3639cd13b4d5c5a946c8277fda89855579f6399507845029854443b0d7`. The original pending policy and historical approvals remain unchanged.
 
-The [access record](reports/failure_prediction/operational_evaluation/v1/data_access_audit.json) lists only data/processed/train.parquet and data/processed/validation.parquet, with their digests, plus the 96 original development evaluation array paths. The shared iterator opens both development files. Only the authorized training sides contribute to the reference. Array hashes were checked before scoring. Evaluation values were used operationally only after the threshold lock. No supervised held-out observations, labels or scores were accessed. Earlier anomaly evidence supplied aggregate historical context only.
+The [access record](../../../reports/failure_prediction/operational_evaluation/v1/data_access_audit.json) lists only data/processed/train.parquet and data/processed/validation.parquet, with their digests, plus the 96 original development evaluation array paths. The shared iterator opens both development files. Only the authorized training sides contribute to the reference. Array hashes were checked before scoring. Evaluation values were used operationally only after the threshold lock. No supervised held-out observations, labels or scores were accessed. Earlier anomaly evidence supplied aggregate historical context only.
 
 ## 3. Completed scope
 
@@ -51,11 +51,11 @@ For each model’s sorted finite eligible training negatives set r = 0.99(n−1)
 
 ## 6. Thresholds and ties
 
-[Registry](reports/failure_prediction/operational_evaluation/v1/threshold_registry.json) SHA-256 `6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b`. All 96 references were available. The 70,368,660 reference entries reuse training rows across configurations. Normal counts were 624,380–844,852 per model. No nonfinite training scores occurred. Strict equality excluded up to 99.7819% of a training population. Observed training rates were 0.2181–1.0001%. Nominal 1% cannot determine transferred workload.
+[Registry](../../../reports/failure_prediction/operational_evaluation/v1/threshold_registry.json) SHA-256 `6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b`. All 96 references were available. The 70,368,660 reference entries reuse training rows across configurations. Normal counts were 624,380–844,852 per model. No nonfinite training scores occurred. Strict equality excluded up to 99.7819% of a training population. Observed training rates were 0.2181–1.0001%. Nominal 1% cannot determine transferred workload.
 
 ## 7. Point results
 
-[Point table](reports/failure_prediction/operational_evaluation/v1/point_metrics.csv) contains TP, FP, TN, FN, precision, recall, specificity, F1, balanced accuracy, accuracy, ties, coverage and availability. Evaluation-normal exceedance FP/(FP+TN) ranged from 0.0167% to 9.5883%. On Fold 2, `RF-U-F2-1h-A` recorded 85 true-positive observations for failure event F3. The separate 24-hour model `RF-U-F2-24h-A` first activated 1,306.75 minutes before that same event. Point precision and recall for the one-hour model were 1.0661% and 23.4160%. Its 96.97% accuracy alone would obscure the low positive yield. See Step 13 for equations. Undefined ratios remain blank.
+[Point table](../../../reports/failure_prediction/operational_evaluation/v1/point_metrics.csv) contains TP, FP, TN, FN, precision, recall, specificity, F1, balanced accuracy, accuracy, ties, coverage and availability. Evaluation-normal exceedance FP/(FP+TN) ranged from 0.0167% to 9.5883%. On Fold 2, `RF-U-F2-1h-A` recorded 85 true-positive observations for failure event F3. The separate 24-hour model `RF-U-F2-24h-A` first activated 1,306.75 minutes before that same event. Point precision and recall for the one-hour model were 1.0661% and 23.4160%. Its 96.97% accuracy alone would obscure the low positive yield. See Step 13 for equations. Undefined ratios remain blank.
 
 ## 8. Operational evaluation
 
@@ -77,13 +77,13 @@ Rebuilding persistence on comparable timestamps removed up to 360 observations, 
 
 ## 11. Formal comparison
 
-[Native matrix](reports/failure_prediction/formal_comparison/v1/decision_matrix.csv) · [Common matrix](reports/failure_prediction/formal_comparison/v1/common_matrix.csv) · [768 contrasts](reports/failure_prediction/formal_comparison/v1/paired_comparisons.csv)
+[Native matrix](../../../reports/failure_prediction/formal_comparison/v1/decision_matrix.csv) · [Common matrix](../../../reports/failure_prediction/formal_comparison/v1/common_matrix.csv) · [768 contrasts](../../../reports/failure_prediction/formal_comparison/v1/paired_comparisons.csv)
 
 The constant benchmark has AP equal to cohort prevalence and ROC area 0.5. Always-negative has no episodes, zero event recall on covered events and undefined lead and episode precision. Twelve of 24 AP gains produced no hit. Nineteen detections occurred below prevalence. Native LR, RF and XGB detected 4, 13 and 14 of 16 F3 cases. The two tree families also generated higher median F3 unmatched workloads. No direct superiority comparison with anomaly detectors is supported.
 
 ## 12. Pareto findings
 
-[Frontier records](reports/failure_prediction/formal_comparison/v1/pareto_analysis.csv) retain dominated and incomplete candidates. Within identical support, fold, horizon and population, maximize detection, longest continuous active duration and AP lift and minimize workload. An alternative dominates if at least as good on every included coordinate and better on one. Conditional comparisons among detections use lead, duration and workload. Missed cases retain NA lead. There were 40 native and 35 shared primary memberships and 19 native and 17 shared conditional memberships across strata. Membership conveys no release authority.
+[Frontier records](../../../reports/failure_prediction/formal_comparison/v1/pareto_analysis.csv) retain dominated and incomplete candidates. Within identical support, fold, horizon and population, maximize detection, longest continuous active duration and AP lift and minimize workload. An alternative dominates if at least as good on every included coordinate and better on one. Conditional comparisons among detections use lead, duration and workload. Missed cases retain NA lead. There were 40 native and 35 shared primary memberships and 19 native and 17 shared conditional memberships across strata. Membership conveys no release authority.
 
 ## 13. Generalization
 
@@ -95,19 +95,19 @@ No matched configuration transferred a detection across both events. F2 reappear
 
 ## 15. Industrial gaps
 
-Minimum actionable lead and duration, maximum unmatched workload, required detection, minimum availability, loss and inspection costs, intervention procedures, reporting guarantees and safety responsibilities remain unresolved. The [owner form](reports/failure_prediction/independent_evaluation/v1/operational_acceptance_template.md) is unsigned. Current classification is reproducible offline candidate, without field or safety approval.
+Minimum actionable lead and duration, maximum unmatched workload, required detection, minimum availability, loss and inspection costs, intervention procedures, reporting guarantees and safety responsibilities remain unresolved. The [owner form](../../../reports/failure_prediction/independent_evaluation/v1/operational_acceptance_template.md) is unsigned. Current classification is reproducible offline candidate, without field or safety approval.
 
 ## 16. Visual interpretation
 
-[Step 13 figures](reports/failure_prediction/operational_evaluation/v1/review.md) show how ties and recording gaps affect raw exceedance and why early activations need duration context. [Step 14 figures](reports/failure_prediction/formal_comparison/v1/review.md) separate ranking, detection and workload. Conditional lead plots leave F2 blank. Frontier squares project higher-dimensional comparisons. [Step 15 diagrams](CODEX_NOTEBOOK_06_STEP_15_REPORT.md) distinguish historical role reuse from proposed future custody and release stages. There are 32 saved figures and 22 embedded notebook views.
+[Step 13 figures](../../../reports/failure_prediction/operational_evaluation/v1/review.md) show how ties and recording gaps affect raw exceedance and why early activations need duration context. [Step 14 figures](../../../reports/failure_prediction/formal_comparison/v1/review.md) separate ranking, detection and workload. Conditional lead plots leave F2 blank. Frontier squares project higher-dimensional comparisons. [Step 15 diagrams](../../../CODEX_NOTEBOOK_06_STEP_15_REPORT.md) distinguish historical role reuse from proposed future custody and release stages. There are 32 saved figures and 22 embedded notebook views.
 
 ## 17. Automated tests
 
 | Suite | Passed | Failed | Skipped |
 |---|---:|---:|---:|
-| [Step 13 and regression suites](reports/failure_prediction/operational_evaluation/v1/automated_tests.txt) | 67 | 0 | 0 |
-| [Step 14](reports/failure_prediction/formal_comparison/v1/automated_tests.txt) | 9 | 0 | 0 |
-| [Step 15](reports/failure_prediction/independent_evaluation/v1/automated_tests.txt) | 7 | 0 | 0 |
+| [Step 13 and regression suites](../../../reports/failure_prediction/operational_evaluation/v1/automated_tests.txt) | 67 | 0 | 0 |
+| [Step 14](../../../reports/failure_prediction/formal_comparison/v1/automated_tests.txt) | 9 | 0 | 0 |
+| [Step 15](../../../reports/failure_prediction/independent_evaluation/v1/automated_tests.txt) | 7 | 0 | 0 |
 | Total | 83 | 0 | 0 |
 
 The Step 13 group includes 13 new and 54 prior tests. No fit-based, held-out or historical detector rerun was needed.
@@ -132,15 +132,15 @@ Python 3.13.5, NumPy 2.1.3, pandas 2.2.3, scikit-learn 1.6.1 and XGBoost 3.4.1 m
 
 ## 20. Integrity
 
-The verifier checks the Step 12 manifest against the [archived snapshot](archive/notebooks/failure_prediction/steps_01_12/v1/06_failure_prediction.ipynb), then checks exact equality of all 138 prior cells in the current notebook. The old standalone verifier targets the pre-append canonical bytes. Use the new archive-aware entry point for the extended notebook. All 41 appended code cells have saved outputs. The notebook has 261 unique cell IDs. Embedded image bytes match saved figures.
+The verifier checks the Step 12 manifest against the [archived snapshot](../../../archive/notebooks/failure_prediction/steps_01_12/v1/06_failure_prediction.ipynb), then checks exact equality of all 138 prior cells in the current notebook. The old standalone verifier targets the pre-append canonical bytes. Use the new archive-aware entry point for the extended notebook. All 41 appended code cells have saved outputs. The notebook has 261 unique cell IDs. Embedded image bytes match saved figures.
 
-[Step 13 manifest](reports/failure_prediction/operational_evaluation/v1/artifact_integrity_manifest.json) · [Step 14 manifest](reports/failure_prediction/formal_comparison/v1/artifact_integrity_manifest.json) · [Step 15 manifest](reports/failure_prediction/independent_evaluation/v1/artifact_integrity_manifest.json) · [Combined record](mentor_review_v1.json)
+[Step 13 manifest](../../../reports/failure_prediction/operational_evaluation/v1/artifact_integrity_manifest.json) · [Step 14 manifest](../../../reports/failure_prediction/formal_comparison/v1/artifact_integrity_manifest.json) · [Step 15 manifest](../../../reports/failure_prediction/independent_evaluation/v1/artifact_integrity_manifest.json) · [Combined record](../../../mentor_review_v1.json)
 
 The prospective JSON digest is `bfd7156eba89d997ad75c0d76336a7e544e9d119c363eb0101d2049f9a788e01`. Local hashes establish consistency against recorded artifacts, without an external signature. No optimization, calibration, evaluation-driven threshold adjustment, training, selection, final-partition access or deployment occurred.
 
 ## 21. Git scope
 
-Branch feature/state-aware-anomaly-detection at base 832b1e3a1a61107c7544adbed7f9fa0a47cd3d71. The notebook and CODEX_STEP_14_COMPLETE_REPORT.md were already modified and prior review files were untracked before this task. Only the notebook was extended among tracked files. This work adds the Step 12 archive copy, three versioned evidence directories, five root reports and guides, implementation and verification scripts, three test files and the combined manifest. Earlier untracked files were left in place. The [initial status](reports/failure_prediction/operational_evaluation/v1/evaluation_configuration.json) was captured during the reference pass. Final status and scope are in the combined record. Git diff --check passed. No commit or push occurred.
+Branch feature/state-aware-anomaly-detection at base 832b1e3a1a61107c7544adbed7f9fa0a47cd3d71. The notebook and CODEX_STEP_14_COMPLETE_REPORT.md were already modified and prior review files were untracked before this task. Only the notebook was extended among tracked files. This work adds the Step 12 archive copy, three versioned evidence directories, five root reports and guides, implementation and verification scripts, three test files and the combined manifest. Earlier untracked files were left in place. The [initial status](../../../reports/failure_prediction/operational_evaluation/v1/evaluation_configuration.json) was captured during the reference pass. Final status and scope are in the combined record. Git diff --check passed. No commit or push occurred.
 
 ## 22. Remaining risks
 

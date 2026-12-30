@@ -48,3 +48,6 @@ Thumbs.db
 !reports/**/*.json
 !reports/**/*.png
 !reports/**/*.md
+
+# Personal learning notes
+/study_material/

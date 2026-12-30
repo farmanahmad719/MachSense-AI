@@ -82,6 +82,6 @@ Total training took 62.49 s and scoring took 3.67 s. Batch throughput ranged fro
 
 ## Verification and limits
 
-[Forecast tests](reports/failure_prediction/ranking_protocol/v1/tests.txt) recorded 33 passed, 0 failed and 0 skipped. They cover chronological masking, leakage, scaling, weights, orientation, metrics, reproducibility, reloads, access and archived evidence. See the [audit](reports/failure_prediction/ranking_comparison/v1/audit.json) and [interview notes](CODEX_NOTEBOOK_06_STEPS_07_09_INTERVIEW_PREP.md).
+[Forecast tests](reports/failure_prediction/ranking_protocol/v1/tests.txt) recorded 33 passed, 0 failed and 0 skipped. They cover chronological masking, leakage, scaling, weights, orientation, metrics, reproducibility, reloads, access and archived evidence. See the [audit](reports/failure_prediction/ranking_comparison/v1/audit.json).
 
 Only two documented failures ever enter training. Fold 1 learns from F1 and evaluates F2 in May 2020. Fold 2 learns from F1 and F2 and evaluates F3 from June 1 to July 11 exclusive. Each evaluation has one event. Reuse of F2 makes folds dependent. Positive rows are temporally dependent and maintenance-log completeness remains unverified. Earlier EDA exposed aspects of the later record. Ranking under documented labels cannot establish actionable warning reliability. No model is authorized for industrial deployment. No tuning, calibration, alert evaluation, final selection or held-out access occurred.
