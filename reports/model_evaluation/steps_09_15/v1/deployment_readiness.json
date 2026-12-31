@@ -1,0 +1,20 @@
+{
+  "historical": {
+    "heldout_access": false,
+    "independently_validated": false,
+    "maximum_supported": "REPRODUCIBLE_OFFLINE_CANDIDATE",
+    "operationally_validated": false,
+    "production_approved": false,
+    "research_artifacts": true,
+    "scope": "all 96 development configurations",
+    "status": "PENDING_INDEPENDENT_DATA_AND_HUMAN_APPROVAL"
+  },
+  "stages": {
+    "Engineering integration": "PARTIALLY_VERIFIED",
+    "Independent validation": "NOT_AVAILABLE",
+    "Offline performance": "PARTIALLY_VERIFIED",
+    "Operational acceptance": "PENDING_OWNER_APPROVAL",
+    "Production authorization": "NOT_VERIFIED",
+    "Research reproducibility": "VERIFIED_WITHIN_RESEARCH_SCOPE"
+  }
+}

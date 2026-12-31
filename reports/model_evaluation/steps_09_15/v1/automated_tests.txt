@@ -1,0 +1,71 @@
+"C:\Users\farman ahmad\anaconda3\python.exe" -B -m scripts.verify_evaluation_final --tests
+test_alignment (test_consolidated_evaluation.EvidenceTests.test_alignment) ... ok
+test_anomaly_set (test_consolidated_evaluation.EvidenceTests.test_anomaly_set) ... ok
+test_digest_and_manifest (test_consolidated_evaluation.EvidenceTests.test_digest_and_manifest) ... ok
+test_format (test_consolidated_evaluation.EvidenceTests.test_format) ... ok
+test_grid (test_consolidated_evaluation.EvidenceTests.test_grid) ... ok
+test_guard (test_consolidated_evaluation.EvidenceTests.test_guard) ... ok
+test_missing (test_consolidated_evaluation.EvidenceTests.test_missing) ... ok
+test_paths (test_consolidated_evaluation.EvidenceTests.test_paths) ... ok
+test_scopes (test_consolidated_evaluation.EvidenceTests.test_scopes) ... ok
+test_threshold_mismatch (test_consolidated_evaluation.EvidenceTests.test_threshold_mismatch) ... ok
+test_unique (test_consolidated_evaluation.EvidenceTests.test_unique) ... ok
+test_bounds (test_consolidated_evaluation.MetricsTests.test_bounds) ... ok
+test_confusion (test_consolidated_evaluation.MetricsTests.test_confusion) ... ok
+test_constant (test_consolidated_evaluation.MetricsTests.test_constant) ... ok
+test_counts (test_consolidated_evaluation.MetricsTests.test_counts) ... ok
+test_determinism (test_consolidated_evaluation.MetricsTests.test_determinism) ... ok
+test_event_credit (test_consolidated_evaluation.MetricsTests.test_event_credit) ... ok
+test_missing (test_consolidated_evaluation.MetricsTests.test_missing) ... ok
+test_negative (test_consolidated_evaluation.MetricsTests.test_negative) ... ok
+test_population (test_consolidated_evaluation.MetricsTests.test_population) ... ok
+test_timing (test_consolidated_evaluation.MetricsTests.test_timing) ... ok
+test_undefined_ratio (test_consolidated_evaluation.MetricsTests.test_undefined_ratio) ... ok
+test_zero_coverage (test_consolidated_evaluation.MetricsTests.test_zero_coverage) ... ok
+test_clipped_exposure (test_evaluation.EvaluationTests.test_clipped_exposure) ... ok
+test_crossing (test_evaluation.EvaluationTests.test_crossing) ... ok
+test_exclusive_boundary (test_evaluation.EvaluationTests.test_exclusive_boundary) ... ok
+test_gap (test_evaluation.EvaluationTests.test_gap) ... ok
+test_ground_truth (test_evaluation.EvaluationTests.test_ground_truth) ... ok
+test_no_double_censoring (test_evaluation.EvaluationTests.test_no_double_censoring) ... ok
+test_overlap (test_evaluation.EvaluationTests.test_overlap) ... ok
+test_partial (test_evaluation.EvaluationTests.test_partial) ... ok
+test_partition (test_evaluation.EvaluationTests.test_partition) ... ok
+test_segment (test_evaluation.EvaluationTests.test_segment) ... ok
+test_statuses (test_evaluation.EvaluationTests.test_statuses) ... ok
+test_zero (test_evaluation.EvaluationTests.test_zero) ... ok
+test_bad_pair (test_evaluation_final.EvaluationFinal.test_bad_pair) ... ok
+test_cost (test_evaluation_final.EvaluationFinal.test_cost) ... ok
+test_dominated (test_evaluation_final.EvaluationFinal.test_dominated) ... ok
+test_equal (test_evaluation_final.EvaluationFinal.test_equal) ... ok
+test_evidence (test_evaluation_final.EvaluationFinal.test_evidence) ... ok
+test_missing (test_evaluation_final.EvaluationFinal.test_missing) ... ok
+test_missing_coordinate (test_evaluation_final.EvaluationFinal.test_missing_coordinate) ... ok
+test_mixed_interface (test_evaluation_final.EvaluationFinal.test_mixed_interface) ... ok
+test_no_episodes (test_evaluation_final.EvaluationFinal.test_no_episodes) ... ok
+test_population (test_evaluation_final.EvaluationFinal.test_population) ... ok
+test_regression (test_evaluation_final.EvaluationFinal.test_regression) ... ok
+test_repeats (test_evaluation_final.EvaluationFinal.test_repeats) ... ok
+test_runtime (test_evaluation_final.EvaluationFinal.test_runtime) ... ok
+test_strict_rule (test_evaluation_final.EvaluationFinal.test_strict_rule) ... ok
+test_support_delta (test_evaluation_final.EvaluationFinal.test_support_delta) ... ok
+test_tradeoff (test_evaluation_final.EvaluationFinal.test_tradeoff) ... ok
+test_transfer (test_evaluation_final.EvaluationFinal.test_transfer) ... ok
+test_unknown (test_evaluation_final.EvaluationFinal.test_unknown) ... ok
+test_unsigned (test_evaluation_final.EvaluationFinal.test_unsigned) ... ok
+test_zero_exposure (test_evaluation_final.EvaluationFinal.test_zero_exposure) ... ok
+test_disguised_prose (test_notebook_format.FormatTests.test_disguised_prose) ... ok
+test_ids (test_notebook_format.FormatTests.test_ids) ... ok
+test_invalid_python (test_notebook_format.FormatTests.test_invalid_python) ... ok
+test_narrative (test_notebook_format.FormatTests.test_narrative) ... ok
+test_output (test_notebook_format.FormatTests.test_output) ... ok
+test_protection (test_notebook_format.FormatTests.test_protection) ... ok
+test_reordering (test_notebook_format.FormatTests.test_reordering) ... ok
+test_structure (test_notebook_format.FormatTests.test_structure) ... ok
+test_valid (test_notebook_format.FormatTests.test_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 64 tests in 0.378s
+
+OK
+failures=0 errors=0 skips=0

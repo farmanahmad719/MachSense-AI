@@ -1,0 +1,13 @@
+criterion,status,reason
+Detection consistency,PARTIALLY_VERIFIED,"Two dependent events, no dual detection"
+Actionable duration,PENDING_OWNER_APPROVAL,Owner must define intervention time
+Inspection budget,PENDING_OWNER_APPROVAL,No approved maximum workload
+Maintenance log coverage,NOT_VERIFIED,Reporting gaps unknown
+Delivery latency,NOT_VERIFIED,Receipt clocks unverified
+Streaming parity,PARTIALLY_VERIFIED,Offline fixtures only
+Missing inputs,PARTIALLY_VERIFIED,Abstention and resets specified
+Independent events,NOT_AVAILABLE,No prospective failures
+Independent assets,NOT_AVAILABLE,No external fleet
+Operator response,PENDING_OWNER_APPROVAL,Escalation procedure unsigned
+Safety review,NOT_VERIFIED,No operational clearance
+Reproducibility,VERIFIED_WITHIN_RESEARCH_SCOPE,Scoped aggregate replay

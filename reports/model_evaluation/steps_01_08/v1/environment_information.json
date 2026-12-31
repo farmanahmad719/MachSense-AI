@@ -1,0 +1,18 @@
+{
+  "access": "Python open hook in build and notebook. Aggregate allowlist, original binaries hashed only. No OS-wide monitoring.",
+  "branch": "feature/state-aware-anomaly-detection",
+  "head": "657bce4af823050773608508b592b82d1aa03cf6",
+  "packages": {
+    "ipykernel": "7.3.0",
+    "ipython": "9.17.1",
+    "jupyter_client": "8.10.0",
+    "matplotlib": "3.10.0",
+    "nbclient": "0.10.2",
+    "nbformat": "5.10.4",
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "psutil": "7.2.2"
+  },
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]"
+}

@@ -1,0 +1,127 @@
+{
+  "approved": false,
+  "inherited": {
+    "audit": [
+      "immutable access ledger",
+      "freeze before unblinding",
+      "input and output SHA-256 manifests",
+      "independent reproduction"
+    ],
+    "authorized": [
+      "metadata_review",
+      "protocol_design"
+    ],
+    "decision": "INDEPENDENT_VALIDATION_NOT_AVAILABLE",
+    "evaluation": {
+      "horizons_hours": [
+        1,
+        6,
+        12,
+        24
+      ],
+      "matching": "earliest covered event in (activation, activation+H], activation never backdated",
+      "maturity": "t+H < B and t+H <= verified log end, no gaps",
+      "max_gap_s": 20,
+      "metrics": [
+        "ranking",
+        "point confusion",
+        "coverage",
+        "event recall",
+        "episode precision",
+        "lead",
+        "sustained span",
+        "unmatched per monitored day",
+        "latency"
+      ],
+      "persistence_s": 30,
+      "reference": "frozen training-normal Q0.99 linear, strict >",
+      "resets": [
+        "unavailable",
+        "segment",
+        "asset",
+        "partition",
+        "non-exceedance",
+        "excessive gap"
+      ]
+    },
+    "freeze": [
+      "model ID, version and digest",
+      "ordered features, units and preprocessing hashes",
+      "training-only threshold and reference digest",
+      "score direction and missing policy",
+      "horizons and eligibility",
+      "episode policy",
+      "metrics, uncertainty and acceptance criteria",
+      "code and runtime"
+    ],
+    "future_data": {
+      "collected": false,
+      "required": [
+        "custodian and provenance",
+        "asset IDs",
+        "units and sensor schema",
+        "clock synchronization and receipt times",
+        "sampling and missingness",
+        "maintenance log completeness and gaps",
+        "adjudicated onset and release times",
+        "independent event and asset counts",
+        "regime and intervention history"
+      ],
+      "source": "new isolated asset or future chronological period"
+    },
+    "heldout_access": false,
+    "historical_exposure": [
+      "F1 training",
+      "F2 evaluation then training",
+      "F3 development evaluation",
+      "earlier broad EDA",
+      "separate historical anomaly review of final event"
+    ],
+    "human_approval": [
+      "asset owner and data custodian",
+      "maintenance lead",
+      "independent evaluator",
+      "safety authority"
+    ],
+    "prohibited": [
+      "heldout_access",
+      "training",
+      "selection",
+      "calibration",
+      "adaptation",
+      "operational_use",
+      "deployment",
+      "new_data_access"
+    ],
+    "provenance": {
+      "base_commit": "832b1e3a1a61107c7544adbed7f9fa0a47cd3d71",
+      "project": "MachSense AI / MetroPT-3",
+      "step13": "fa7a43ce88cff3affe5feee278050fb8296d0439cf389d99ff5fc03bccb53b82",
+      "step14": "0a6c83c25a6b5d5cbac5c86fc04befc39be0d308b890c152a495a89c3fc2f936"
+    },
+    "status": "PENDING_INDEPENDENT_DATA_AND_HUMAN_APPROVAL",
+    "unresolved": {
+      "inspection_cost": null,
+      "log_reporting_guarantee": null,
+      "maximum_unmatched_workload": null,
+      "minimum_actionable_warning": null,
+      "minimum_monitoring_availability": null,
+      "missed_failure_cost": null,
+      "required_detection": null,
+      "response_procedure": null,
+      "safety_responsibility": null
+    },
+    "version": "1.0"
+  },
+  "stages": [
+    "Independent custody and log review",
+    "Freeze criteria and registry",
+    "Chronological mature evaluation",
+    "Independent review across assets",
+    "Approve response and shadow trial",
+    "Monitor gaps, latency and workload",
+    "Stop and roll back on breach",
+    "Separate human release decision"
+  ],
+  "status": "PROPOSED_UNSIGNED"
+}

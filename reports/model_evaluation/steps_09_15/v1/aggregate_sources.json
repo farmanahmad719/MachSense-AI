@@ -1,0 +1,22 @@
+{
+  "reports/anomaly_detection_final/computational_benchmark.csv": "96b2ca504046c84f16aa68b2d8c79035d7d768090e03d7d65b320aa87ec6bbcb",
+  "reports/anomaly_detection_final/runtime_environment.json": "3417a7c9ed5c33993990e3f070b6f4eb1cf9b9d19eb497ba880c94a5488d2ab8",
+  "reports/failure_prediction/formal_comparison/v1/pareto_analysis.csv": "fda6ee361af8826587172da340175ddd221d5aaec208419ad128cf358e0bcdc3",
+  "reports/failure_prediction/frozen_inference/v1/computational_metrics.csv": "f4e9921ad00a6ccb38ab7f5204f3c9bd050e11695bd939a788c16ac88bfee88a",
+  "reports/failure_prediction/frozen_inference/v1/feature_contract.json": "f9d0b2f0a8e5b34787829cf8f2c63826452981a114803ec308405de7293d5b90",
+  "reports/failure_prediction/frozen_inference/v1/runtime.json": "d2ab82097eaeb923fcbeab5f85ff692648332e8efbd274ac5e6d24546238ed20",
+  "reports/failure_prediction/independent_evaluation/v1/prospective_evaluation_protocol.json": "bfd7156eba89d997ad75c0d76336a7e544e9d119c363eb0101d2049f9a788e01",
+  "reports/failure_prediction/independent_evaluation/v1/readiness_assessment.json": "cd352ad4466db3c06512dd589b0a41032be49a21541926e5fe0a9219c3cb0912",
+  "reports/failure_prediction/operational_evaluation/v1/threshold_summary.csv": "441b1e008fb65e549932aa4e15f4a8e67ee092c0efd5bf2c9c578ff7a085e8b0",
+  "reports/failure_prediction/steps_10_12/v1/scores.csv": "68c033ccc554aee5342544837ea391387011c4b8883effbacbeea9092ec69613",
+  "reports/model_comparison/computational_benchmark.csv": "7c30d590249902974295bdfce79016f14b2acea0aee38d8605f54731e1063ffa",
+  "reports/model_comparison/pareto_frontiers.csv": "70433841ffa19a35fe4d2a0bc9044f53af335f30e992e53237007c8a63e1cd1d",
+  "reports/model_comparison/score_tie_summary.csv": "c27f8ccc169eef1305ba67785fdbddcb340f3348520558a40eb4e8ae92e1e63e",
+  "reports/model_evaluation/steps_01_08/v1/anomaly_development_metrics.csv": "af6e19b711489779902a3ac33748595d1fa05e3ac4a9dcff50d604fafda32069",
+  "reports/model_evaluation/steps_01_08/v1/event_level_metrics.csv": "b3b9b4f3ddb6fd68da6a542d1e9b3ce1122e2bd8b1e0e4db67c405fd5545b0f3",
+  "reports/model_evaluation/steps_01_08/v1/paired_comparisons.csv": "272bfa0327c4a98010eee69f67aa3eeb1691afd37f30cd9b84c7b24bc15e3674",
+  "reports/model_evaluation/steps_01_08/v1/population_audit.csv": "11ef1bd7a0c5ce8c84973bafb0f93747cf5f8ea1da21bad17e2e73deabbf7d47",
+  "reports/model_evaluation/steps_01_08/v1/supervised_common_metrics.csv": "546e3ccfd1a3be7fc28d0eb072fda5507dfc2731985896d81e3306432c92a2e3",
+  "reports/model_evaluation/steps_01_08/v1/supervised_native_metrics.csv": "832632f5e29dee0e48de908a328f77e17b39261982b9f61b2cdaff8b8edc593a",
+  "reports/model_evaluation/steps_01_08/v1/warning_reliability_summary.csv": "1a541441c18cb52c03a549cfb513e22d04ac251ec8ffb3b8673d07fa2535b600"
+}

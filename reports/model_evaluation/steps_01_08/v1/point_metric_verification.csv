@@ -1,0 +1,1793 @@
+id,scenario,metric,reported,derived,difference,status
+Global,primary_full,accuracy,,0.957478156587288,,derived only
+Global,primary_full,precision,0.027360308285163778,0.027360308285163778,0.0,verified
+Global,primary_full,recall,0.008145938503900873,0.008145938503900873,0.0,verified
+Global,primary_full,specificity,0.9900609964992971,0.9900609964992971,0.0,verified
+Global,primary_full,f1,0.012554150826628946,0.012554150826628946,0.0,verified
+Global,primary_full,balanced_accuracy,0.499103467501599,0.499103467501599,0.0,verified
+Global,primary_full,fpr,0.009939003500702898,0.009939003500702898,0.0,verified
+Global,primary_full,fnr,,0.9918540614960991,,derived only
+State,primary_full,accuracy,,0.965077189576076,,derived only
+State,primary_full,precision,0.04208416833667335,0.04208416833667335,0.0,verified
+State,primary_full,recall,0.0024093620927030748,0.0024093620927030748,0.0,verified
+State,primary_full,specificity,0.99811773230058,0.99811773230058,0.0,verified
+State,primary_full,f1,0.004557786218122626,0.004557786218122626,0.0,verified
+State,primary_full,balanced_accuracy,0.5002635471966416,0.5002635471966416,0.0,verified
+State,primary_full,fpr,0.0018822676994199622,0.0018822676994199622,0.0,verified
+State,primary_full,fnr,,0.997590637907297,,derived only
+IF-A,primary_full,accuracy,,0.9573639426646108,,derived only
+IF-A,primary_full,precision,0.02194840200231036,0.02194840200231036,0.0,verified
+IF-A,primary_full,recall,0.0065396971087654885,0.0065396971087654885,0.0,verified
+IF-A,primary_full,specificity,0.9899979917227475,0.9899979917227475,0.0,verified
+IF-A,primary_full,f1,0.01007690267833466,0.01007690267833466,0.0,verified
+IF-A,primary_full,balanced_accuracy,0.4982688444157565,0.4982688444157565,0.0,verified
+IF-A,primary_full,fpr,0.01000200827725252,0.01000200827725252,0.0,verified
+IF-A,primary_full,fnr,,0.9934603028912345,,derived only
+IF-B,primary_full,accuracy,,0.9581482116003274,,derived only
+IF-B,primary_full,precision,0.0043535045711798,0.0043535045711798,0.0,verified
+IF-B,primary_full,recall,0.0011473152822395595,0.0011473152822395595,0.0,verified
+IF-B,primary_full,specificity,0.9909942547519384,0.9909942547519384,0.0,verified
+IF-B,primary_full,f1,0.0018160355942976483,0.0018160355942976483,0.0,verified
+IF-B,primary_full,balanced_accuracy,0.49607078501708896,0.49607078501708896,0.0,verified
+IF-B,primary_full,fpr,0.009005745248061619,0.009005745248061619,0.0,verified
+IF-B,primary_full,fnr,,0.9988526847177605,,derived only
+IF-C,primary_full,accuracy,,0.9574608383619202,,derived only
+IF-C,primary_full,precision,0.0533033033033033,0.0533033033033033,0.0,verified
+IF-C,primary_full,recall,0.016291877007801745,0.016291877007801745,0.0,verified
+IF-C,primary_full,specificity,0.9899970649595837,0.9899970649595837,0.0,verified
+IF-C,primary_full,f1,0.024956063268892794,0.024956063268892794,0.0,verified
+IF-C,primary_full,balanced_accuracy,0.5031444709836927,0.5031444709836927,0.0,verified
+IF-C,primary_full,fpr,0.0100029350404163,0.0100029350404163,0.0,verified
+IF-C,primary_full,fnr,,0.9837081229921982,,derived only
+PCA-A,primary_full,accuracy,,0.9573106428340281,,derived only
+PCA-A,primary_full,precision,0.01664730933023616,0.01664730933023616,0.0,verified
+PCA-A,primary_full,recall,0.004933455713630105,0.004933455713630105,0.0,verified
+PCA-A,primary_full,specificity,0.9899979917227475,0.9899979917227475,0.0,verified
+PCA-A,primary_full,f1,0.007611293034781839,0.007611293034781839,0.0,verified
+PCA-A,primary_full,balanced_accuracy,0.4974657237181888,0.4974657237181888,0.0,verified
+PCA-A,primary_full,fpr,0.01000200827725252,0.01000200827725252,0.0,verified
+PCA-A,primary_full,fnr,,0.9950665442863699,,derived only
+PCA-B,primary_full,accuracy,,0.9649401328688634,,derived only
+PCA-B,primary_full,precision,0.015717092337917484,0.015717092337917484,0.0,verified
+PCA-B,primary_full,recall,0.0009178522257916476,0.0009178522257916476,0.0,verified
+PCA-B,primary_full,specificity,0.99802716293429,0.99802716293429,0.0,verified
+PCA-B,primary_full,f1,0.0017344173441734417,0.0017344173441734417,0.0,verified
+PCA-B,primary_full,balanced_accuracy,0.4994725075800408,0.4994725075800408,0.0,verified
+PCA-B,primary_full,fpr,0.001972837065710044,0.001972837065710044,0.0,verified
+PCA-B,primary_full,fnr,,0.9990821477742083,,derived only
+PCA-C,primary_full,accuracy,,0.9582390872635542,,derived only
+PCA-C,primary_full,precision,0.023215067893123085,0.023215067893123085,0.0,verified
+PCA-C,primary_full,recall,0.006080770995869665,0.006080770995869665,0.0,verified
+PCA-C,primary_full,specificity,0.9911552160427722,0.9911552160427722,0.0,verified
+PCA-C,primary_full,f1,0.009637239749068096,0.009637239749068096,0.0,verified
+PCA-C,primary_full,balanced_accuracy,0.49861799351932096,0.49861799351932096,0.0,verified
+PCA-C,primary_full,fpr,0.008844783957227735,0.008844783957227735,0.0,verified
+PCA-C,primary_full,fnr,,0.9939192290041303,,derived only
+Global,primary_common,accuracy,,0.9584844465231827,,derived only
+Global,primary_common,precision,0.03148558758314856,0.03148558758314856,0.0,verified
+Global,primary_common,recall,0.008145938503900873,0.008145938503900873,0.0,verified
+Global,primary_common,specificity,0.9913376645010827,0.9913376645010827,0.0,verified
+Global,primary_common,f1,0.012943213927627381,0.012943213927627381,0.0,verified
+Global,primary_common,balanced_accuracy,0.4997418015024918,0.4997418015024918,0.0,verified
+Global,primary_common,fpr,0.008662335498917208,0.008662335498917208,0.0,verified
+Global,primary_common,fnr,,0.9918540614960991,,derived only
+State,primary_common,accuracy,,0.964875288488817,,derived only
+State,primary_common,precision,0.0430327868852459,0.0430327868852459,0.0,verified
+State,primary_common,recall,0.0024093620927030748,0.0024093620927030748,0.0,verified
+State,primary_common,specificity,0.9981477515210648,0.9981477515210648,0.0,verified
+State,primary_common,f1,0.0045632333767926985,0.0045632333767926985,0.0,verified
+State,primary_common,balanced_accuracy,0.5002785568068839,0.5002785568068839,0.0,verified
+State,primary_common,fpr,0.0018522484789351356,0.0018522484789351356,0.0,verified
+State,primary_common,fnr,,0.997590637907297,,derived only
+IF-A,primary_common,accuracy,,0.9583272632474832,,derived only
+IF-A,primary_common,precision,0.02513227513227513,0.02513227513227513,0.0,verified
+IF-A,primary_common,recall,0.0065396971087654885,0.0065396971087654885,0.0,verified
+IF-A,primary_common,specificity,0.9912305751885961,0.9912305751885961,0.0,verified
+IF-A,primary_common,f1,0.010378732702112163,0.010378732702112163,0.0,verified
+IF-A,primary_common,balanced_accuracy,0.4988851361486808,0.4988851361486808,0.0,verified
+IF-A,primary_common,fpr,0.008769424811403822,0.008769424811403822,0.0,verified
+IF-A,primary_common,fnr,,0.9934603028912345,,derived only
+IF-B,primary_common,accuracy,,0.9590863434569586,,derived only
+IF-B,primary_common,precision,0.005060728744939271,0.005060728744939271,0.0,verified
+IF-B,primary_common,recall,0.0011473152822395595,0.0011473152822395595,0.0,verified
+IF-B,primary_common,specificity,0.9922023115426414,0.9922023115426414,0.0,verified
+IF-B,primary_common,f1,0.0018705574261129816,0.0018705574261129816,0.0,verified
+IF-B,primary_common,balanced_accuracy,0.49667481341244046,0.49667481341244046,0.0,verified
+IF-B,primary_common,fpr,0.007797688457358622,0.007797688457358622,0.0,verified
+IF-B,primary_common,fnr,,0.9988526847177605,,derived only
+IF-C,primary_common,accuracy,,0.9574608383619202,,derived only
+IF-C,primary_common,precision,0.0533033033033033,0.0533033033033033,0.0,verified
+IF-C,primary_common,recall,0.016291877007801745,0.016291877007801745,0.0,verified
+IF-C,primary_common,specificity,0.9899970649595837,0.9899970649595837,0.0,verified
+IF-C,primary_common,f1,0.024956063268892794,0.024956063268892794,0.0,verified
+IF-C,primary_common,balanced_accuracy,0.5031444709836927,0.5031444709836927,0.0,verified
+IF-C,primary_common,fpr,0.0100029350404163,0.0100029350404163,0.0,verified
+IF-C,primary_common,fnr,,0.9837081229921982,,derived only
+PCA-A,primary_common,accuracy,,0.9587259720443794,,derived only
+PCA-A,primary_common,precision,0.020131086142322098,0.020131086142322098,0.0,verified
+PCA-A,primary_common,recall,0.004933455713630105,0.004933455713630105,0.0,verified
+PCA-A,primary_common,specificity,0.991698595146871,0.991698595146871,0.0,verified
+PCA-A,primary_common,f1,0.00792480648728345,0.00792480648728345,0.0,verified
+PCA-A,primary_common,balanced_accuracy,0.49831602543025055,0.49831602543025055,0.0,verified
+PCA-A,primary_common,fpr,0.008301404853128991,0.008301404853128991,0.0,verified
+PCA-A,primary_common,fnr,,0.9950665442863699,,derived only
+PCA-B,primary_common,accuracy,,0.9646989365209591,,derived only
+PCA-B,primary_common,precision,0.015748031496062992,0.015748031496062992,0.0,verified
+PCA-B,primary_common,recall,0.0009178522257916476,0.0009178522257916476,0.0,verified
+PCA-B,primary_common,specificity,0.9980168645835812,0.9980168645835812,0.0,verified
+PCA-B,primary_common,f1,0.0017346053772766695,0.0017346053772766695,0.0,verified
+PCA-B,primary_common,balanced_accuracy,0.4994673584046864,0.4994673584046864,0.0,verified
+PCA-B,primary_common,fpr,0.001983135416418775,0.001983135416418775,0.0,verified
+PCA-B,primary_common,fnr,,0.9990821477742083,,derived only
+PCA-C,primary_common,accuracy,,0.9582390872635542,,derived only
+PCA-C,primary_common,precision,0.023215067893123085,0.023215067893123085,0.0,verified
+PCA-C,primary_common,recall,0.006080770995869665,0.006080770995869665,0.0,verified
+PCA-C,primary_common,specificity,0.9911552160427722,0.9911552160427722,0.0,verified
+PCA-C,primary_common,f1,0.009637239749068096,0.009637239749068096,0.0,verified
+PCA-C,primary_common,balanced_accuracy,0.49861799351932096,0.49861799351932096,0.0,verified
+PCA-C,primary_common,fpr,0.008844783957227735,0.008844783957227735,0.0,verified
+PCA-C,primary_common,fnr,,0.9939192290041303,,derived only
+Global,budget_common,accuracy,,0.9584844465231827,,derived only
+Global,budget_common,precision,0.03148558758314856,0.03148558758314856,0.0,verified
+Global,budget_common,recall,0.008145938503900873,0.008145938503900873,0.0,verified
+Global,budget_common,specificity,0.9913376645010827,0.9913376645010827,0.0,verified
+Global,budget_common,f1,0.012943213927627381,0.012943213927627381,0.0,verified
+Global,budget_common,balanced_accuracy,0.4997418015024918,0.4997418015024918,0.0,verified
+Global,budget_common,fpr,0.008662335498917208,0.008662335498917208,0.0,verified
+Global,budget_common,fnr,,0.9918540614960991,,derived only
+State,budget_common,accuracy,,0.964875288488817,,derived only
+State,budget_common,precision,0.0430327868852459,0.0430327868852459,0.0,verified
+State,budget_common,recall,0.0024093620927030748,0.0024093620927030748,0.0,verified
+State,budget_common,specificity,0.9981477515210648,0.9981477515210648,0.0,verified
+State,budget_common,f1,0.0045632333767926985,0.0045632333767926985,0.0,verified
+State,budget_common,balanced_accuracy,0.5002785568068839,0.5002785568068839,0.0,verified
+State,budget_common,fpr,0.0018522484789351356,0.0018522484789351356,0.0,verified
+State,budget_common,fnr,,0.997590637907297,,derived only
+IF-A,budget_common,accuracy,,0.9584307741851389,,derived only
+IF-A,budget_common,precision,0.025435073627844713,0.025435073627844713,0.0,verified
+IF-A,budget_common,recall,0.0065396971087654885,0.0065396971087654885,0.0,verified
+IF-A,budget_common,specificity,0.9913376645010827,0.9913376645010827,0.0,verified
+IF-A,budget_common,f1,0.010404307748471297,0.010404307748471297,0.0,verified
+IF-A,budget_common,balanced_accuracy,0.4989386808049241,0.4989386808049241,0.0,verified
+IF-A,budget_common,fpr,0.008662335498917208,0.008662335498917208,0.0,verified
+IF-A,budget_common,fnr,,0.9934603028912345,,derived only
+IF-B,budget_common,accuracy,,0.9590863434569586,,derived only
+IF-B,budget_common,precision,0.005060728744939271,0.005060728744939271,0.0,verified
+IF-B,budget_common,recall,0.0011473152822395595,0.0011473152822395595,0.0,verified
+IF-B,budget_common,specificity,0.9922023115426414,0.9922023115426414,0.0,verified
+IF-B,budget_common,f1,0.0018705574261129816,0.0018705574261129816,0.0,verified
+IF-B,budget_common,balanced_accuracy,0.49667481341244046,0.49667481341244046,0.0,verified
+IF-B,budget_common,fpr,0.007797688457358622,0.007797688457358622,0.0,verified
+IF-B,budget_common,fnr,,0.9988526847177605,,derived only
+IF-C,budget_common,accuracy,,0.9587029696137892,,derived only
+IF-C,budget_common,precision,0.05536332179930796,0.05536332179930796,0.0,verified
+IF-C,budget_common,recall,0.014685635612666361,0.014685635612666361,0.0,verified
+IF-C,budget_common,specificity,0.9913376645010827,0.9913376645010827,0.0,verified
+IF-C,budget_common,f1,0.023213638012332245,0.023213638012332245,0.0,verified
+IF-C,budget_common,balanced_accuracy,0.5030116500568745,0.5030116500568745,0.0,verified
+IF-C,budget_common,fpr,0.008662335498917208,0.008662335498917208,0.0,verified
+IF-C,budget_common,fnr,,0.9853143643873337,,derived only
+PCA-A,budget_common,accuracy,,0.9583847693239586,,derived only
+PCA-A,budget_common,precision,0.020188425302826378,0.020188425302826378,0.0,verified
+PCA-A,budget_common,recall,0.005162918770078018,0.005162918770078018,0.0,verified
+PCA-A,budget_common,specificity,0.9913376645010827,0.9913376645010827,0.0,verified
+PCA-A,budget_common,f1,0.008222932846048425,0.008222932846048425,0.0,verified
+PCA-A,budget_common,balanced_accuracy,0.4982502916355804,0.4982502916355804,0.0,verified
+PCA-A,budget_common,fpr,0.008662335498917208,0.008662335498917208,0.0,verified
+PCA-A,budget_common,fnr,,0.994837081229922,,derived only
+PCA-B,budget_common,accuracy,,0.9646989365209591,,derived only
+PCA-B,budget_common,precision,0.015748031496062992,0.015748031496062992,0.0,verified
+PCA-B,budget_common,recall,0.0009178522257916476,0.0009178522257916476,0.0,verified
+PCA-B,budget_common,specificity,0.9980168645835812,0.9980168645835812,0.0,verified
+PCA-B,budget_common,f1,0.0017346053772766695,0.0017346053772766695,0.0,verified
+PCA-B,budget_common,balanced_accuracy,0.4994673584046864,0.4994673584046864,0.0,verified
+PCA-B,budget_common,fpr,0.001983135416418775,0.001983135416418775,0.0,verified
+PCA-B,budget_common,fnr,,0.9990821477742083,,derived only
+PCA-C,budget_common,accuracy,,0.9584154392314121,,derived only
+PCA-C,budget_common,precision,0.023692445239159587,0.023692445239159587,0.0,verified
+PCA-C,budget_common,recall,0.006080770995869665,0.006080770995869665,0.0,verified
+PCA-C,budget_common,specificity,0.9913376645010827,0.9913376645010827,0.0,verified
+PCA-C,budget_common,f1,0.009677713868346571,0.009677713868346571,0.0,verified
+PCA-C,budget_common,balanced_accuracy,0.4987092177484762,0.4987092177484762,0.0,verified
+PCA-C,budget_common,fpr,0.008662335498917208,0.008662335498917208,0.0,verified
+PCA-C,budget_common,fnr,,0.9939192290041303,,derived only
+Global,budget_full,accuracy,,0.957478156587288,,derived only
+Global,budget_full,precision,0.027360308285163778,0.027360308285163778,0.0,verified
+Global,budget_full,recall,0.008145938503900873,0.008145938503900873,0.0,verified
+Global,budget_full,specificity,0.9900609964992971,0.9900609964992971,0.0,verified
+Global,budget_full,f1,0.012554150826628946,0.012554150826628946,0.0,verified
+Global,budget_full,balanced_accuracy,0.499103467501599,0.499103467501599,0.0,verified
+Global,budget_full,fpr,0.009939003500702898,0.009939003500702898,0.0,verified
+Global,budget_full,fnr,,0.9918540614960991,,derived only
+State,budget_full,accuracy,,0.965077189576076,,derived only
+State,budget_full,precision,0.04208416833667335,0.04208416833667335,0.0,verified
+State,budget_full,recall,0.0024093620927030748,0.0024093620927030748,0.0,verified
+State,budget_full,specificity,0.99811773230058,0.99811773230058,0.0,verified
+State,budget_full,f1,0.004557786218122626,0.004557786218122626,0.0,verified
+State,budget_full,balanced_accuracy,0.5002635471966416,0.5002635471966416,0.0,verified
+State,budget_full,fpr,0.0018822676994199622,0.0018822676994199622,0.0,verified
+State,budget_full,fnr,,0.997590637907297,,derived only
+IF-A,budget_full,accuracy,,0.9574667351950202,,derived only
+IF-A,budget_full,precision,0.02217898832684825,0.02217898832684825,0.0,verified
+IF-A,budget_full,recall,0.0065396971087654885,0.0065396971087654885,0.0,verified
+IF-A,budget_full,specificity,0.990104312283175,0.990104312283175,0.0,verified
+IF-A,budget_full,f1,0.010101010101010102,0.010101010101010102,0.0,verified
+IF-A,budget_full,balanced_accuracy,0.4983220046959702,0.4983220046959702,0.0,verified
+IF-A,budget_full,fpr,0.009895687716825032,0.009895687716825032,0.0,verified
+IF-A,budget_full,fnr,,0.9934603028912345,,derived only
+IF-B,budget_full,accuracy,,0.9581482116003274,,derived only
+IF-B,budget_full,precision,0.0043535045711798,0.0043535045711798,0.0,verified
+IF-B,budget_full,recall,0.0011473152822395595,0.0011473152822395595,0.0,verified
+IF-B,budget_full,specificity,0.9909942547519384,0.9909942547519384,0.0,verified
+IF-B,budget_full,f1,0.0018160355942976483,0.0018160355942976483,0.0,verified
+IF-B,budget_full,balanced_accuracy,0.49607078501708896,0.49607078501708896,0.0,verified
+IF-B,budget_full,fpr,0.009005745248061619,0.009005745248061619,0.0,verified
+IF-B,budget_full,fnr,,0.9988526847177605,,derived only
+IF-C,budget_full,accuracy,,0.9587029696137892,,derived only
+IF-C,budget_full,precision,0.05536332179930796,0.05536332179930796,0.0,verified
+IF-C,budget_full,recall,0.014685635612666361,0.014685635612666361,0.0,verified
+IF-C,budget_full,specificity,0.9913376645010827,0.9913376645010827,0.0,verified
+IF-C,budget_full,f1,0.023213638012332245,0.023213638012332245,0.0,verified
+IF-C,budget_full,balanced_accuracy,0.5030116500568745,0.5030116500568745,0.0,verified
+IF-C,budget_full,fpr,0.008662335498917208,0.008662335498917208,0.0,verified
+IF-C,budget_full,fnr,,0.9853143643873337,,derived only
+PCA-A,budget_full,accuracy,,0.9569451582814612,,derived only
+PCA-A,budget_full,precision,0.016772269847185987,0.016772269847185987,0.0,verified
+PCA-A,budget_full,recall,0.005162918770078018,0.005162918770078018,0.0,verified
+PCA-A,budget_full,specificity,0.9896120874663811,0.9896120874663811,0.0,verified
+PCA-A,budget_full,f1,0.007895429423633651,0.007895429423633651,0.0,verified
+PCA-A,budget_full,balanced_accuracy,0.49738750311822955,0.49738750311822955,0.0,verified
+PCA-A,budget_full,fpr,0.010387912533618955,0.010387912533618955,0.0,verified
+PCA-A,budget_full,fnr,,0.994837081229922,,derived only
+PCA-B,budget_full,accuracy,,0.9649401328688634,,derived only
+PCA-B,budget_full,precision,0.015717092337917484,0.015717092337917484,0.0,verified
+PCA-B,budget_full,recall,0.0009178522257916476,0.0009178522257916476,0.0,verified
+PCA-B,budget_full,specificity,0.99802716293429,0.99802716293429,0.0,verified
+PCA-B,budget_full,f1,0.0017344173441734417,0.0017344173441734417,0.0,verified
+PCA-B,budget_full,balanced_accuracy,0.4994725075800408,0.4994725075800408,0.0,verified
+PCA-B,budget_full,fpr,0.001972837065710044,0.001972837065710044,0.0,verified
+PCA-B,budget_full,fnr,,0.9990821477742083,,derived only
+PCA-C,budget_full,accuracy,,0.9584154392314121,,derived only
+PCA-C,budget_full,precision,0.023692445239159587,0.023692445239159587,0.0,verified
+PCA-C,budget_full,recall,0.006080770995869665,0.006080770995869665,0.0,verified
+PCA-C,budget_full,specificity,0.9913376645010827,0.9913376645010827,0.0,verified
+PCA-C,budget_full,f1,0.009677713868346571,0.009677713868346571,0.0,verified
+PCA-C,budget_full,balanced_accuracy,0.4987092177484762,0.4987092177484762,0.0,verified
+PCA-C,budget_full,fpr,0.008662335498917208,0.008662335498917208,0.0,verified
+PCA-C,budget_full,fnr,,0.9939192290041303,,derived only
+LR-B-F1-1h-A,native,accuracy,0.9958646222958246,0.9958646222958246,0.0,verified
+LR-B-F1-1h-A,native,precision,0.0,0.0,0.0,verified
+LR-B-F1-1h-A,native,recall,0.0,0.0,0.0,verified
+LR-B-F1-1h-A,native,specificity,0.9975878917888212,0.9975878917888213,1.1102230246251565e-16,verified
+LR-B-F1-1h-A,native,f1,0.0,0.0,0.0,verified
+LR-B-F1-1h-A,native,balanced_accuracy,0.4987939458944107,0.4987939458944107,0.0,verified
+LR-B-F1-1h-A,native,fpr,0.0024121082111786,0.0024121082111786436,4.380176776841438e-17,verified
+LR-B-F1-1h-A,native,fnr,,1.0,,derived only
+LR-U-F1-1h-A,native,accuracy,0.9960073856227812,0.9960073856227812,0.0,verified
+LR-U-F1-1h-A,native,precision,0.0,0.0,0.0,verified
+LR-U-F1-1h-A,native,recall,0.0,0.0,0.0,verified
+LR-U-F1-1h-A,native,specificity,0.997730902157073,0.997730902157073,0.0,verified
+LR-U-F1-1h-A,native,f1,0.0,0.0,0.0,verified
+LR-U-F1-1h-A,native,balanced_accuracy,0.4988654510785365,0.4988654510785365,0.0,verified
+LR-U-F1-1h-A,native,fpr,0.0022690978429269,0.0022690978429269456,4.5536491244391186e-17,verified
+LR-U-F1-1h-A,native,fnr,,1.0,,derived only
+LR-B-F1-1h-B,native,accuracy,0.9953197979220284,0.9953197979220284,0.0,verified
+LR-B-F1-1h-B,native,precision,0.0,0.0,0.0,verified
+LR-B-F1-1h-B,native,recall,0.0,0.0,0.0,verified
+LR-B-F1-1h-B,native,specificity,0.9970447394930702,0.9970447394930702,0.0,verified
+LR-B-F1-1h-B,native,f1,0.0,0.0,0.0,verified
+LR-B-F1-1h-B,native,balanced_accuracy,0.4985223697465351,0.4985223697465351,0.0,verified
+LR-B-F1-1h-B,native,fpr,0.0029552605069298,0.002955260506929823,2.2985086056692694e-17,verified
+LR-B-F1-1h-B,native,fnr,,1.0,,derived only
+LR-U-F1-1h-B,native,accuracy,0.9952435420836908,0.9952435420836908,0.0,verified
+LR-U-F1-1h-B,native,precision,0.0,0.0,0.0,verified
+LR-U-F1-1h-B,native,recall,0.0,0.0,0.0,verified
+LR-U-F1-1h-B,native,specificity,0.996968351499353,0.996968351499353,0.0,verified
+LR-U-F1-1h-B,native,f1,0.0,0.0,0.0,verified
+LR-U-F1-1h-B,native,balanced_accuracy,0.4984841757496765,0.4984841757496765,0.0,verified
+LR-U-F1-1h-B,native,fpr,0.0030316485006469,0.0030316485006469107,1.0842021724855044e-17,verified
+LR-U-F1-1h-B,native,fnr,,1.0,,derived only
+LR-B-F1-6h-A,native,accuracy,0.9870873595330328,0.9870873595330328,0.0,verified
+LR-B-F1-6h-A,native,precision,0.0,0.0,0.0,verified
+LR-B-F1-6h-A,native,recall,0.0,0.0,0.0,verified
+LR-B-F1-6h-A,native,specificity,0.9975211502638932,0.9975211502638932,0.0,verified
+LR-B-F1-6h-A,native,f1,0.0,0.0,0.0,verified
+LR-B-F1-6h-A,native,balanced_accuracy,0.4987605751319466,0.4987605751319466,0.0,verified
+LR-B-F1-6h-A,native,fpr,0.0024788497361067,0.002478849736106799,9.93129189996722e-17,verified
+LR-B-F1-6h-A,native,fnr,,1.0,,derived only
+LR-U-F1-6h-A,native,accuracy,0.9861321121527628,0.9861321121527628,0.0,verified
+LR-U-F1-6h-A,native,precision,0.0,0.0,0.0,verified
+LR-U-F1-6h-A,native,recall,0.0,0.0,0.0,verified
+LR-U-F1-6h-A,native,specificity,0.9965558056504192,0.9965558056504191,-1.1102230246251565e-16,verified
+LR-U-F1-6h-A,native,f1,0.0,0.0,0.0,verified
+LR-U-F1-6h-A,native,balanced_accuracy,0.4982779028252095,0.49827790282520956,5.551115123125783e-17,verified
+LR-U-F1-6h-A,native,fpr,0.0034441943495808,0.0034441943495808753,7.546047120499111e-17,verified
+LR-U-F1-6h-A,native,fnr,,1.0,,derived only
+LR-B-F1-6h-B,native,accuracy,0.9865484002788396,0.9865484002788395,-1.1102230246251565e-16,verified
+LR-B-F1-6h-B,native,precision,0.0,0.0,0.0,verified
+LR-B-F1-6h-B,native,recall,0.0,0.0,0.0,verified
+LR-B-F1-6h-B,native,specificity,0.996992605404565,0.996992605404565,0.0,verified
+LR-B-F1-6h-B,native,f1,0.0,0.0,0.0,verified
+LR-B-F1-6h-B,native,balanced_accuracy,0.4984963027022825,0.4984963027022825,0.0,verified
+LR-B-F1-6h-B,native,fpr,0.0030073945954349,0.003007394595434979,7.892991815694472e-17,verified
+LR-B-F1-6h-B,native,fnr,,1.0,,derived only
+LR-U-F1-6h-B,native,accuracy,0.986072450181486,0.986072450181486,0.0,verified
+LR-U-F1-6h-B,native,precision,0.0,0.0,0.0,verified
+LR-U-F1-6h-B,native,recall,0.0,0.0,0.0,verified
+LR-U-F1-6h-B,native,specificity,0.9965116166082032,0.9965116166082031,-1.1102230246251565e-16,verified
+LR-U-F1-6h-B,native,f1,0.0,0.0,0.0,verified
+LR-U-F1-6h-B,native,balanced_accuracy,0.4982558083041015,0.49825580830410154,5.551115123125783e-17,verified
+LR-U-F1-6h-B,native,fpr,0.0034883833917969,0.0034883833917969545,5.4643789493269423e-17,verified
+LR-U-F1-6h-B,native,fnr,,1.0,,derived only
+LR-B-F1-12h-A,native,accuracy,0.9757207375462664,0.9757207375462664,0.0,verified
+LR-B-F1-12h-A,native,precision,0.0,0.0,0.0,verified
+LR-B-F1-12h-A,native,recall,0.0,0.0,0.0,verified
+LR-B-F1-12h-A,native,specificity,0.9967936169685556,0.9967936169685556,0.0,verified
+LR-B-F1-12h-A,native,f1,0.0,0.0,0.0,verified
+LR-B-F1-12h-A,native,balanced_accuracy,0.4983968084842778,0.4983968084842778,0.0,verified
+LR-B-F1-12h-A,native,fpr,0.0032063830314443,0.003206383031444359,5.898059818321144e-17,verified
+LR-B-F1-12h-A,native,fnr,,1.0,,derived only
+LR-U-F1-12h-A,native,accuracy,0.9754927404762712,0.9754927404762713,1.1102230246251565e-16,verified
+LR-U-F1-12h-A,native,precision,0.0,0.0,0.0,verified
+LR-U-F1-12h-A,native,recall,0.0,0.0,0.0,verified
+LR-U-F1-12h-A,native,specificity,0.9965606957900736,0.9965606957900736,0.0,verified
+LR-U-F1-12h-A,native,f1,0.0,0.0,0.0,verified
+LR-U-F1-12h-A,native,balanced_accuracy,0.4982803478950368,0.4982803478950368,0.0,verified
+LR-U-F1-12h-A,native,fpr,0.0034393042099264,0.003439304209926407,6.938893903907228e-18,verified
+LR-U-F1-12h-A,native,fnr,,1.0,,derived only
+LR-B-F1-12h-B,native,accuracy,0.9758727073970606,0.9758727073970606,0.0,verified
+LR-B-F1-12h-B,native,precision,0.0,0.0,0.0,verified
+LR-B-F1-12h-B,native,recall,0.0,0.0,0.0,verified
+LR-B-F1-12h-B,native,specificity,0.9969821360322038,0.9969821360322038,0.0,verified
+LR-B-F1-12h-B,native,f1,0.0,0.0,0.0,verified
+LR-B-F1-12h-B,native,balanced_accuracy,0.4984910680161019,0.4984910680161019,0.0,verified
+LR-B-F1-12h-B,native,fpr,0.0030178639677962,0.0030178639677962147,1.474514954580286e-17,verified
+LR-B-F1-12h-B,native,fnr,,1.0,,derived only
+LR-U-F1-12h-B,native,accuracy,0.9754840276934288,0.9754840276934289,1.1102230246251565e-16,verified
+LR-U-F1-12h-B,native,precision,0.0,0.0,0.0,verified
+LR-U-F1-12h-B,native,recall,0.0,0.0,0.0,verified
+LR-U-F1-12h-B,native,specificity,0.99658504866802,0.9965850486680201,1.1102230246251565e-16,verified
+LR-U-F1-12h-B,native,f1,0.0,0.0,0.0,verified
+LR-U-F1-12h-B,native,balanced_accuracy,0.49829252433401,0.49829252433401006,5.551115123125783e-17,verified
+LR-U-F1-12h-B,native,fpr,0.0034149513319799,0.0034149513319799273,2.7321894746634712e-17,verified
+LR-U-F1-12h-B,native,fnr,,1.0,,derived only
+LR-B-F1-24h-A,native,accuracy,0.9611461707343488,0.9611461707343487,-1.1102230246251565e-16,verified
+LR-B-F1-24h-A,native,precision,0.0,0.0,0.0,verified
+LR-B-F1-24h-A,native,recall,0.0,0.0,0.0,verified
+LR-B-F1-24h-A,native,specificity,0.997817865903516,0.997817865903516,0.0,verified
+LR-B-F1-24h-A,native,f1,0.0,0.0,0.0,verified
+LR-B-F1-24h-A,native,balanced_accuracy,0.498908932951758,0.498908932951758,0.0,verified
+LR-B-F1-24h-A,native,fpr,0.002182134096484,0.0021821340964840556,5.551115123125783e-17,verified
+LR-B-F1-24h-A,native,fnr,,1.0,,derived only
+LR-U-F1-24h-A,native,accuracy,0.9603487147174938,0.9603487147174938,0.0,verified
+LR-U-F1-24h-A,native,precision,0.0,0.0,0.0,verified
+LR-U-F1-24h-A,native,recall,0.0,0.0,0.0,verified
+LR-U-F1-24h-A,native,specificity,0.9969899836467704,0.9969899836467703,-1.1102230246251565e-16,verified
+LR-U-F1-24h-A,native,f1,0.0,0.0,0.0,verified
+LR-U-F1-24h-A,native,balanced_accuracy,0.4984949918233851,0.49849499182338514,5.551115123125783e-17,verified
+LR-U-F1-24h-A,native,fpr,0.0030100163532297,0.003010016353229763,6.288372600415926e-17,verified
+LR-U-F1-24h-A,native,fnr,,1.0,,derived only
+LR-B-F1-24h-B,native,accuracy,0.961235456517452,0.9612354565174521,1.1102230246251565e-16,verified
+LR-B-F1-24h-B,native,precision,0.0,0.0,0.0,verified
+LR-B-F1-24h-B,native,recall,0.0,0.0,0.0,verified
+LR-B-F1-24h-B,native,specificity,0.9978760645266952,0.9978760645266951,-1.1102230246251565e-16,verified
+LR-B-F1-24h-B,native,f1,0.0,0.0,0.0,verified
+LR-B-F1-24h-B,native,balanced_accuracy,0.4989380322633475,0.49893803226334754,5.551115123125783e-17,verified
+LR-B-F1-24h-B,native,fpr,0.0021239354733049,0.002123935473304946,4.597017211338539e-17,verified
+LR-B-F1-24h-B,native,fnr,,1.0,,derived only
+LR-U-F1-24h-B,native,accuracy,0.960407217511339,0.960407217511339,0.0,verified
+LR-U-F1-24h-B,native,precision,0.0,0.0,0.0,verified
+LR-U-F1-24h-B,native,recall,0.0,0.0,0.0,verified
+LR-U-F1-24h-B,native,specificity,0.9970162545037669,0.9970162545037667,-1.1102230246251565e-16,verified
+LR-U-F1-24h-B,native,f1,0.0,0.0,0.0,verified
+LR-U-F1-24h-B,native,balanced_accuracy,0.4985081272518833,0.49850812725188337,5.551115123125783e-17,verified
+LR-U-F1-24h-B,native,fpr,0.0029837454962332,0.0029837454962332133,1.3444106938820255e-17,verified
+LR-U-F1-24h-B,native,fnr,,1.0,,derived only
+LR-B-F2-1h-A,native,accuracy,0.9941788897622614,0.9941788897622614,0.0,verified
+LR-B-F2-1h-A,native,precision,0.0,0.0,0.0,verified
+LR-B-F2-1h-A,native,recall,0.0,0.0,0.0,verified
+LR-B-F2-1h-A,native,specificity,0.9955187584696208,0.9955187584696208,0.0,verified
+LR-B-F2-1h-A,native,f1,0.0,0.0,0.0,verified
+LR-B-F2-1h-A,native,balanced_accuracy,0.4977593792348104,0.4977593792348104,0.0,verified
+LR-B-F2-1h-A,native,fpr,0.0044812415303792,0.004481241530379253,5.2909066017292616e-17,verified
+LR-B-F2-1h-A,native,fnr,,1.0,,derived only
+LR-U-F2-1h-A,native,accuracy,0.9942011360434247,0.9942011360434247,0.0,verified
+LR-U-F2-1h-A,native,precision,0.0008312551953449,0.0008312551953449709,7.090682208055199e-17,verified
+LR-U-F2-1h-A,native,recall,0.0027548209366391,0.0027548209366391185,1.8648277366750676e-17,verified
+LR-U-F2-1h-A,native,specificity,0.995537322021942,0.9955373220219421,1.1102230246251565e-16,verified
+LR-U-F2-1h-A,native,f1,0.0012771392081736,0.001277139208173691,9.107298248878237e-17,verified
+LR-U-F2-1h-A,native,balanced_accuracy,0.4991460714792906,0.49914607147929063,5.551115123125783e-17,verified
+LR-U-F2-1h-A,native,fpr,0.0044626779780578,0.004462677978057881,8.153200337090993e-17,verified
+LR-U-F2-1h-A,native,fnr,,0.9972451790633609,,derived only
+LR-B-F2-1h-B,native,accuracy,0.9944272836627708,0.9944272836627709,1.1102230246251565e-16,verified
+LR-B-F2-1h-B,native,precision,0.0,0.0,0.0,verified
+LR-B-F2-1h-B,native,recall,0.0,0.0,0.0,verified
+LR-B-F2-1h-B,native,specificity,0.9957692808149152,0.9957692808149153,1.1102230246251565e-16,verified
+LR-B-F2-1h-B,native,f1,0.0,0.0,0.0,verified
+LR-B-F2-1h-B,native,balanced_accuracy,0.4978846404074576,0.49788464040745767,5.551115123125783e-17,verified
+LR-B-F2-1h-B,native,fpr,0.0042307191850846,0.00423071918508467,6.938893903907228e-17,verified
+LR-B-F2-1h-B,native,fnr,,1.0,,derived only
+LR-U-F2-1h-B,native,accuracy,0.9945015370450124,0.9945015370450124,0.0,verified
+LR-U-F2-1h-B,native,precision,0.0008928571428571,0.0008928571428571428,4.2825985813177425e-17,verified
+LR-U-F2-1h-B,native,recall,0.0027548209366391,0.0027548209366391185,1.8648277366750676e-17,verified
+LR-U-F2-1h-B,native,specificity,0.9958399167239808,0.9958399167239809,1.1102230246251565e-16,verified
+LR-U-F2-1h-B,native,f1,0.0013486176668914,0.0013486176668914363,3.621235256101585e-17,verified
+LR-U-F2-1h-B,native,balanced_accuracy,0.49929736883031,0.49929736883031,0.0,verified
+LR-U-F2-1h-B,native,fpr,0.0041600832760191,0.004160083276019109,8.673617379884035e-18,verified
+LR-U-F2-1h-B,native,fnr,,0.9972451790633609,,derived only
+LR-B-F2-6h-A,native,accuracy,0.9854925901415048,0.9854925901415049,1.1102230246251565e-16,verified
+LR-B-F2-6h-A,native,precision,0.0005797101449275,0.0005797101449275362,3.621235256101585e-17,verified
+LR-B-F2-6h-A,native,recall,0.0004589261128958,0.0004589261128958238,2.3798237686056822e-17,verified
+LR-B-F2-6h-A,native,specificity,0.993537916015398,0.9935379160153981,1.1102230246251565e-16,verified
+LR-B-F2-6h-A,native,f1,0.0005122950819672,0.0005122950819672131,1.3118846287074604e-17,verified
+LR-B-F2-6h-A,native,balanced_accuracy,0.4969984210641469,0.49699842106414693,5.551115123125783e-17,verified
+LR-B-F2-6h-A,native,fpr,0.0064620839846019,0.006462083984601948,4.7704895589362195e-17,verified
+LR-B-F2-6h-A,native,fnr,,0.9995410738871042,,derived only
+LR-U-F2-6h-A,native,accuracy,0.9885041231977276,0.9885041231977276,0.0,verified
+LR-U-F2-6h-A,native,precision,0.0,0.0,0.0,verified
+LR-U-F2-6h-A,native,recall,0.0,0.0,0.0,verified
+LR-U-F2-6h-A,native,specificity,0.9965777942703355,0.9965777942703355,0.0,verified
+LR-U-F2-6h-A,native,f1,0.0,0.0,0.0,verified
+LR-U-F2-6h-A,native,balanced_accuracy,0.4982888971351678,0.4982888971351678,0.0,verified
+LR-U-F2-6h-A,native,fpr,0.0034222057296644,0.0034222057296644888,8.890457814381136e-17,verified
+LR-U-F2-6h-A,native,fnr,,1.0,,derived only
+LR-B-F2-6h-B,native,accuracy,0.9850375643135298,0.9850375643135298,0.0,verified
+LR-B-F2-6h-B,native,precision,0.0,0.0,0.0,verified
+LR-B-F2-6h-B,native,recall,0.0,0.0,0.0,verified
+LR-B-F2-6h-B,native,specificity,0.9930937930465006,0.9930937930465006,0.0,verified
+LR-B-F2-6h-B,native,f1,0.0,0.0,0.0,verified
+LR-B-F2-6h-B,native,balanced_accuracy,0.4965468965232503,0.4965468965232503,0.0,verified
+LR-B-F2-6h-B,native,fpr,0.0069062069534994,0.006906206953499458,5.811323644522304e-17,verified
+LR-B-F2-6h-B,native,fnr,,1.0,,derived only
+LR-U-F2-6h-B,native,accuracy,0.9886562474404892,0.9886562474404891,-1.1102230246251565e-16,verified
+LR-U-F2-6h-B,native,precision,0.0,0.0,0.0,verified
+LR-U-F2-6h-B,native,recall,0.0,0.0,0.0,verified
+LR-U-F2-6h-B,native,specificity,0.9967420719371536,0.9967420719371535,-1.1102230246251565e-16,verified
+LR-U-F2-6h-B,native,f1,0.0,0.0,0.0,verified
+LR-U-F2-6h-B,native,balanced_accuracy,0.4983710359685767,0.49837103596857674,5.551115123125783e-17,verified
+LR-U-F2-6h-B,native,fpr,0.0032579280628464,0.0032579280628464834,8.326672684688674e-17,verified
+LR-U-F2-6h-B,native,fnr,,1.0,,derived only
+LR-B-F2-12h-A,native,accuracy,0.9703696207086552,0.9703696207086552,0.0,verified
+LR-B-F2-12h-A,native,precision,0.0011251758087201,0.0011251758087201125,1.2576745200831851e-17,verified
+LR-B-F2-12h-A,native,recall,0.0009178522257916,0.0009178522257916476,4.7596475372113645e-17,verified
+LR-B-F2-12h-A,native,specificity,0.986468721063602,0.986468721063602,0.0,verified
+LR-B-F2-12h-A,native,f1,0.0010109945659042,0.0010109945659042083,8.239936510889834e-18,verified
+LR-B-F2-12h-A,native,balanced_accuracy,0.4936932866446968,0.4936932866446968,0.0,verified
+LR-B-F2-12h-A,native,fpr,0.013531278936398,0.013531278936398035,3.469446951953614e-17,verified
+LR-B-F2-12h-A,native,fnr,,0.9990821477742083,,derived only
+LR-U-F2-12h-A,native,accuracy,0.9751412175255916,0.9751412175255916,0.0,verified
+LR-U-F2-12h-A,native,precision,0.0039267015706806,0.003926701570680628,2.7755575615628914e-17,verified
+LR-U-F2-12h-A,native,recall,0.0020651675080312,0.002065167508031207,6.938893903907228e-18,verified
+LR-U-F2-12h-A,native,specificity,0.9913005041363568,0.9913005041363568,0.0,verified
+LR-U-F2-12h-A,native,f1,0.0027067669172932,0.002706766917293233,3.2959746043559335e-17,verified
+LR-U-F2-12h-A,native,balanced_accuracy,0.496682835822194,0.496682835822194,0.0,verified
+LR-U-F2-12h-A,native,fpr,0.0086994958636431,0.008699495863643119,1.9081958235744878e-17,verified
+LR-U-F2-12h-A,native,fnr,,0.9979348324919688,,derived only
+LR-B-F2-12h-B,native,accuracy,0.90170665885965,0.9017066588596501,1.1102230246251565e-16,verified
+LR-B-F2-12h-B,native,precision,4.580432392817882e-05,4.580432392817882e-05,0.0,verified
+LR-B-F2-12h-B,native,recall,0.0002294630564479,0.0002294630564479119,1.1899118843028411e-17,verified
+LR-B-F2-12h-B,native,specificity,0.9166975109608538,0.9166975109608538,0.0,verified
+LR-B-F2-12h-B,native,f1,7.636502481863306e-05,7.636502481863306e-05,0.0,verified
+LR-B-F2-12h-B,native,balanced_accuracy,0.4584634870086508,0.45846348700865086,5.551115123125783e-17,verified
+LR-B-F2-12h-B,native,fpr,0.0833024890391461,0.08330248903914618,8.326672684688674e-17,verified
+LR-B-F2-12h-B,native,fnr,,0.9997705369435521,,derived only
+LR-U-F2-12h-B,native,accuracy,0.9744432808987076,0.9744432808987077,1.1102230246251565e-16,verified
+LR-U-F2-12h-B,native,precision,0.015804030027657,0.015804030027657054,5.551115123125783e-17,verified
+LR-U-F2-12h-B,native,recall,0.0091785222579164,0.009178522257916476,7.632783294297951e-17,verified
+LR-U-F2-12h-B,native,specificity,0.9904948696717276,0.9904948696717277,1.1102230246251565e-16,verified
+LR-U-F2-12h-B,native,f1,0.0116127159239367,0.011612715923936711,1.0408340855860843e-17,verified
+LR-U-F2-12h-B,native,balanced_accuracy,0.4998366959648221,0.4998366959648221,0.0,verified
+LR-U-F2-12h-B,native,fpr,0.0095051303282723,0.009505130328272325,2.42861286636753e-17,verified
+LR-U-F2-12h-B,native,fnr,,0.9908214777420835,,derived only
+LR-B-F2-24h-A,native,accuracy,0.9469362115241848,0.9469362115241848,0.0,verified
+LR-B-F2-24h-A,native,precision,0.0130548302872062,0.013054830287206266,6.591949208711867e-17,verified
+LR-B-F2-24h-A,native,recall,0.0080312069756769,0.008031206975676917,1.734723475976807e-17,verified
+LR-B-F2-24h-A,native,specificity,0.9791611701562124,0.9791611701562125,1.1102230246251565e-16,verified
+LR-B-F2-24h-A,native,f1,0.009944594402614,0.009944594402614007,6.938893903907228e-18,verified
+LR-B-F2-24h-A,native,balanced_accuracy,0.4935961885659447,0.4935961885659447,0.0,verified
+LR-B-F2-24h-A,native,fpr,0.0208388298437875,0.020838829843787533,3.122502256758253e-17,verified
+LR-B-F2-24h-A,native,fnr,,0.9919687930243231,,derived only
+LR-U-F2-24h-A,native,accuracy,0.9591456798583748,0.9591456798583747,-1.1102230246251565e-16,verified
+LR-U-F2-24h-A,native,precision,0.0024691358024691,0.0024691358024691358,3.5561831257524545e-17,verified
+LR-U-F2-24h-A,native,recall,0.0005736576411197,0.0005736576411197798,7.979727989493313e-17,verified
+LR-U-F2-24h-A,native,specificity,0.9920456469606102,0.9920456469606102,0.0,verified
+LR-U-F2-24h-A,native,f1,0.0009310120100549,0.0009310120100549297,2.970713952610282e-17,verified
+LR-U-F2-24h-A,native,balanced_accuracy,0.496309652300865,0.496309652300865,0.0,verified
+LR-U-F2-24h-A,native,fpr,0.0079543530393898,0.0079543530393898,0.0,verified
+LR-U-F2-24h-A,native,fnr,,0.9994263423588802,,derived only
+LR-B-F2-24h-B,native,accuracy,0.8809237889375588,0.8809237889375588,0.0,verified
+LR-B-F2-24h-B,native,precision,0.0009750476443735,0.0009750476443735319,3.187554387107383e-17,verified
+LR-B-F2-24h-B,native,recall,0.002524093620927,0.0025240936209270305,3.0357660829594124e-17,verified
+LR-B-F2-24h-B,native,specificity,0.9111141781186538,0.9111141781186538,0.0,verified
+LR-B-F2-24h-B,native,f1,0.0014066945874228,0.0014066945874228716,7.155734338404329e-17,verified
+LR-B-F2-24h-B,native,balanced_accuracy,0.4568191358697904,0.4568191358697904,0.0,verified
+LR-B-F2-24h-B,native,fpr,0.0888858218813462,0.08888582188134624,4.163336342344337e-17,verified
+LR-B-F2-24h-B,native,fnr,,0.997475906379073,,derived only
+LR-U-F2-24h-B,native,accuracy,0.9588732458798906,0.9588732458798906,0.0,verified
+LR-U-F2-24h-B,native,precision,0.0052531041069723,0.0052531041069723014,1.734723475976807e-18,verified
+LR-U-F2-24h-B,native,recall,0.0012620468104635,0.0012620468104635153,1.5178830414797062e-17,verified
+LR-U-F2-24h-B,native,specificity,0.9917861156568544,0.9917861156568545,1.1102230246251565e-16,verified
+LR-U-F2-24h-B,native,f1,0.0020351526364477,0.0020351526364477336,3.382710778154774e-17,verified
+LR-U-F2-24h-B,native,balanced_accuracy,0.496524081233659,0.496524081233659,0.0,verified
+LR-U-F2-24h-B,native,fpr,0.0082138843431455,0.008213884343145567,6.765421556309548e-17,verified
+LR-U-F2-24h-B,native,fnr,,0.9987379531895365,,derived only
+RF-B-F1-1h-A,native,accuracy,0.997763374544347,0.997763374544347,0.0,verified
+RF-B-F1-1h-A,native,precision,0.0,0.0,0.0,verified
+RF-B-F1-1h-A,native,recall,0.0,0.0,0.0,verified
+RF-B-F1-1h-A,native,specificity,0.9994899296865688,0.9994899296865689,1.1102230246251565e-16,verified
+RF-B-F1-1h-A,native,f1,0.0,0.0,0.0,verified
+RF-B-F1-1h-A,native,balanced_accuracy,0.4997449648432844,0.49974496484328446,5.551115123125783e-17,verified
+RF-B-F1-1h-A,native,fpr,0.000510070313431,0.0005100703134310571,5.713745448998608e-17,verified
+RF-B-F1-1h-A,native,fnr,,1.0,,derived only
+RF-U-F1-1h-A,native,accuracy,0.9977728920994776,0.9977728920994775,-1.1102230246251565e-16,verified
+RF-U-F1-1h-A,native,precision,0.0,0.0,0.0,verified
+RF-U-F1-1h-A,native,recall,0.0,0.0,0.0,verified
+RF-U-F1-1h-A,native,specificity,0.9994994637111192,0.9994994637111191,-1.1102230246251565e-16,verified
+RF-U-F1-1h-A,native,f1,0.0,0.0,0.0,verified
+RF-U-F1-1h-A,native,balanced_accuracy,0.4997497318555595,0.49974973185555954,5.551115123125783e-17,verified
+RF-U-F1-1h-A,native,fpr,0.0005005362888809,0.0005005362888809439,4.391018798566293e-17,verified
+RF-U-F1-1h-A,native,fnr,,1.0,,derived only
+RF-B-F1-1h-B,native,accuracy,0.9979935182537412,0.9979935182537413,1.1102230246251565e-16,verified
+RF-B-F1-1h-B,native,precision,0.0,0.0,0.0,verified
+RF-B-F1-1h-B,native,recall,0.0,0.0,0.0,verified
+RF-B-F1-1h-B,native,specificity,0.9997230935227756,0.9997230935227756,0.0,verified
+RF-B-F1-1h-B,native,f1,0.0,0.0,0.0,verified
+RF-B-F1-1h-B,native,balanced_accuracy,0.4998615467613878,0.4998615467613878,0.0,verified
+RF-B-F1-1h-B,native,fpr,0.0002769064772244,0.00027690647722444225,4.22296746183104e-17,verified
+RF-B-F1-1h-B,native,fnr,,1.0,,derived only
+RF-U-F1-1h-B,native,accuracy,0.997883900486131,0.997883900486131,0.0,verified
+RF-U-F1-1h-B,native,precision,0.0,0.0,0.0,verified
+RF-U-F1-1h-B,native,recall,0.0,0.0,0.0,verified
+RF-U-F1-1h-B,native,specificity,0.9996132857818072,0.9996132857818072,0.0,verified
+RF-U-F1-1h-B,native,f1,0.0,0.0,0.0,verified
+RF-U-F1-1h-B,native,balanced_accuracy,0.4998066428909036,0.4998066428909036,0.0,verified
+RF-U-F1-1h-B,native,fpr,0.0003867142181927,0.00038671421819275555,5.55653613398821e-17,verified
+RF-U-F1-1h-B,native,fnr,,1.0,,derived only
+RF-B-F1-6h-A,native,accuracy,0.9890362561983076,0.9890362561983075,-1.1102230246251565e-16,verified
+RF-B-F1-6h-A,native,precision,0.0,0.0,0.0,verified
+RF-B-F1-6h-A,native,recall,0.0,0.0,0.0,verified
+RF-B-F1-6h-A,native,specificity,0.9994906473144984,0.9994906473144985,1.1102230246251565e-16,verified
+RF-B-F1-6h-A,native,f1,0.0,0.0,0.0,verified
+RF-B-F1-6h-A,native,balanced_accuracy,0.4997453236572493,0.4997453236572493,0.0,verified
+RF-B-F1-6h-A,native,fpr,0.0005093526855013,0.0005093526855013971,9.71445146547012e-17,verified
+RF-B-F1-6h-A,native,fnr,,1.0,,derived only
+RF-U-F1-6h-A,native,accuracy,0.9890362561983076,0.9890362561983075,-1.1102230246251565e-16,verified
+RF-U-F1-6h-A,native,precision,0.0,0.0,0.0,verified
+RF-U-F1-6h-A,native,recall,0.0,0.0,0.0,verified
+RF-U-F1-6h-A,native,specificity,0.9994906473144984,0.9994906473144985,1.1102230246251565e-16,verified
+RF-U-F1-6h-A,native,f1,0.0,0.0,0.0,verified
+RF-U-F1-6h-A,native,balanced_accuracy,0.4997453236572493,0.4997453236572493,0.0,verified
+RF-U-F1-6h-A,native,fpr,0.0005093526855013,0.0005093526855013971,9.71445146547012e-17,verified
+RF-U-F1-6h-A,native,fnr,,1.0,,derived only
+RF-B-F1-6h-B,native,accuracy,0.9892454508305089,0.9892454508305089,0.0,verified
+RF-B-F1-6h-B,native,precision,0.0,0.0,0.0,verified
+RF-B-F1-6h-B,native,recall,0.0,0.0,0.0,verified
+RF-B-F1-6h-B,native,specificity,0.9997182085839496,0.9997182085839496,0.0,verified
+RF-B-F1-6h-B,native,f1,0.0,0.0,0.0,verified
+RF-B-F1-6h-B,native,balanced_accuracy,0.4998591042919748,0.4998591042919748,0.0,verified
+RF-B-F1-6h-B,native,fpr,0.0002817914160504,0.00028179141605045037,5.036119091195168e-17,verified
+RF-B-F1-6h-B,native,fnr,,1.0,,derived only
+RF-U-F1-6h-B,native,accuracy,0.9891348765654672,0.9891348765654672,0.0,verified
+RF-U-F1-6h-B,native,precision,0.0,0.0,0.0,verified
+RF-U-F1-6h-B,native,recall,0.0,0.0,0.0,verified
+RF-U-F1-6h-B,native,specificity,0.9996064637120676,0.9996064637120675,-1.1102230246251565e-16,verified
+RF-U-F1-6h-B,native,f1,0.0,0.0,0.0,verified
+RF-U-F1-6h-B,native,balanced_accuracy,0.4998032318560337,0.49980323185603376,5.551115123125783e-17,verified
+RF-U-F1-6h-B,native,fpr,0.0003935362879325,0.0003935362879325255,2.553296116203363e-17,verified
+RF-U-F1-6h-B,native,fnr,,1.0,,derived only
+RF-B-F1-12h-A,native,accuracy,0.9783402783504654,0.9783402783504654,0.0,verified
+RF-B-F1-12h-A,native,precision,0.0,0.0,0.0,verified
+RF-B-F1-12h-A,native,recall,0.0,0.0,0.0,verified
+RF-B-F1-12h-A,native,specificity,0.9994697326362216,0.9994697326362217,1.1102230246251565e-16,verified
+RF-B-F1-12h-A,native,f1,0.0,0.0,0.0,verified
+RF-B-F1-12h-A,native,balanced_accuracy,0.4997348663181108,0.49973486631811087,5.551115123125783e-17,verified
+RF-B-F1-12h-A,native,fpr,0.0005302673637782,0.0005302673637782788,7.882149793969617e-17,verified
+RF-B-F1-12h-A,native,fnr,,1.0,,derived only
+RF-U-F1-12h-A,native,accuracy,0.978349980353444,0.978349980353444,0.0,verified
+RF-U-F1-12h-A,native,precision,0.0,0.0,0.0,verified
+RF-U-F1-12h-A,native,recall,0.0,0.0,0.0,verified
+RF-U-F1-12h-A,native,specificity,0.9994796441757317,0.9994796441757315,-1.1102230246251565e-16,verified
+RF-U-F1-12h-A,native,f1,0.0,0.0,0.0,verified
+RF-U-F1-12h-A,native,balanced_accuracy,0.4997398220878657,0.49973982208786577,5.551115123125783e-17,verified
+RF-U-F1-12h-A,native,fpr,0.0005203558242684,0.0005203558242684045,4.553649124439119e-18,verified
+RF-U-F1-12h-A,native,fnr,,1.0,,derived only
+RF-B-F1-12h-B,native,accuracy,0.9785448803595288,0.9785448803595287,-1.1102230246251565e-16,verified
+RF-B-F1-12h-B,native,precision,0.0,0.0,0.0,verified
+RF-B-F1-12h-B,native,recall,0.0,0.0,0.0,verified
+RF-B-F1-12h-B,native,specificity,0.9997121116609669,0.9997121116609669,0.0,verified
+RF-B-F1-12h-B,native,f1,0.0,0.0,0.0,verified
+RF-B-F1-12h-B,native,balanced_accuracy,0.4998560558304834,0.4998560558304834,0.0,verified
+RF-B-F1-12h-B,native,fpr,0.0002878883390331,0.00028788833903319153,9.150666335777657e-17,verified
+RF-B-F1-12h-B,native,fnr,,1.0,,derived only
+RF-U-F1-12h-B,native,accuracy,0.9784331349447346,0.9784331349447346,0.0,verified
+RF-U-F1-12h-B,native,precision,0.0,0.0,0.0,verified
+RF-U-F1-12h-B,native,recall,0.0,0.0,0.0,verified
+RF-U-F1-12h-B,native,specificity,0.999597949043764,0.999597949043764,0.0,verified
+RF-U-F1-12h-B,native,f1,0.0,0.0,0.0,verified
+RF-U-F1-12h-B,native,balanced_accuracy,0.499798974521882,0.499798974521882,0.0,verified
+RF-U-F1-12h-B,native,fpr,0.000402050956236,0.0004020509562360089,8.890457814381136e-18,verified
+RF-U-F1-12h-B,native,fnr,,1.0,,derived only
+RF-B-F1-24h-A,native,accuracy,0.9549388124796944,0.9549388124796944,0.0,verified
+RF-B-F1-24h-A,native,precision,0.0,0.0,0.0,verified
+RF-B-F1-24h-A,native,recall,0.0,0.0,0.0,verified
+RF-B-F1-24h-A,native,specificity,0.9913736713000818,0.9913736713000818,0.0,verified
+RF-B-F1-24h-A,native,f1,0.0,0.0,0.0,verified
+RF-B-F1-24h-A,native,balanced_accuracy,0.4956868356500409,0.4956868356500409,0.0,verified
+RF-B-F1-24h-A,native,fpr,0.0086263286999182,0.008626328699918234,3.2959746043559335e-17,verified
+RF-B-F1-24h-A,native,fnr,,1.0,,derived only
+RF-U-F1-24h-A,native,accuracy,0.9554359918482274,0.9554359918482274,0.0,verified
+RF-U-F1-24h-A,native,precision,0.0,0.0,0.0,verified
+RF-U-F1-24h-A,native,recall,0.0,0.0,0.0,verified
+RF-U-F1-24h-A,native,specificity,0.9918898201144726,0.9918898201144726,0.0,verified
+RF-U-F1-24h-A,native,f1,0.0,0.0,0.0,verified
+RF-U-F1-24h-A,native,balanced_accuracy,0.4959449100572363,0.4959449100572363,0.0,verified
+RF-U-F1-24h-A,native,fpr,0.0081101798855273,0.008110179885527391,9.194034422677078e-17,verified
+RF-U-F1-24h-A,native,fnr,,1.0,,derived only
+RF-B-F1-24h-B,native,accuracy,0.9570548215342142,0.9570548215342142,0.0,verified
+RF-B-F1-24h-B,native,precision,0.0,0.0,0.0,verified
+RF-B-F1-24h-B,native,recall,0.0,0.0,0.0,verified
+RF-B-F1-24h-B,native,specificity,0.9935360710776284,0.9935360710776285,1.1102230246251565e-16,verified
+RF-B-F1-24h-B,native,f1,0.0,0.0,0.0,verified
+RF-B-F1-24h-B,native,balanced_accuracy,0.4967680355388142,0.49676803553881427,5.551115123125783e-17,verified
+RF-B-F1-24h-B,native,fpr,0.0064639289223714,0.006463928922371438,3.8163916471489756e-17,verified
+RF-B-F1-24h-B,native,fnr,,1.0,,derived only
+RF-U-F1-24h-B,native,accuracy,0.95700059159929,0.9570005915992901,1.1102230246251565e-16,verified
+RF-U-F1-24h-B,native,precision,0.0,0.0,0.0,verified
+RF-U-F1-24h-B,native,recall,0.0,0.0,0.0,verified
+RF-U-F1-24h-B,native,specificity,0.993479773992794,0.993479773992794,0.0,verified
+RF-U-F1-24h-B,native,f1,0.0,0.0,0.0,verified
+RF-U-F1-24h-B,native,balanced_accuracy,0.496739886996397,0.496739886996397,0.0,verified
+RF-U-F1-24h-B,native,fpr,0.006520226007206,0.006520226007206027,2.688821387764051e-17,verified
+RF-U-F1-24h-B,native,fnr,,1.0,,derived only
+RF-B-F2-1h-A,native,accuracy,0.9586738250255832,0.9586738250255832,0.0,verified
+RF-B-F2-1h-A,native,precision,0.0028584601198709,0.002858460119870908,8.239936510889834e-18,verified
+RF-B-F2-1h-A,native,recall,0.0853994490358126,0.08539944903581267,6.938893903907228e-17,verified
+RF-B-F2-1h-A,native,specificity,0.9598507490393362,0.9598507490393362,0.0,verified
+RF-B-F2-1h-A,native,f1,0.0055317630264097,0.005531763026409707,6.938893903907228e-18,verified
+RF-B-F2-1h-A,native,balanced_accuracy,0.5226250990375745,0.5226250990375745,0.0,verified
+RF-B-F2-1h-A,native,fpr,0.0401492509606638,0.04014925096066383,2.7755575615628914e-17,verified
+RF-B-F2-1h-A,native,fnr,,0.9146005509641874,,derived only
+RF-U-F2-1h-A,native,accuracy,0.9697228113367048,0.9697228113367049,1.1102230246251565e-16,verified
+RF-U-F2-1h-A,native,precision,0.0106609808102345,0.010660980810234541,4.163336342344337e-17,verified
+RF-U-F2-1h-A,native,recall,0.234159779614325,0.23415977961432508,8.326672684688674e-17,verified
+RF-U-F2-1h-A,native,specificity,0.9707141398578032,0.9707141398578032,0.0,verified
+RF-U-F2-1h-A,native,f1,0.0203934740882917,0.020393474088291747,4.85722573273506e-17,verified
+RF-U-F2-1h-A,native,balanced_accuracy,0.6024369597360641,0.6024369597360641,0.0,verified
+RF-U-F2-1h-A,native,fpr,0.0292858601421968,0.02928586014219681,1.0408340855860843e-17,verified
+RF-U-F2-1h-A,native,fnr,,0.7658402203856749,,derived only
+RF-B-F2-1h-B,native,accuracy,0.9668792788511515,0.9668792788511517,1.1102230246251565e-16,verified
+RF-B-F2-1h-B,native,precision,0.0023261223540358,0.0023261223540358223,2.211772431870429e-17,verified
+RF-B-F2-1h-B,native,recall,0.0550964187327823,0.05509641873278237,6.938893903907228e-17,verified
+RF-B-F2-1h-B,native,specificity,0.9681097458966114,0.9681097458966114,0.0,verified
+RF-B-F2-1h-B,native,f1,0.0044637875237138,0.004463787523713871,7.112366251504909e-17,verified
+RF-B-F2-1h-B,native,balanced_accuracy,0.5116030823146969,0.5116030823146969,0.0,verified
+RF-B-F2-1h-B,native,fpr,0.0318902541033886,0.031890254103388666,6.245004513516506e-17,verified
+RF-B-F2-1h-B,native,fnr,,0.9449035812672176,,derived only
+RF-U-F2-1h-B,native,accuracy,0.9031698768878924,0.9031698768878923,-1.1102230246251565e-16,verified
+RF-U-F2-1h-B,native,precision,0.002822455923291,0.002822455923291061,6.114900252818245e-17,verified
+RF-U-F2-1h-B,native,recall,0.2011019283746556,0.20110192837465565,5.551115123125783e-17,verified
+RF-U-F2-1h-B,native,specificity,0.9041173299626372,0.9041173299626373,1.1102230246251565e-16,verified
+RF-U-F2-1h-B,native,f1,0.0055667823235596,0.0055667823235596905,9.020562075079397e-17,verified
+RF-U-F2-1h-B,native,balanced_accuracy,0.5526096291686464,0.5526096291686464,0.0,verified
+RF-U-F2-1h-B,native,fpr,0.0958826700373626,0.09588267003736267,6.938893903907228e-17,verified
+RF-U-F2-1h-B,native,fnr,,0.7988980716253443,,derived only
+RF-B-F2-6h-A,native,accuracy,0.9275558992586423,0.9275558992586423,0.0,verified
+RF-B-F2-6h-A,native,precision,0.0087988192552225,0.008798819255222525,2.42861286636753e-17,verified
+RF-B-F2-6h-A,native,recall,0.0711335474988526,0.07113354749885269,8.326672684688674e-17,verified
+RF-B-F2-6h-A,native,specificity,0.9345507839587386,0.9345507839587386,0.0,verified
+RF-B-F2-6h-A,native,f1,0.0156605203334175,0.01566052033341753,3.122502256758253e-17,verified
+RF-B-F2-6h-A,native,balanced_accuracy,0.5028421657287956,0.5028421657287956,0.0,verified
+RF-B-F2-6h-A,native,fpr,0.0654492160412613,0.06544921604126139,8.326672684688674e-17,verified
+RF-B-F2-6h-A,native,fnr,,0.9288664525011473,,derived only
+RF-U-F2-6h-A,native,accuracy,0.9346460147379224,0.9346460147379223,-1.1102230246251565e-16,verified
+RF-U-F2-6h-A,native,precision,0.0138897657680409,0.013889765768040912,1.214306433183765e-17,verified
+RF-U-F2-6h-A,native,recall,0.1009637448370812,0.10096374483708123,2.7755575615628914e-17,verified
+RF-U-F2-6h-A,native,specificity,0.9414551683552796,0.9414551683552796,0.0,verified
+RF-U-F2-6h-A,native,f1,0.0244200244200244,0.02442002442002442,2.0816681711721685e-17,verified
+RF-U-F2-6h-A,native,balanced_accuracy,0.5212094565961805,0.5212094565961805,0.0,verified
+RF-U-F2-6h-A,native,fpr,0.0585448316447203,0.05854483164472032,2.0816681711721685e-17,verified
+RF-U-F2-6h-A,native,fnr,,0.8990362551629187,,derived only
+RF-B-F2-6h-B,native,accuracy,0.946255854299606,0.9462558542996061,1.1102230246251565e-16,verified
+RF-B-F2-6h-B,native,precision,0.0043671653861706,0.004367165386170643,4.336808689942018e-17,verified
+RF-B-F2-6h-B,native,recall,0.0247820100963744,0.024782010096374485,8.326672684688674e-17,verified
+RF-B-F2-6h-B,native,specificity,0.9537922207584066,0.9537922207584066,0.0,verified
+RF-B-F2-6h-B,native,f1,0.0074257425742574,0.007425742574257425,2.5153490401663703e-17,verified
+RF-B-F2-6h-B,native,balanced_accuracy,0.4892871154273905,0.48928711542739056,5.551115123125783e-17,verified
+RF-B-F2-6h-B,native,fpr,0.0462077792415933,0.04620777924159338,8.326672684688674e-17,verified
+RF-B-F2-6h-B,native,fnr,,0.9752179899036255,,derived only
+RF-U-F2-6h-B,native,accuracy,0.9427525818485069,0.9427525818485067,-1.1102230246251565e-16,verified
+RF-U-F2-6h-B,native,precision,0.0108953453898606,0.010895345389860658,5.898059818321144e-17,verified
+RF-U-F2-6h-B,native,recall,0.067462138595686,0.06746213859568609,8.326672684688674e-17,verified
+RF-U-F2-6h-B,native,specificity,0.9499112327204076,0.9499112327204075,-1.1102230246251565e-16,verified
+RF-U-F2-6h-B,native,f1,0.0187607682981303,0.018760768298130306,6.938893903907228e-18,verified
+RF-U-F2-6h-B,native,balanced_accuracy,0.5086866856580468,0.5086866856580468,0.0,verified
+RF-U-F2-6h-B,native,fpr,0.0500887672795925,0.050088767279592536,3.469446951953614e-17,verified
+RF-U-F2-6h-B,native,fnr,,0.9325378614043139,,derived only
+RF-B-F2-12h-A,native,accuracy,0.9297904320675296,0.9297904320675295,-1.1102230246251565e-16,verified
+RF-B-F2-12h-A,native,precision,0.0008335069806209,0.0008335069806209627,6.266688556966216e-17,verified
+RF-B-F2-12h-A,native,recall,0.0027535566773749,0.0027535566773749425,4.2500725161431774e-17,verified
+RF-B-F2-12h-A,native,specificity,0.9451851738946534,0.9451851738946534,0.0,verified
+RF-B-F2-12h-A,native,f1,0.0012796587576646,0.0012796587576646228,2.2768245622195593e-17,verified
+RF-B-F2-12h-A,native,balanced_accuracy,0.4739693652860142,0.4739693652860142,0.0,verified
+RF-B-F2-12h-A,native,fpr,0.0548148261053465,0.05481482610534659,9.020562075079397e-17,verified
+RF-B-F2-12h-A,native,fnr,,0.997246443322625,,derived only
+RF-U-F2-12h-A,native,accuracy,0.918268131505658,0.9182681315056581,1.1102230246251565e-16,verified
+RF-U-F2-12h-A,native,precision,0.0027928184667996,0.002792818466799658,5.767955557622884e-17,verified
+RF-U-F2-12h-A,native,recall,0.0112436897659476,0.011243689765947683,8.326672684688674e-17,verified
+RF-U-F2-12h-A,native,specificity,0.9333305389267192,0.9333305389267192,0.0,verified
+RF-U-F2-12h-A,native,f1,0.0044742729306487,0.0044742729306487695,6.938893903907228e-17,verified
+RF-U-F2-12h-A,native,balanced_accuracy,0.4722871143463334,0.47228711434633347,5.551115123125783e-17,verified
+RF-U-F2-12h-A,native,fpr,0.0666694610732807,0.06666946107328077,6.938893903907228e-17,verified
+RF-U-F2-12h-A,native,fnr,,0.9887563102340523,,derived only
+RF-B-F2-12h-B,native,accuracy,0.932979765564301,0.932979765564301,0.0,verified
+RF-B-F2-12h-B,native,precision,0.0007397544015386,0.0007397544015386891,8.912141857830846e-17,verified
+RF-B-F2-12h-B,native,recall,0.0022946305644791,0.002294630564479119,1.9081958235744878e-17,verified
+RF-B-F2-12h-B,native,specificity,0.9484563225715366,0.9484563225715366,0.0,verified
+RF-B-F2-12h-B,native,f1,0.0011188185276348,0.0011188185276348177,1.7780915628762273e-17,verified
+RF-B-F2-12h-B,native,balanced_accuracy,0.4753754765680078,0.4753754765680078,0.0,verified
+RF-B-F2-12h-B,native,fpr,0.0515436774284635,0.0515436774284635,0.0,verified
+RF-B-F2-12h-B,native,fnr,,0.9977053694355209,,derived only
+RF-U-F2-12h-B,native,accuracy,0.9273572122945496,0.9273572122945497,1.1102230246251565e-16,verified
+RF-U-F2-12h-B,native,precision,0.0045592705167173,0.004559270516717325,2.5153490401663703e-17,verified
+RF-U-F2-12h-B,native,recall,0.0158329508949059,0.01583295089490592,1.734723475976807e-17,verified
+RF-U-F2-12h-B,native,specificity,0.9425151391427448,0.9425151391427449,1.1102230246251565e-16,verified
+RF-U-F2-12h-B,native,f1,0.0070798276215883,0.007079827621588344,4.336808689942018e-17,verified
+RF-U-F2-12h-B,native,balanced_accuracy,0.4791740450188254,0.4791740450188254,0.0,verified
+RF-U-F2-12h-B,native,fpr,0.0574848608572551,0.05748486085725515,4.85722573273506e-17,verified
+RF-U-F2-12h-B,native,fnr,,0.9841670491050941,,derived only
+RF-B-F2-24h-A,native,accuracy,0.9001846458416615,0.9001846458416615,0.0,verified
+RF-B-F2-24h-A,native,precision,0.0167863059083379,0.016786305908337934,3.469446951953614e-17,verified
+RF-B-F2-24h-A,native,recall,0.0348783845800826,0.034878384580082605,6.938893903907228e-18,verified
+RF-B-F2-24h-A,native,specificity,0.9298835592973392,0.9298835592973392,0.0,verified
+RF-B-F2-24h-A,native,f1,0.0226645791396406,0.022664579139640647,4.85722573273506e-17,verified
+RF-B-F2-24h-A,native,balanced_accuracy,0.4823809719387109,0.48238097193871093,5.551115123125783e-17,verified
+RF-B-F2-24h-A,native,fpr,0.0701164407026607,0.07011644070266077,6.938893903907228e-17,verified
+RF-B-F2-24h-A,native,fnr,,0.9651216154199174,,derived only
+RF-U-F2-24h-A,native,accuracy,0.8927226695600861,0.8927226695600861,0.0,verified
+RF-U-F2-24h-A,native,precision,0.0201203274484663,0.020120327448466317,1.734723475976807e-17,verified
+RF-U-F2-24h-A,native,recall,0.046810463515374,0.046810463515374025,2.7755575615628914e-17,verified
+RF-U-F2-24h-A,native,specificity,0.921755943122438,0.9217559431224379,-1.1102230246251565e-16,verified
+RF-U-F2-24h-A,native,f1,0.0281437538801131,0.028143753880113125,2.42861286636753e-17,verified
+RF-U-F2-24h-A,native,balanced_accuracy,0.4842832033189059,0.48428320331890595,5.551115123125783e-17,verified
+RF-U-F2-24h-A,native,fpr,0.078244056877562,0.07824405687756203,2.7755575615628914e-17,verified
+RF-U-F2-24h-A,native,fnr,,0.953189536484626,,derived only
+RF-B-F2-24h-B,native,accuracy,0.9061915055030098,0.9061915055030098,0.0,verified
+RF-B-F2-24h-B,native,precision,0.0229933361349582,0.022993336134958277,7.632783294297951e-17,verified
+RF-B-F2-24h-B,native,recall,0.0439421753097751,0.04394217530977513,2.7755575615628914e-17,verified
+RF-B-F2-24h-B,native,specificity,0.935826810465506,0.935826810465506,0.0,verified
+RF-B-F2-24h-B,native,f1,0.0301895715918496,0.030189571591849602,3.469446951953614e-18,verified
+RF-B-F2-24h-B,native,balanced_accuracy,0.4898844928876406,0.4898844928876406,0.0,verified
+RF-B-F2-24h-B,native,fpr,0.0641731895344939,0.06417318953449398,8.326672684688674e-17,verified
+RF-B-F2-24h-B,native,fnr,,0.9560578246902248,,derived only
+RF-U-F2-24h-B,native,accuracy,0.8978655107868141,0.8978655107868141,0.0,verified
+RF-U-F2-24h-B,native,precision,0.0226084200517669,0.022608420051766942,4.163336342344337e-17,verified
+RF-U-F2-24h-B,native,recall,0.0491050940798531,0.04910509407985315,4.85722573273506e-17,verified
+RF-U-F2-24h-B,native,specificity,0.927037204992212,0.927037204992212,0.0,verified
+RF-U-F2-24h-B,native,f1,0.0309617680037617,0.03096176800376171,1.0408340855860843e-17,verified
+RF-U-F2-24h-B,native,balanced_accuracy,0.4880711495360326,0.4880711495360326,0.0,verified
+RF-U-F2-24h-B,native,fpr,0.072962795007788,0.072962795007788,0.0,verified
+RF-U-F2-24h-B,native,fnr,,0.9508949059201468,,derived only
+XGB-B-F1-1h-A,native,accuracy,0.9980679363085212,0.9980679363085211,-1.1102230246251565e-16,verified
+XGB-B-F1-1h-A,native,precision,0.0,0.0,0.0,verified
+XGB-B-F1-1h-A,native,recall,0.0,0.0,0.0,verified
+XGB-B-F1-1h-A,native,specificity,0.9997950184721726,0.9997950184721726,0.0,verified
+XGB-B-F1-1h-A,native,f1,0.0,0.0,0.0,verified
+XGB-B-F1-1h-A,native,balanced_accuracy,0.4998975092360863,0.4998975092360863,0.0,verified
+XGB-B-F1-1h-A,native,fpr,0.0002049815278274,0.00020498152782743415,3.415236843329339e-17,verified
+XGB-B-F1-1h-A,native,fnr,,1.0,,derived only
+XGB-U-F1-1h-A,native,accuracy,0.9976681989930428,0.9976681989930427,-1.1102230246251565e-16,verified
+XGB-U-F1-1h-A,native,precision,0.0,0.0,0.0,verified
+XGB-U-F1-1h-A,native,recall,0.0,0.0,0.0,verified
+XGB-U-F1-1h-A,native,specificity,0.9993945894410678,0.9993945894410678,0.0,verified
+XGB-U-F1-1h-A,native,f1,0.0,0.0,0.0,verified
+XGB-U-F1-1h-A,native,balanced_accuracy,0.4996972947205339,0.4996972947205339,0.0,verified
+XGB-U-F1-1h-A,native,fpr,0.0006054105589321,0.0006054105589321893,8.933825901280557e-17,verified
+XGB-U-F1-1h-A,native,fnr,,1.0,,derived only
+XGB-B-F1-1h-B,native,accuracy,0.996849680678677,0.996849680678677,0.0,verified
+XGB-B-F1-1h-B,native,precision,0.0033333333333333,0.0033333333333333335,3.3393426912553537e-17,verified
+XGB-B-F1-1h-B,native,recall,0.0027548209366391,0.0027548209366391185,1.8648277366750676e-17,verified
+XGB-B-F1-1h-B,native,specificity,0.998572499367412,0.9985724993674119,-1.1102230246251565e-16,verified
+XGB-B-F1-1h-B,native,f1,0.0030165912518853,0.0030165912518853697,6.982261990806649e-17,verified
+XGB-B-F1-1h-B,native,balanced_accuracy,0.5006636601520255,0.5006636601520255,0.0,verified
+XGB-B-F1-1h-B,native,fpr,0.001427500632588,0.001427500632588073,7.3075226425523e-17,verified
+XGB-B-F1-1h-B,native,fnr,,0.9972451790633609,,derived only
+XGB-U-F1-1h-B,native,accuracy,0.9981031360213516,0.9981031360213516,0.0,verified
+XGB-U-F1-1h-B,native,precision,0.0,0.0,0.0,verified
+XGB-U-F1-1h-B,native,recall,0.0,0.0,0.0,verified
+XGB-U-F1-1h-B,native,specificity,0.999832901263744,0.9998329012637439,-1.1102230246251565e-16,verified
+XGB-U-F1-1h-B,native,f1,0.0,0.0,0.0,verified
+XGB-U-F1-1h-B,native,balanced_accuracy,0.4999164506318719,0.49991645063187196,5.551115123125783e-17,verified
+XGB-U-F1-1h-B,native,fpr,0.0001670987362561,0.00016709873625612894,2.894819800536297e-17,verified
+XGB-U-F1-1h-B,native,fnr,,1.0,,derived only
+XGB-B-F1-6h-A,native,accuracy,0.9861129112003956,0.9861129112003956,0.0,verified
+XGB-B-F1-6h-A,native,precision,0.0,0.0,0.0,verified
+XGB-B-F1-6h-A,native,recall,0.0,0.0,0.0,verified
+XGB-B-F1-6h-A,native,specificity,0.9965364017385904,0.9965364017385905,1.1102230246251565e-16,verified
+XGB-B-F1-6h-A,native,f1,0.0,0.0,0.0,verified
+XGB-B-F1-6h-A,native,balanced_accuracy,0.4982682008692952,0.49826820086929524,5.551115123125783e-17,verified
+XGB-B-F1-6h-A,native,fpr,0.0034635982614095,0.0034635982614095,0.0,verified
+XGB-B-F1-6h-A,native,fnr,,1.0,,derived only
+XGB-U-F1-6h-A,native,accuracy,0.9883546223892704,0.9883546223892705,1.1102230246251565e-16,verified
+XGB-U-F1-6h-A,native,precision,0.0,0.0,0.0,verified
+XGB-U-F1-6h-A,native,recall,0.0,0.0,0.0,verified
+XGB-U-F1-6h-A,native,specificity,0.9988018084445824,0.9988018084445824,0.0,verified
+XGB-U-F1-6h-A,native,f1,0.0,0.0,0.0,verified
+XGB-U-F1-6h-A,native,balanced_accuracy,0.4994009042222912,0.4994009042222912,0.0,verified
+XGB-U-F1-6h-A,native,fpr,0.0011981915554175,0.001198191555417572,7.22078646875346e-17,verified
+XGB-U-F1-6h-A,native,fnr,,1.0,,derived only
+XGB-B-F1-6h-B,native,accuracy,0.9881108627196462,0.9881108627196462,0.0,verified
+XGB-B-F1-6h-B,native,precision,0.0067114093959731,0.006711409395973154,5.4643789493269423e-17,verified
+XGB-B-F1-6h-B,native,recall,0.0009178522257916,0.0009178522257916476,4.7596475372113645e-17,verified
+XGB-B-F1-6h-B,native,specificity,0.9985618920836046,0.9985618920836046,0.0,verified
+XGB-B-F1-6h-B,native,f1,0.0016148566814695,0.0016148566814695195,1.951563910473908e-17,verified
+XGB-B-F1-6h-B,native,balanced_accuracy,0.4997398721546981,0.4997398721546981,0.0,verified
+XGB-B-F1-6h-B,native,fpr,0.0014381079163954,0.001438107916395402,1.951563910473908e-18,verified
+XGB-B-F1-6h-B,native,fnr,,0.9990821477742083,,derived only
+XGB-U-F1-6h-B,native,accuracy,0.9891685296026538,0.9891685296026538,0.0,verified
+XGB-U-F1-6h-B,native,precision,0.0,0.0,0.0,verified
+XGB-U-F1-6h-B,native,recall,0.0,0.0,0.0,verified
+XGB-U-F1-6h-B,native,specificity,0.9996404730209012,0.9996404730209012,0.0,verified
+XGB-U-F1-6h-B,native,f1,0.0,0.0,0.0,verified
+XGB-U-F1-6h-B,native,balanced_accuracy,0.4998202365104506,0.4998202365104506,0.0,verified
+XGB-U-F1-6h-B,native,fpr,0.0003595269790988,0.0003595269790988505,5.046961112920023e-17,verified
+XGB-U-F1-6h-B,native,fnr,,1.0,,derived only
+XGB-B-F1-12h-A,native,accuracy,0.9750610013437274,0.9750610013437274,0.0,verified
+XGB-B-F1-12h-A,native,precision,0.0,0.0,0.0,verified
+XGB-B-F1-12h-A,native,recall,0.0,0.0,0.0,verified
+XGB-B-F1-12h-A,native,specificity,0.9961196322818842,0.9961196322818842,0.0,verified
+XGB-B-F1-12h-A,native,f1,0.0,0.0,0.0,verified
+XGB-B-F1-12h-A,native,balanced_accuracy,0.4980598161409421,0.4980598161409421,0.0,verified
+XGB-B-F1-12h-A,native,fpr,0.0038803677181158,0.0038803677181158164,1.6479873021779667e-17,verified
+XGB-B-F1-12h-A,native,fnr,,1.0,,derived only
+XGB-U-F1-12h-A,native,accuracy,0.9766181728217792,0.9766181728217791,-1.1102230246251565e-16,verified
+XGB-U-F1-12h-A,native,precision,0.0,0.0,0.0,verified
+XGB-U-F1-12h-A,native,recall,0.0,0.0,0.0,verified
+XGB-U-F1-12h-A,native,specificity,0.997710434373219,0.997710434373219,0.0,verified
+XGB-U-F1-12h-A,native,f1,0.0,0.0,0.0,verified
+XGB-U-F1-12h-A,native,balanced_accuracy,0.4988552171866095,0.4988552171866095,0.0,verified
+XGB-U-F1-12h-A,native,fpr,0.0022895656267809,0.00228956562678098,7.979727989493313e-17,verified
+XGB-U-F1-12h-A,native,fnr,,1.0,,derived only
+XGB-B-F1-12h-B,native,accuracy,0.9774468601967692,0.9774468601967691,-1.1102230246251565e-16,verified
+XGB-B-F1-12h-B,native,precision,0.0170068027210884,0.017006802721088437,3.8163916471489756e-17,verified
+XGB-B-F1-12h-B,native,recall,0.0011473152822395,0.0011473152822395595,5.941427905220564e-17,verified
+XGB-B-F1-12h-B,native,specificity,0.9985655218968864,0.9985655218968863,-1.1102230246251565e-16,verified
+XGB-B-F1-12h-B,native,f1,0.0021496130696474,0.0021496130696474634,6.331740687315346e-17,verified
+XGB-B-F1-12h-B,native,balanced_accuracy,0.4998564185895629,0.4998564185895629,0.0,verified
+XGB-B-F1-12h-B,native,fpr,0.0014344781031136,0.0014344781031136614,6.136584296267955e-17,verified
+XGB-B-F1-12h-B,native,fnr,,0.9988526847177605,,derived only
+XGB-U-F1-12h-B,native,accuracy,0.9784720029150976,0.9784720029150977,1.1102230246251565e-16,verified
+XGB-U-F1-12h-B,native,precision,0.0,0.0,0.0,verified
+XGB-U-F1-12h-B,native,recall,0.0,0.0,0.0,verified
+XGB-U-F1-12h-B,native,specificity,0.9996376577801824,0.9996376577801823,-1.1102230246251565e-16,verified
+XGB-U-F1-12h-B,native,f1,0.0,0.0,0.0,verified
+XGB-U-F1-12h-B,native,balanced_accuracy,0.4998188288900911,0.49981882889009116,5.551115123125783e-17,verified
+XGB-U-F1-12h-B,native,fpr,0.0003623422198176,0.00036234221981763765,3.767602549387128e-17,verified
+XGB-U-F1-12h-B,native,fnr,,1.0,,derived only
+XGB-B-F1-24h-A,native,accuracy,0.9565632599214358,0.9565632599214358,0.0,verified
+XGB-B-F1-24h-A,native,precision,0.0,0.0,0.0,verified
+XGB-B-F1-24h-A,native,recall,0.0,0.0,0.0,verified
+XGB-B-F1-24h-A,native,specificity,0.9930600981193786,0.9930600981193786,0.0,verified
+XGB-B-F1-24h-A,native,f1,0.0,0.0,0.0,verified
+XGB-B-F1-24h-A,native,balanced_accuracy,0.4965300490596893,0.4965300490596893,0.0,verified
+XGB-B-F1-24h-A,native,fpr,0.0069399018806214,0.006939901880621423,2.3418766925686896e-17,verified
+XGB-B-F1-24h-A,native,fnr,,1.0,,derived only
+XGB-U-F1-24h-A,native,accuracy,0.9536983253423648,0.9536983253423647,-1.1102230246251565e-16,verified
+XGB-U-F1-24h-A,native,precision,0.0,0.0,0.0,verified
+XGB-U-F1-24h-A,native,recall,0.0,0.0,0.0,verified
+XGB-U-F1-24h-A,native,specificity,0.9900858544562552,0.9900858544562551,-1.1102230246251565e-16,verified
+XGB-U-F1-24h-A,native,f1,0.0,0.0,0.0,verified
+XGB-U-F1-24h-A,native,balanced_accuracy,0.4950429272281275,0.49504292722812754,5.551115123125783e-17,verified
+XGB-U-F1-24h-A,native,fpr,0.0099141455437448,0.00991414554374489,9.020562075079397e-17,verified
+XGB-U-F1-24h-A,native,fnr,,1.0,,derived only
+XGB-B-F1-24h-B,native,accuracy,0.9538700453559456,0.9538700453559456,0.0,verified
+XGB-B-F1-24h-B,native,precision,0.0,0.0,0.0,verified
+XGB-B-F1-24h-B,native,recall,0.0,0.0,0.0,verified
+XGB-B-F1-24h-B,native,specificity,0.9902298968227972,0.9902298968227973,1.1102230246251565e-16,verified
+XGB-B-F1-24h-B,native,f1,0.0,0.0,0.0,verified
+XGB-B-F1-24h-B,native,balanced_accuracy,0.4951149484113986,0.49511494841139864,5.551115123125783e-17,verified
+XGB-B-F1-24h-B,native,fpr,0.0097701031772027,0.009770103177202751,5.204170427930421e-17,verified
+XGB-B-F1-24h-B,native,fnr,,1.0,,derived only
+XGB-U-F1-24h-B,native,accuracy,0.9546637744034708,0.9546637744034707,-1.1102230246251565e-16,verified
+XGB-U-F1-24h-B,native,precision,0.0,0.0,0.0,verified
+XGB-U-F1-24h-B,native,recall,0.0,0.0,0.0,verified
+XGB-U-F1-24h-B,native,specificity,0.9910538814281036,0.9910538814281035,-1.1102230246251565e-16,verified
+XGB-U-F1-24h-B,native,f1,0.0,0.0,0.0,verified
+XGB-U-F1-24h-B,native,balanced_accuracy,0.4955269407140517,0.49552694071405173,5.551115123125783e-17,verified
+XGB-U-F1-24h-B,native,fpr,0.0089461185718964,0.008946118571896495,9.540979117872439e-17,verified
+XGB-U-F1-24h-B,native,fnr,,1.0,,derived only
+XGB-B-F2-1h-A,native,accuracy,0.965718480727305,0.965718480727305,0.0,verified
+XGB-B-F2-1h-A,native,precision,0.0025758763579348,0.0025758763579348193,1.951563910473908e-17,verified
+XGB-B-F2-1h-A,native,recall,0.0633608815426997,0.06336088154269973,2.7755575615628914e-17,verified
+XGB-B-F2-1h-A,native,specificity,0.9669346006051718,0.9669346006051718,0.0,verified
+XGB-B-F2-1h-A,native,f1,0.0049504950495049,0.0049504950495049506,5.0306980803327406e-17,verified
+XGB-B-F2-1h-A,native,balanced_accuracy,0.5151477410739358,0.5151477410739358,0.0,verified
+XGB-B-F2-1h-A,native,fpr,0.0330653993948281,0.03306539939482819,9.020562075079397e-17,verified
+XGB-B-F2-1h-A,native,fnr,,0.9366391184573003,,derived only
+XGB-U-F2-1h-A,native,accuracy,0.9614509024574726,0.9614509024574726,0.0,verified
+XGB-U-F2-1h-A,native,precision,0.0051292168080489,0.0051292168080489245,2.42861286636753e-17,verified
+XGB-U-F2-1h-A,native,recall,0.1432506887052341,0.14325068870523416,5.551115123125783e-17,verified
+XGB-U-F2-1h-A,native,specificity,0.962553602257328,0.962553602257328,0.0,verified
+XGB-U-F2-1h-A,native,f1,0.0099038186839348,0.009903818683934864,6.418476861114186e-17,verified
+XGB-U-F2-1h-A,native,balanced_accuracy,0.552902145481281,0.552902145481281,0.0,verified
+XGB-U-F2-1h-A,native,fpr,0.037446397742672,0.037446397742672034,3.469446951953614e-17,verified
+XGB-U-F2-1h-A,native,fnr,,0.8567493112947658,,derived only
+XGB-B-F2-1h-B,native,accuracy,0.9632631391359876,0.9632631391359876,0.0,verified
+XGB-B-F2-1h-B,native,precision,0.001777127325946,0.0017771273259460589,5.876375774871434e-17,verified
+XGB-B-F2-1h-B,native,recall,0.046831955922865,0.046831955922865015,1.3877787807814457e-17,verified
+XGB-B-F2-1h-B,native,specificity,0.9644998791754188,0.9644998791754187,-1.1102230246251565e-16,verified
+XGB-B-F2-1h-B,native,f1,0.0034243126195991,0.003424312619599154,5.421010862427522e-17,verified
+XGB-B-F2-1h-B,native,balanced_accuracy,0.5056659175491418,0.5056659175491418,0.0,verified
+XGB-B-F2-1h-B,native,fpr,0.0355001208245812,0.035500120824581295,9.71445146547012e-17,verified
+XGB-B-F2-1h-B,native,fnr,,0.953168044077135,,derived only
+XGB-U-F2-1h-B,native,accuracy,0.9660699169847188,0.9660699169847187,-1.1102230246251565e-16,verified
+XGB-U-F2-1h-B,native,precision,0.0047404063205417,0.004740406320541761,6.071532165918825e-17,verified
+XGB-U-F2-1h-B,native,recall,0.1157024793388429,0.11570247933884298,8.326672684688674e-17,verified
+XGB-U-F2-1h-B,native,specificity,0.9672175028347304,0.9672175028347305,1.1102230246251565e-16,verified
+XGB-U-F2-1h-B,native,f1,0.0091076656185622,0.009107665618562289,8.847089727481716e-17,verified
+XGB-U-F2-1h-B,native,balanced_accuracy,0.5414599910867868,0.5414599910867868,0.0,verified
+XGB-U-F2-1h-B,native,fpr,0.0327824971652694,0.03278249716526944,3.469446951953614e-17,verified
+XGB-U-F2-1h-B,native,fnr,,0.8842975206611571,,derived only
+XGB-B-F2-6h-A,native,accuracy,0.9277008989983864,0.9277008989983864,0.0,verified
+XGB-B-F2-6h-A,native,precision,0.0092650485988745,0.009265048598874552,5.204170427930421e-17,verified
+XGB-B-F2-6h-A,native,recall,0.0748049564020192,0.07480495640201927,6.938893903907228e-17,verified
+XGB-B-F2-6h-A,native,specificity,0.934666981524587,0.934666981524587,0.0,verified
+XGB-B-F2-6h-A,native,f1,0.0164879627756423,0.016487962775642323,2.42861286636753e-17,verified
+XGB-B-F2-6h-A,native,balanced_accuracy,0.5047359689633032,0.5047359689633032,0.0,verified
+XGB-B-F2-6h-A,native,fpr,0.0653330184754129,0.06533301847541297,6.938893903907228e-17,verified
+XGB-B-F2-6h-A,native,fnr,,0.9251950435979808,,derived only
+XGB-U-F2-6h-A,native,accuracy,0.933244350587063,0.933244350587063,0.0,verified
+XGB-U-F2-6h-A,native,precision,0.0106699751861042,0.010669975186104219,1.9081958235744878e-17,verified
+XGB-U-F2-6h-A,native,recall,0.0789352914180816,0.07893529141808169,8.326672684688674e-17,verified
+XGB-U-F2-6h-A,native,specificity,0.9402219748338564,0.9402219748338563,-1.1102230246251565e-16,verified
+XGB-U-F2-6h-A,native,f1,0.0187988414667468,0.01879884146674682,1.734723475976807e-17,verified
+XGB-U-F2-6h-A,native,balanced_accuracy,0.509578633125969,0.509578633125969,0.0,verified
+XGB-U-F2-6h-A,native,fpr,0.0597780251661437,0.05977802516614378,7.632783294297951e-17,verified
+XGB-U-F2-6h-A,native,fnr,,0.9210647085819184,,derived only
+XGB-B-F2-6h-B,native,accuracy,0.9435492878044422,0.9435492878044422,0.0,verified
+XGB-B-F2-6h-B,native,precision,0.0052583447645176,0.005258344764517604,3.469446951953614e-18,verified
+XGB-B-F2-6h-B,native,recall,0.0316659017898118,0.03166590178981184,3.469446951953614e-17,verified
+XGB-B-F2-6h-B,native,specificity,0.9510072177369412,0.9510072177369411,-1.1102230246251565e-16,verified
+XGB-B-F2-6h-B,native,f1,0.0090190183648127,0.009019018364812757,5.724587470723463e-17,verified
+XGB-B-F2-6h-B,native,balanced_accuracy,0.4913365597633765,0.4913365597633765,0.0,verified
+XGB-B-F2-6h-B,native,fpr,0.0489927822630589,0.04899278226305893,2.7755575615628914e-17,verified
+XGB-B-F2-6h-B,native,fnr,,0.9683340982101881,,derived only
+XGB-U-F2-6h-B,native,accuracy,0.9469445954297372,0.9469445954297372,0.0,verified
+XGB-U-F2-6h-B,native,precision,0.0067821539467233,0.006782153946723321,2.0816681711721685e-17,verified
+XGB-U-F2-6h-B,native,recall,0.0380908673703533,0.03809086737035337,7.632783294297951e-17,verified
+XGB-U-F2-6h-B,native,specificity,0.9543777470001163,0.9543777470001163,0.0,verified
+XGB-U-F2-6h-B,native,f1,0.0115141846431296,0.011514184643129638,3.8163916471489756e-17,verified
+XGB-U-F2-6h-B,native,balanced_accuracy,0.4962343071852348,0.49623430718523487,5.551115123125783e-17,verified
+XGB-U-F2-6h-B,native,fpr,0.0456222529998836,0.04562225299988364,4.163336342344337e-17,verified
+XGB-U-F2-6h-B,native,fnr,,0.9619091326296466,,derived only
+XGB-B-F2-12h-A,native,accuracy,0.92880087860353,0.9288008786035301,1.1102230246251565e-16,verified
+XGB-B-F2-12h-A,native,precision,0.0002731307613519,0.00027313076135199724,9.725293487194975e-17,verified
+XGB-B-F2-12h-A,native,recall,0.0009178522257916,0.0009178522257916476,4.7596475372113645e-17,verified
+XGB-B-F2-12h-A,native,specificity,0.9442096719493652,0.9442096719493653,1.1102230246251565e-16,verified
+XGB-B-F2-12h-A,native,f1,0.0004209861600799,0.0004209861600799874,8.738669510233166e-17,verified
+XGB-B-F2-12h-A,native,balanced_accuracy,0.4725637620875785,0.4725637620875785,0.0,verified
+XGB-B-F2-12h-A,native,fpr,0.0557903280506346,0.05579032805063465,4.85722573273506e-17,verified
+XGB-B-F2-12h-A,native,fnr,,0.9990821477742083,,derived only
+XGB-U-F2-12h-A,native,accuracy,0.9288870897007724,0.9288870897007725,1.1102230246251565e-16,verified
+XGB-U-F2-12h-A,native,precision,0.0010924484500887,0.0010924484500887614,6.136584296267955e-17,verified
+XGB-U-F2-12h-A,native,recall,0.0036714089031665,0.0036714089031665903,9.020562075079397e-17,verified
+XGB-U-F2-12h-A,native,specificity,0.9442515880485768,0.9442515880485769,1.1102230246251565e-16,verified
+XGB-U-F2-12h-A,native,f1,0.0016838560303094,0.0016838560303094085,8.456776945386935e-18,verified
+XGB-U-F2-12h-A,native,balanced_accuracy,0.4739614984758717,0.47396149847587177,5.551115123125783e-17,verified
+XGB-U-F2-12h-A,native,fpr,0.055748411951423,0.05574841195142305,4.85722573273506e-17,verified
+XGB-U-F2-12h-A,native,fnr,,0.9963285910968334,,derived only
+XGB-B-F2-12h-B,native,accuracy,0.92961298967447,0.9296129896744699,-1.1102230246251565e-16,verified
+XGB-B-F2-12h-B,native,precision,6.94589150517469e-05,6.94589150517469e-05,0.0,verified
+XGB-B-F2-12h-B,native,recall,0.0002294630564479,0.0002294630564479119,1.1899118843028411e-17,verified
+XGB-B-F2-12h-B,native,specificity,0.9450679019647498,0.9450679019647498,0.0,verified
+XGB-B-F2-12h-B,native,f1,0.0001066382298053,0.00010663822980538523,8.523184328451672e-17,verified
+XGB-B-F2-12h-B,native,balanced_accuracy,0.4726486825105988,0.4726486825105988,0.0,verified
+XGB-B-F2-12h-B,native,fpr,0.0549320980352502,0.05493209803525026,6.245004513516506e-17,verified
+XGB-B-F2-12h-B,native,fnr,,0.9997705369435521,,derived only
+XGB-U-F2-12h-B,native,accuracy,0.9290424769261374,0.9290424769261374,0.0,verified
+XGB-U-F2-12h-B,native,precision,0.001165900829847,0.0011659008298470612,6.114900252818245e-17,verified
+XGB-U-F2-12h-B,native,recall,0.0039008719596145,0.003900871959614502,2.168404344971009e-18,verified
+XGB-U-F2-12h-B,native,specificity,0.94442684941752,0.9444268494175199,-1.1102230246251565e-16,verified
+XGB-U-F2-12h-B,native,f1,0.0017952373409366,0.0017952373409366915,9.150666335777657e-17,verified
+XGB-U-F2-12h-B,native,balanced_accuracy,0.4741638606885672,0.4741638606885672,0.0,verified
+XGB-U-F2-12h-B,native,fpr,0.0555731505824801,0.055573150582480184,8.326672684688674e-17,verified
+XGB-U-F2-12h-B,native,fnr,,0.9960991280403855,,derived only
+XGB-B-F2-24h-A,native,accuracy,0.906264633658843,0.906264633658843,0.0,verified
+XGB-B-F2-24h-A,native,precision,0.0132215216992103,0.01322152169921038,7.979727989493313e-17,verified
+XGB-B-F2-24h-A,native,recall,0.0247820100963744,0.024782010096374485,8.326672684688674e-17,verified
+XGB-B-F2-24h-A,native,specificity,0.9365187498277212,0.9365187498277213,1.1102230246251565e-16,verified
+XGB-B-F2-24h-A,native,f1,0.0172434438989342,0.01724344389893426,6.245004513516506e-17,verified
+XGB-B-F2-24h-A,native,balanced_accuracy,0.4806503799620479,0.4806503799620479,0.0,verified
+XGB-B-F2-24h-A,native,fpr,0.0634812501722786,0.06348125017227868,8.326672684688674e-17,verified
+XGB-B-F2-24h-A,native,fnr,,0.9752179899036255,,derived only
+XGB-U-F2-24h-A,native,accuracy,0.9052176727009688,0.9052176727009689,1.1102230246251565e-16,verified
+XGB-U-F2-24h-A,native,precision,0.0144640499339815,0.014464049933981515,1.5612511283791264e-17,verified
+XGB-U-F2-24h-A,native,recall,0.0276502983019733,0.02765029830197338,7.979727989493313e-17,verified
+XGB-U-F2-24h-A,native,specificity,0.935337410267416,0.9353374102674159,-1.1102230246251565e-16,verified
+XGB-U-F2-24h-A,native,f1,0.0189928284340767,0.01899282843407676,5.898059818321144e-17,verified
+XGB-U-F2-24h-A,native,balanced_accuracy,0.4814938542846946,0.48149385428469466,5.551115123125783e-17,verified
+XGB-U-F2-24h-A,native,fpr,0.0646625897325841,0.0646625897325841,0.0,verified
+XGB-U-F2-24h-A,native,fnr,,0.9723497016980266,,derived only
+XGB-B-F2-24h-B,native,accuracy,0.9081548238541274,0.9081548238541274,0.0,verified
+XGB-B-F2-24h-B,native,precision,0.0113145181795067,0.011314518179506738,3.8163916471489756e-17,verified
+XGB-B-F2-24h-B,native,recall,0.0204222120238641,0.02042221202386416,5.898059818321144e-17,verified
+XGB-B-F2-24h-B,native,specificity,0.9386659831621286,0.9386659831621286,0.0,verified
+XGB-B-F2-24h-B,native,f1,0.0145615183246073,0.01456151832460733,2.949029909160572e-17,verified
+XGB-B-F2-24h-B,native,balanced_accuracy,0.4795440975929964,0.4795440975929964,0.0,verified
+XGB-B-F2-24h-B,native,fpr,0.0613340168378714,0.06133401683787141,6.938893903907228e-18,verified
+XGB-B-F2-24h-B,native,fnr,,0.9795777879761358,,derived only
+XGB-U-F2-24h-B,native,accuracy,0.9045751035984004,0.9045751035984003,-1.1102230246251565e-16,verified
+XGB-U-F2-24h-B,native,precision,0.0123737222786777,0.012373722278677746,4.683753385137379e-17,verified
+XGB-U-F2-24h-B,native,recall,0.0237494263423588,0.02374942634235888,7.979727989493313e-17,verified
+XGB-U-F2-24h-B,native,specificity,0.934848873203336,0.934848873203336,0.0,verified
+XGB-U-F2-24h-B,native,f1,0.0162703871094517,0.016270387109451757,5.898059818321144e-17,verified
+XGB-U-F2-24h-B,native,balanced_accuracy,0.4792991497728474,0.47929914977284743,5.551115123125783e-17,verified
+XGB-U-F2-24h-B,native,fpr,0.0651511267966639,0.06515112679666397,6.938893903907228e-17,verified
+XGB-U-F2-24h-B,native,fnr,,0.9762505736576411,,derived only
+LR-B-F1-1h-A,common,accuracy,0.995915546659041,0.995915546659041,0.0,verified
+LR-B-F1-1h-A,common,precision,0.0,0.0,0.0,verified
+LR-B-F1-1h-A,common,recall,0.0,0.0,0.0,verified
+LR-B-F1-1h-A,common,specificity,0.9976415206939848,0.9976415206939849,1.1102230246251565e-16,verified
+LR-B-F1-1h-A,common,f1,0.0,0.0,0.0,verified
+LR-B-F1-1h-A,common,balanced_accuracy,0.4988207603469924,0.49882076034699246,5.551115123125783e-17,verified
+LR-B-F1-1h-A,common,fpr,0.002358479306015,0.002358479306015077,7.719519468096792e-17,verified
+LR-B-F1-1h-A,common,fnr,,1.0,,derived only
+LR-U-F1-1h-A,common,accuracy,0.9962301019921838,0.9962301019921838,0.0,verified
+LR-U-F1-1h-A,common,precision,0.0,0.0,0.0,verified
+LR-U-F1-1h-A,common,recall,0.0,0.0,0.0,verified
+LR-U-F1-1h-A,common,specificity,0.997956621168068,0.9979566211680679,-1.1102230246251565e-16,verified
+LR-U-F1-1h-A,common,f1,0.0,0.0,0.0,verified
+LR-U-F1-1h-A,common,balanced_accuracy,0.4989783105840339,0.49897831058403397,5.551115123125783e-17,verified
+LR-U-F1-1h-A,common,fpr,0.002043378831932,0.002043378831932091,9.107298248878237e-17,verified
+LR-U-F1-1h-A,common,fnr,,1.0,,derived only
+LR-B-F1-1h-B,common,accuracy,0.9953197979220284,0.9953197979220284,0.0,verified
+LR-B-F1-1h-B,common,precision,0.0,0.0,0.0,verified
+LR-B-F1-1h-B,common,recall,0.0,0.0,0.0,verified
+LR-B-F1-1h-B,common,specificity,0.9970447394930702,0.9970447394930702,0.0,verified
+LR-B-F1-1h-B,common,f1,0.0,0.0,0.0,verified
+LR-B-F1-1h-B,common,balanced_accuracy,0.4985223697465351,0.4985223697465351,0.0,verified
+LR-B-F1-1h-B,common,fpr,0.0029552605069298,0.002955260506929823,2.2985086056692694e-17,verified
+LR-B-F1-1h-B,common,fnr,,1.0,,derived only
+LR-U-F1-1h-B,common,accuracy,0.9952435420836908,0.9952435420836908,0.0,verified
+LR-U-F1-1h-B,common,precision,0.0,0.0,0.0,verified
+LR-U-F1-1h-B,common,recall,0.0,0.0,0.0,verified
+LR-U-F1-1h-B,common,specificity,0.996968351499353,0.996968351499353,0.0,verified
+LR-U-F1-1h-B,common,f1,0.0,0.0,0.0,verified
+LR-U-F1-1h-B,common,balanced_accuracy,0.4984841757496765,0.4984841757496765,0.0,verified
+LR-U-F1-1h-B,common,fpr,0.0030316485006469,0.0030316485006469107,1.0842021724855044e-17,verified
+LR-U-F1-1h-B,common,fnr,,1.0,,derived only
+LR-B-F1-6h-A,common,accuracy,0.9871445397947164,0.9871445397947165,1.1102230246251565e-16,verified
+LR-B-F1-6h-A,common,precision,0.0,0.0,0.0,verified
+LR-B-F1-6h-A,common,recall,0.0,0.0,0.0,verified
+LR-B-F1-6h-A,common,specificity,0.99759505601819,0.9975950560181901,1.1102230246251565e-16,verified
+LR-B-F1-6h-A,common,f1,0.0,0.0,0.0,verified
+LR-B-F1-6h-A,common,balanced_accuracy,0.498797528009095,0.49879752800909505,5.551115123125783e-17,verified
+LR-B-F1-6h-A,common,fpr,0.0024049439818098,0.0024049439818098783,7.849623728795052e-17,verified
+LR-B-F1-6h-A,common,fnr,,1.0,,derived only
+LR-U-F1-6h-A,common,accuracy,0.9861445638326002,0.9861445638326002,0.0,verified
+LR-U-F1-6h-A,common,precision,0.0,0.0,0.0,verified
+LR-U-F1-6h-A,common,recall,0.0,0.0,0.0,verified
+LR-U-F1-6h-A,common,specificity,0.996584493698561,0.996584493698561,0.0,verified
+LR-U-F1-6h-A,common,f1,0.0,0.0,0.0,verified
+LR-U-F1-6h-A,common,balanced_accuracy,0.4982922468492805,0.4982922468492805,0.0,verified
+LR-U-F1-6h-A,common,fpr,0.003415506301439,0.0034155063014390794,7.936359902593892e-17,verified
+LR-U-F1-6h-A,common,fnr,,1.0,,derived only
+LR-B-F1-6h-B,common,accuracy,0.9865484002788396,0.9865484002788395,-1.1102230246251565e-16,verified
+LR-B-F1-6h-B,common,precision,0.0,0.0,0.0,verified
+LR-B-F1-6h-B,common,recall,0.0,0.0,0.0,verified
+LR-B-F1-6h-B,common,specificity,0.996992605404565,0.996992605404565,0.0,verified
+LR-B-F1-6h-B,common,f1,0.0,0.0,0.0,verified
+LR-B-F1-6h-B,common,balanced_accuracy,0.4984963027022825,0.4984963027022825,0.0,verified
+LR-B-F1-6h-B,common,fpr,0.0030073945954349,0.003007394595434979,7.892991815694472e-17,verified
+LR-B-F1-6h-B,common,fnr,,1.0,,derived only
+LR-U-F1-6h-B,common,accuracy,0.986072450181486,0.986072450181486,0.0,verified
+LR-U-F1-6h-B,common,precision,0.0,0.0,0.0,verified
+LR-U-F1-6h-B,common,recall,0.0,0.0,0.0,verified
+LR-U-F1-6h-B,common,specificity,0.9965116166082032,0.9965116166082031,-1.1102230246251565e-16,verified
+LR-U-F1-6h-B,common,f1,0.0,0.0,0.0,verified
+LR-U-F1-6h-B,common,balanced_accuracy,0.4982558083041015,0.49825580830410154,5.551115123125783e-17,verified
+LR-U-F1-6h-B,common,fpr,0.0034883833917969,0.0034883833917969545,5.4643789493269423e-17,verified
+LR-U-F1-6h-B,common,fnr,,1.0,,derived only
+LR-B-F1-12h-A,common,accuracy,0.9757415279970848,0.9757415279970849,1.1102230246251565e-16,verified
+LR-B-F1-12h-A,common,precision,0.0,0.0,0.0,verified
+LR-B-F1-12h-A,common,recall,0.0,0.0,0.0,verified
+LR-B-F1-12h-A,common,specificity,0.9968481190467918,0.9968481190467918,0.0,verified
+LR-B-F1-12h-A,common,f1,0.0,0.0,0.0,verified
+LR-B-F1-12h-A,common,balanced_accuracy,0.4984240595233959,0.4984240595233959,0.0,verified
+LR-B-F1-12h-A,common,fpr,0.0031518809532082,0.003151880953208218,1.7780915628762273e-17,verified
+LR-B-F1-12h-A,common,fnr,,1.0,,derived only
+LR-U-F1-12h-A,common,accuracy,0.975474310700838,0.9754743107008381,1.1102230246251565e-16,verified
+LR-U-F1-12h-A,common,precision,0.0,0.0,0.0,verified
+LR-U-F1-12h-A,common,recall,0.0,0.0,0.0,verified
+LR-U-F1-12h-A,common,specificity,0.9965751214839156,0.9965751214839155,-1.1102230246251565e-16,verified
+LR-U-F1-12h-A,common,f1,0.0,0.0,0.0,verified
+LR-U-F1-12h-A,common,balanced_accuracy,0.4982875607419577,0.49828756074195774,5.551115123125783e-17,verified
+LR-U-F1-12h-A,common,fpr,0.0034248785160845,0.00342487851608452,1.9949319973733282e-17,verified
+LR-U-F1-12h-A,common,fnr,,1.0,,derived only
+LR-B-F1-12h-B,common,accuracy,0.9758727073970606,0.9758727073970606,0.0,verified
+LR-B-F1-12h-B,common,precision,0.0,0.0,0.0,verified
+LR-B-F1-12h-B,common,recall,0.0,0.0,0.0,verified
+LR-B-F1-12h-B,common,specificity,0.9969821360322038,0.9969821360322038,0.0,verified
+LR-B-F1-12h-B,common,f1,0.0,0.0,0.0,verified
+LR-B-F1-12h-B,common,balanced_accuracy,0.4984910680161019,0.4984910680161019,0.0,verified
+LR-B-F1-12h-B,common,fpr,0.0030178639677962,0.0030178639677962147,1.474514954580286e-17,verified
+LR-B-F1-12h-B,common,fnr,,1.0,,derived only
+LR-U-F1-12h-B,common,accuracy,0.9754840276934288,0.9754840276934289,1.1102230246251565e-16,verified
+LR-U-F1-12h-B,common,precision,0.0,0.0,0.0,verified
+LR-U-F1-12h-B,common,recall,0.0,0.0,0.0,verified
+LR-U-F1-12h-B,common,specificity,0.99658504866802,0.9965850486680201,1.1102230246251565e-16,verified
+LR-U-F1-12h-B,common,f1,0.0,0.0,0.0,verified
+LR-U-F1-12h-B,common,balanced_accuracy,0.49829252433401,0.49829252433401006,5.551115123125783e-17,verified
+LR-U-F1-12h-B,common,fpr,0.0034149513319799,0.0034149513319799273,2.7321894746634712e-17,verified
+LR-U-F1-12h-B,common,fnr,,1.0,,derived only
+LR-B-F1-24h-A,common,accuracy,0.9617432459081048,0.9617432459081049,1.1102230246251565e-16,verified
+LR-B-F1-24h-A,common,precision,0.0,0.0,0.0,verified
+LR-B-F1-24h-A,common,recall,0.0,0.0,0.0,verified
+LR-B-F1-24h-A,common,specificity,0.9984032099574188,0.9984032099574189,1.1102230246251565e-16,verified
+LR-B-F1-24h-A,common,f1,0.0,0.0,0.0,verified
+LR-B-F1-24h-A,common,balanced_accuracy,0.4992016049787094,0.49920160497870947,5.551115123125783e-17,verified
+LR-B-F1-24h-A,common,fpr,0.001596790042581,0.0015967900425810679,6.787105599759258e-17,verified
+LR-B-F1-24h-A,common,fnr,,1.0,,derived only
+LR-U-F1-24h-A,common,accuracy,0.9608065470321436,0.9608065470321435,-1.1102230246251565e-16,verified
+LR-U-F1-24h-A,common,precision,0.0,0.0,0.0,verified
+LR-U-F1-24h-A,common,recall,0.0,0.0,0.0,verified
+LR-U-F1-24h-A,common,specificity,0.9974308057648216,0.9974308057648215,-1.1102230246251565e-16,verified
+LR-U-F1-24h-A,common,f1,0.0,0.0,0.0,verified
+LR-U-F1-24h-A,common,balanced_accuracy,0.4987154028824107,0.49871540288241073,5.551115123125783e-17,verified
+LR-U-F1-24h-A,common,fpr,0.0025691942351785,0.002569194235178513,1.3010426069826053e-17,verified
+LR-U-F1-24h-A,common,fnr,,1.0,,derived only
+LR-B-F1-24h-B,common,accuracy,0.961235456517452,0.9612354565174521,1.1102230246251565e-16,verified
+LR-B-F1-24h-B,common,precision,0.0,0.0,0.0,verified
+LR-B-F1-24h-B,common,recall,0.0,0.0,0.0,verified
+LR-B-F1-24h-B,common,specificity,0.9978760645266952,0.9978760645266951,-1.1102230246251565e-16,verified
+LR-B-F1-24h-B,common,f1,0.0,0.0,0.0,verified
+LR-B-F1-24h-B,common,balanced_accuracy,0.4989380322633475,0.49893803226334754,5.551115123125783e-17,verified
+LR-B-F1-24h-B,common,fpr,0.0021239354733049,0.002123935473304946,4.597017211338539e-17,verified
+LR-B-F1-24h-B,common,fnr,,1.0,,derived only
+LR-U-F1-24h-B,common,accuracy,0.960407217511339,0.960407217511339,0.0,verified
+LR-U-F1-24h-B,common,precision,0.0,0.0,0.0,verified
+LR-U-F1-24h-B,common,recall,0.0,0.0,0.0,verified
+LR-U-F1-24h-B,common,specificity,0.9970162545037669,0.9970162545037667,-1.1102230246251565e-16,verified
+LR-U-F1-24h-B,common,f1,0.0,0.0,0.0,verified
+LR-U-F1-24h-B,common,balanced_accuracy,0.4985081272518833,0.49850812725188337,5.551115123125783e-17,verified
+LR-U-F1-24h-B,common,fpr,0.0029837454962332,0.0029837454962332133,1.3444106938820255e-17,verified
+LR-U-F1-24h-B,common,fnr,,1.0,,derived only
+LR-B-F2-1h-A,common,accuracy,0.9944718356921156,0.9944718356921157,1.1102230246251565e-16,verified
+LR-B-F2-1h-A,common,precision,0.0,0.0,0.0,verified
+LR-B-F2-1h-A,common,recall,0.0,0.0,0.0,verified
+LR-B-F2-1h-A,common,specificity,0.9958138929680094,0.9958138929680094,0.0,verified
+LR-B-F2-1h-A,common,f1,0.0,0.0,0.0,verified
+LR-B-F2-1h-A,common,balanced_accuracy,0.4979069464840047,0.4979069464840047,0.0,verified
+LR-B-F2-1h-A,common,fpr,0.0041861070319906,0.004186107031990631,3.122502256758253e-17,verified
+LR-B-F2-1h-A,common,fnr,,1.0,,derived only
+LR-U-F2-1h-A,common,accuracy,0.9944903990376762,0.9944903990376762,0.0,verified
+LR-U-F2-1h-A,common,precision,0.0008904719501335,0.0008904719501335708,7.079840186330344e-17,verified
+LR-U-F2-1h-A,common,recall,0.0027548209366391,0.0027548209366391185,1.8648277366750676e-17,verified
+LR-U-F2-1h-A,common,specificity,0.9958287636857074,0.9958287636857074,0.0,verified
+LR-U-F2-1h-A,common,f1,0.0013458950201884,0.0013458950201884253,2.5370330836160804e-17,verified
+LR-U-F2-1h-A,common,balanced_accuracy,0.4992917923111732,0.49929179231117327,5.551115123125783e-17,verified
+LR-U-F2-1h-A,common,fpr,0.0041712363142926,0.004171236314292619,1.9081958235744878e-17,verified
+LR-U-F2-1h-A,common,fnr,,0.9972451790633609,,derived only
+LR-B-F2-1h-B,common,accuracy,0.9944272836627708,0.9944272836627709,1.1102230246251565e-16,verified
+LR-B-F2-1h-B,common,precision,0.0,0.0,0.0,verified
+LR-B-F2-1h-B,common,recall,0.0,0.0,0.0,verified
+LR-B-F2-1h-B,common,specificity,0.9957692808149152,0.9957692808149153,1.1102230246251565e-16,verified
+LR-B-F2-1h-B,common,f1,0.0,0.0,0.0,verified
+LR-B-F2-1h-B,common,balanced_accuracy,0.4978846404074576,0.49788464040745767,5.551115123125783e-17,verified
+LR-B-F2-1h-B,common,fpr,0.0042307191850846,0.00423071918508467,6.938893903907228e-17,verified
+LR-B-F2-1h-B,common,fnr,,1.0,,derived only
+LR-U-F2-1h-B,common,accuracy,0.9945015370450124,0.9945015370450124,0.0,verified
+LR-U-F2-1h-B,common,precision,0.0008928571428571,0.0008928571428571428,4.2825985813177425e-17,verified
+LR-U-F2-1h-B,common,recall,0.0027548209366391,0.0027548209366391185,1.8648277366750676e-17,verified
+LR-U-F2-1h-B,common,specificity,0.9958399167239808,0.9958399167239809,1.1102230246251565e-16,verified
+LR-U-F2-1h-B,common,f1,0.0013486176668914,0.0013486176668914363,3.621235256101585e-17,verified
+LR-U-F2-1h-B,common,balanced_accuracy,0.49929736883031,0.49929736883031,0.0,verified
+LR-U-F2-1h-B,common,fpr,0.0041600832760191,0.004160083276019109,8.673617379884035e-18,verified
+LR-U-F2-1h-B,common,fnr,,0.9972451790633609,,derived only
+LR-B-F2-6h-A,common,accuracy,0.9859720184954917,0.9859720184954915,-1.1102230246251565e-16,verified
+LR-B-F2-6h-A,common,precision,0.0006285355122564,0.0006285355122564425,4.2500725161431774e-17,verified
+LR-B-F2-6h-A,common,recall,0.0004589261128958,0.0004589261128958238,2.3798237686056822e-17,verified
+LR-B-F2-6h-A,common,specificity,0.9940321363825738,0.9940321363825738,0.0,verified
+LR-B-F2-6h-A,common,f1,0.0005305039787798,0.0005305039787798408,4.0766001685454967e-17,verified
+LR-B-F2-6h-A,common,balanced_accuracy,0.4972455312477348,0.4972455312477348,0.0,verified
+LR-B-F2-6h-A,common,fpr,0.0059678636174261,0.005967863617426162,6.158268339717665e-17,verified
+LR-B-F2-6h-A,common,fnr,,0.9995410738871042,,derived only
+LR-U-F2-6h-A,common,accuracy,0.988812610291654,0.9888126102916539,-1.1102230246251565e-16,verified
+LR-U-F2-6h-A,common,precision,0.0,0.0,0.0,verified
+LR-U-F2-6h-A,common,recall,0.0,0.0,0.0,verified
+LR-U-F2-6h-A,common,specificity,0.996899713617614,0.9968997136176139,-1.1102230246251565e-16,verified
+LR-U-F2-6h-A,common,f1,0.0,0.0,0.0,verified
+LR-U-F2-6h-A,common,balanced_accuracy,0.4984498568088069,0.49844985680880693,5.551115123125783e-17,verified
+LR-U-F2-6h-A,common,fpr,0.0031002863823861,0.0031002863823861694,6.938893903907228e-17,verified
+LR-U-F2-6h-A,common,fnr,,1.0,,derived only
+LR-B-F2-6h-B,common,accuracy,0.9850375643135298,0.9850375643135298,0.0,verified
+LR-B-F2-6h-B,common,precision,0.0,0.0,0.0,verified
+LR-B-F2-6h-B,common,recall,0.0,0.0,0.0,verified
+LR-B-F2-6h-B,common,specificity,0.9930937930465006,0.9930937930465006,0.0,verified
+LR-B-F2-6h-B,common,f1,0.0,0.0,0.0,verified
+LR-B-F2-6h-B,common,balanced_accuracy,0.4965468965232503,0.4965468965232503,0.0,verified
+LR-B-F2-6h-B,common,fpr,0.0069062069534994,0.006906206953499458,5.811323644522304e-17,verified
+LR-B-F2-6h-B,common,fnr,,1.0,,derived only
+LR-U-F2-6h-B,common,accuracy,0.9886562474404892,0.9886562474404891,-1.1102230246251565e-16,verified
+LR-U-F2-6h-B,common,precision,0.0,0.0,0.0,verified
+LR-U-F2-6h-B,common,recall,0.0,0.0,0.0,verified
+LR-U-F2-6h-B,common,specificity,0.9967420719371536,0.9967420719371535,-1.1102230246251565e-16,verified
+LR-U-F2-6h-B,common,f1,0.0,0.0,0.0,verified
+LR-U-F2-6h-B,common,balanced_accuracy,0.4983710359685767,0.49837103596857674,5.551115123125783e-17,verified
+LR-U-F2-6h-B,common,fpr,0.0032579280628464,0.0032579280628464834,8.326672684688674e-17,verified
+LR-U-F2-6h-B,common,fnr,,1.0,,derived only
+LR-B-F2-12h-A,common,accuracy,0.970888836341662,0.9708888363416621,1.1102230246251565e-16,verified
+LR-B-F2-12h-A,common,precision,0.001174398120963,0.0011743981209630064,6.5052130349130266e-18,verified
+LR-B-F2-12h-A,common,recall,0.0009178522257916,0.0009178522257916476,4.7596475372113645e-17,verified
+LR-B-F2-12h-A,common,specificity,0.987018685918594,0.987018685918594,0.0,verified
+LR-B-F2-12h-A,common,f1,0.0010303967027305,0.0010303967027305513,5.139118297581291e-17,verified
+LR-B-F2-12h-A,common,balanced_accuracy,0.4939682690721928,0.4939682690721928,0.0,verified
+LR-B-F2-12h-A,common,fpr,0.012981314081406,0.012981314081406042,4.163336342344337e-17,verified
+LR-B-F2-12h-A,common,fnr,,0.9990821477742083,,derived only
+LR-U-F2-12h-A,common,accuracy,0.9754341714616012,0.9754341714616012,0.0,verified
+LR-U-F2-12h-A,common,precision,0.0040816326530612,0.004081632653061225,2.5153490401663703e-17,verified
+LR-U-F2-12h-A,common,recall,0.0020651675080312,0.002065167508031207,6.938893903907228e-18,verified
+LR-U-F2-12h-A,common,specificity,0.9916205274183516,0.9916205274183516,0.0,verified
+LR-U-F2-12h-A,common,f1,0.0027426481791863,0.0027426481791863475,4.7704895589362195e-17,verified
+LR-U-F2-12h-A,common,balanced_accuracy,0.4968428474631914,0.4968428474631914,0.0,verified
+LR-U-F2-12h-A,common,fpr,0.0083794725816483,0.008379472581648345,4.5102810375396984e-17,verified
+LR-U-F2-12h-A,common,fnr,,0.9979348324919688,,derived only
+LR-B-F2-12h-B,common,accuracy,0.90170665885965,0.9017066588596501,1.1102230246251565e-16,verified
+LR-B-F2-12h-B,common,precision,4.580432392817882e-05,4.580432392817882e-05,0.0,verified
+LR-B-F2-12h-B,common,recall,0.0002294630564479,0.0002294630564479119,1.1899118843028411e-17,verified
+LR-B-F2-12h-B,common,specificity,0.9166975109608538,0.9166975109608538,0.0,verified
+LR-B-F2-12h-B,common,f1,7.636502481863306e-05,7.636502481863306e-05,0.0,verified
+LR-B-F2-12h-B,common,balanced_accuracy,0.4584634870086508,0.45846348700865086,5.551115123125783e-17,verified
+LR-B-F2-12h-B,common,fpr,0.0833024890391461,0.08330248903914618,8.326672684688674e-17,verified
+LR-B-F2-12h-B,common,fnr,,0.9997705369435521,,derived only
+LR-U-F2-12h-B,common,accuracy,0.9744432808987076,0.9744432808987077,1.1102230246251565e-16,verified
+LR-U-F2-12h-B,common,precision,0.015804030027657,0.015804030027657054,5.551115123125783e-17,verified
+LR-U-F2-12h-B,common,recall,0.0091785222579164,0.009178522257916476,7.632783294297951e-17,verified
+LR-U-F2-12h-B,common,specificity,0.9904948696717276,0.9904948696717277,1.1102230246251565e-16,verified
+LR-U-F2-12h-B,common,f1,0.0116127159239367,0.011612715923936711,1.0408340855860843e-17,verified
+LR-U-F2-12h-B,common,balanced_accuracy,0.4998366959648221,0.4998366959648221,0.0,verified
+LR-U-F2-12h-B,common,fpr,0.0095051303282723,0.009505130328272325,2.42861286636753e-17,verified
+LR-U-F2-12h-B,common,fnr,,0.9908214777420835,,derived only
+LR-B-F2-24h-A,common,accuracy,0.947470750368837,0.947470750368837,0.0,verified
+LR-B-F2-24h-A,common,precision,0.0134537766673073,0.013453776667307323,2.2551405187698492e-17,verified
+LR-B-F2-24h-A,common,recall,0.0080312069756769,0.008031206975676917,1.734723475976807e-17,verified
+LR-B-F2-24h-A,common,specificity,0.9797590646503282,0.9797590646503282,0.0,verified
+LR-B-F2-24h-A,common,f1,0.010058193835764,0.010058193835764064,6.418476861114186e-17,verified
+LR-B-F2-24h-A,common,balanced_accuracy,0.4938951358130026,0.4938951358130026,0.0,verified
+LR-B-F2-24h-A,common,fpr,0.0202409353496717,0.02024093534967172,2.0816681711721685e-17,verified
+LR-B-F2-24h-A,common,fnr,,0.9919687930243231,,derived only
+LR-U-F2-24h-A,common,accuracy,0.959498457937334,0.9594984579373339,-1.1102230246251565e-16,verified
+LR-U-F2-24h-A,common,precision,0.0026068821689259,0.0026068821689259644,6.418476861114186e-17,verified
+LR-U-F2-24h-A,common,recall,0.0005736576411197,0.0005736576411197798,7.979727989493313e-17,verified
+LR-U-F2-24h-A,common,specificity,0.9924564758768905,0.9924564758768903,-1.1102230246251565e-16,verified
+LR-U-F2-24h-A,common,f1,0.000940379913485,0.000940379913485048,4.8030156241107846e-17,verified
+LR-U-F2-24h-A,common,balanced_accuracy,0.4965150667590051,0.4965150667590051,0.0,verified
+LR-U-F2-24h-A,common,fpr,0.0075435241231096,0.007543524123109682,8.239936510889834e-17,verified
+LR-U-F2-24h-A,common,fnr,,0.9994263423588802,,derived only
+LR-B-F2-24h-B,common,accuracy,0.8809237889375588,0.8809237889375588,0.0,verified
+LR-B-F2-24h-B,common,precision,0.0009750476443735,0.0009750476443735319,3.187554387107383e-17,verified
+LR-B-F2-24h-B,common,recall,0.002524093620927,0.0025240936209270305,3.0357660829594124e-17,verified
+LR-B-F2-24h-B,common,specificity,0.9111141781186538,0.9111141781186538,0.0,verified
+LR-B-F2-24h-B,common,f1,0.0014066945874228,0.0014066945874228716,7.155734338404329e-17,verified
+LR-B-F2-24h-B,common,balanced_accuracy,0.4568191358697904,0.4568191358697904,0.0,verified
+LR-B-F2-24h-B,common,fpr,0.0888858218813462,0.08888582188134624,4.163336342344337e-17,verified
+LR-B-F2-24h-B,common,fnr,,0.997475906379073,,derived only
+LR-U-F2-24h-B,common,accuracy,0.9588732458798906,0.9588732458798906,0.0,verified
+LR-U-F2-24h-B,common,precision,0.0052531041069723,0.0052531041069723014,1.734723475976807e-18,verified
+LR-U-F2-24h-B,common,recall,0.0012620468104635,0.0012620468104635153,1.5178830414797062e-17,verified
+LR-U-F2-24h-B,common,specificity,0.9917861156568544,0.9917861156568545,1.1102230246251565e-16,verified
+LR-U-F2-24h-B,common,f1,0.0020351526364477,0.0020351526364477336,3.382710778154774e-17,verified
+LR-U-F2-24h-B,common,balanced_accuracy,0.496524081233659,0.496524081233659,0.0,verified
+LR-U-F2-24h-B,common,fpr,0.0082138843431455,0.008213884343145567,6.765421556309548e-17,verified
+LR-U-F2-24h-B,common,fnr,,0.9987379531895365,,derived only
+RF-B-F1-1h-A,common,accuracy,0.9977599847488324,0.9977599847488323,-1.1102230246251565e-16,verified
+RF-B-F1-1h-A,common,precision,0.0,0.0,0.0,verified
+RF-B-F1-1h-A,common,recall,0.0,0.0,0.0,verified
+RF-B-F1-1h-A,common,specificity,0.999489155292017,0.999489155292017,0.0,verified
+RF-B-F1-1h-A,common,f1,0.0,0.0,0.0,verified
+RF-B-F1-1h-A,common,balanced_accuracy,0.4997445776460085,0.4997445776460085,0.0,verified
+RF-B-F1-1h-A,common,fpr,0.000510844707983,0.0005108447079830228,2.2768245622195593e-17,verified
+RF-B-F1-1h-A,common,fnr,,1.0,,derived only
+RF-U-F1-1h-A,common,accuracy,0.9977695167286246,0.9977695167286246,0.0,verified
+RF-U-F1-1h-A,common,precision,0.0,0.0,0.0,verified
+RF-U-F1-1h-A,common,recall,0.0,0.0,0.0,verified
+RF-U-F1-1h-A,common,specificity,0.9994987037912316,0.9994987037912316,0.0,verified
+RF-U-F1-1h-A,common,f1,0.0,0.0,0.0,verified
+RF-U-F1-1h-A,common,balanced_accuracy,0.4997493518956158,0.4997493518956158,0.0,verified
+RF-U-F1-1h-A,common,fpr,0.0005012962087683,0.0005012962087683868,8.68445940160889e-17,verified
+RF-U-F1-1h-A,common,fnr,,1.0,,derived only
+RF-B-F1-1h-B,common,accuracy,0.9979935182537412,0.9979935182537413,1.1102230246251565e-16,verified
+RF-B-F1-1h-B,common,precision,0.0,0.0,0.0,verified
+RF-B-F1-1h-B,common,recall,0.0,0.0,0.0,verified
+RF-B-F1-1h-B,common,specificity,0.9997230935227756,0.9997230935227756,0.0,verified
+RF-B-F1-1h-B,common,f1,0.0,0.0,0.0,verified
+RF-B-F1-1h-B,common,balanced_accuracy,0.4998615467613878,0.4998615467613878,0.0,verified
+RF-B-F1-1h-B,common,fpr,0.0002769064772244,0.00027690647722444225,4.22296746183104e-17,verified
+RF-B-F1-1h-B,common,fnr,,1.0,,derived only
+RF-U-F1-1h-B,common,accuracy,0.997883900486131,0.997883900486131,0.0,verified
+RF-U-F1-1h-B,common,precision,0.0,0.0,0.0,verified
+RF-U-F1-1h-B,common,recall,0.0,0.0,0.0,verified
+RF-U-F1-1h-B,common,specificity,0.9996132857818072,0.9996132857818072,0.0,verified
+RF-U-F1-1h-B,common,f1,0.0,0.0,0.0,verified
+RF-U-F1-1h-B,common,balanced_accuracy,0.4998066428909036,0.4998066428909036,0.0,verified
+RF-U-F1-1h-B,common,fpr,0.0003867142181927,0.00038671421819275555,5.55653613398821e-17,verified
+RF-U-F1-1h-B,common,fnr,,1.0,,derived only
+RF-B-F1-6h-A,common,accuracy,0.9890194947236846,0.9890194947236846,0.0,verified
+RF-B-F1-6h-A,common,precision,0.0,0.0,0.0,verified
+RF-B-F1-6h-A,common,recall,0.0,0.0,0.0,verified
+RF-B-F1-6h-A,common,specificity,0.9994898603674948,0.9994898603674949,1.1102230246251565e-16,verified
+RF-B-F1-6h-A,common,f1,0.0,0.0,0.0,verified
+RF-B-F1-6h-A,common,balanced_accuracy,0.4997449301837474,0.49974493018374744,5.551115123125783e-17,verified
+RF-B-F1-6h-A,common,fpr,0.0005101396325051,0.0005101396325051257,2.5695591487906455e-17,verified
+RF-B-F1-6h-A,common,fnr,,1.0,,derived only
+RF-U-F1-6h-A,common,accuracy,0.9890194947236846,0.9890194947236846,0.0,verified
+RF-U-F1-6h-A,common,precision,0.0,0.0,0.0,verified
+RF-U-F1-6h-A,common,recall,0.0,0.0,0.0,verified
+RF-U-F1-6h-A,common,specificity,0.9994898603674948,0.9994898603674949,1.1102230246251565e-16,verified
+RF-U-F1-6h-A,common,f1,0.0,0.0,0.0,verified
+RF-U-F1-6h-A,common,balanced_accuracy,0.4997449301837474,0.49974493018374744,5.551115123125783e-17,verified
+RF-U-F1-6h-A,common,fpr,0.0005101396325051,0.0005101396325051257,2.5695591487906455e-17,verified
+RF-U-F1-6h-A,common,fnr,,1.0,,derived only
+RF-B-F1-6h-B,common,accuracy,0.9892454508305089,0.9892454508305089,0.0,verified
+RF-B-F1-6h-B,common,precision,0.0,0.0,0.0,verified
+RF-B-F1-6h-B,common,recall,0.0,0.0,0.0,verified
+RF-B-F1-6h-B,common,specificity,0.9997182085839496,0.9997182085839496,0.0,verified
+RF-B-F1-6h-B,common,f1,0.0,0.0,0.0,verified
+RF-B-F1-6h-B,common,balanced_accuracy,0.4998591042919748,0.4998591042919748,0.0,verified
+RF-B-F1-6h-B,common,fpr,0.0002817914160504,0.00028179141605045037,5.036119091195168e-17,verified
+RF-B-F1-6h-B,common,fnr,,1.0,,derived only
+RF-U-F1-6h-B,common,accuracy,0.9891348765654672,0.9891348765654672,0.0,verified
+RF-U-F1-6h-B,common,precision,0.0,0.0,0.0,verified
+RF-U-F1-6h-B,common,recall,0.0,0.0,0.0,verified
+RF-U-F1-6h-B,common,specificity,0.9996064637120676,0.9996064637120675,-1.1102230246251565e-16,verified
+RF-U-F1-6h-B,common,f1,0.0,0.0,0.0,verified
+RF-U-F1-6h-B,common,balanced_accuracy,0.4998032318560337,0.49980323185603376,5.551115123125783e-17,verified
+RF-U-F1-6h-B,common,fpr,0.0003935362879325,0.0003935362879325255,2.553296116203363e-17,verified
+RF-U-F1-6h-B,common,fnr,,1.0,,derived only
+RF-B-F1-12h-A,common,accuracy,0.9783068140410542,0.9783068140410542,0.0,verified
+RF-B-F1-12h-A,common,precision,0.0,0.0,0.0,verified
+RF-B-F1-12h-A,common,recall,0.0,0.0,0.0,verified
+RF-B-F1-12h-A,common,specificity,0.9994688956504044,0.9994688956504043,-1.1102230246251565e-16,verified
+RF-B-F1-12h-A,common,f1,0.0,0.0,0.0,verified
+RF-B-F1-12h-A,common,balanced_accuracy,0.4997344478252021,0.49973444782520215,5.551115123125783e-17,verified
+RF-B-F1-12h-A,common,fpr,0.0005311043495957,0.0005311043495957155,1.5504091066542713e-17,verified
+RF-B-F1-12h-A,common,fnr,,1.0,,derived only
+RF-U-F1-12h-A,common,accuracy,0.9783165310336452,0.9783165310336451,-1.1102230246251565e-16,verified
+RF-U-F1-12h-A,common,precision,0.0,0.0,0.0,verified
+RF-U-F1-12h-A,common,recall,0.0,0.0,0.0,verified
+RF-U-F1-12h-A,common,specificity,0.9994788228345088,0.9994788228345088,0.0,verified
+RF-U-F1-12h-A,common,f1,0.0,0.0,0.0,verified
+RF-U-F1-12h-A,common,balanced_accuracy,0.4997394114172544,0.4997394114172544,0.0,verified
+RF-U-F1-12h-A,common,fpr,0.0005211771654911,0.0005211771654911226,2.2551405187698492e-17,verified
+RF-U-F1-12h-A,common,fnr,,1.0,,derived only
+RF-B-F1-12h-B,common,accuracy,0.9785448803595288,0.9785448803595287,-1.1102230246251565e-16,verified
+RF-B-F1-12h-B,common,precision,0.0,0.0,0.0,verified
+RF-B-F1-12h-B,common,recall,0.0,0.0,0.0,verified
+RF-B-F1-12h-B,common,specificity,0.9997121116609669,0.9997121116609669,0.0,verified
+RF-B-F1-12h-B,common,f1,0.0,0.0,0.0,verified
+RF-B-F1-12h-B,common,balanced_accuracy,0.4998560558304834,0.4998560558304834,0.0,verified
+RF-B-F1-12h-B,common,fpr,0.0002878883390331,0.00028788833903319153,9.150666335777657e-17,verified
+RF-B-F1-12h-B,common,fnr,,1.0,,derived only
+RF-U-F1-12h-B,common,accuracy,0.9784331349447346,0.9784331349447346,0.0,verified
+RF-U-F1-12h-B,common,precision,0.0,0.0,0.0,verified
+RF-U-F1-12h-B,common,recall,0.0,0.0,0.0,verified
+RF-U-F1-12h-B,common,specificity,0.999597949043764,0.999597949043764,0.0,verified
+RF-U-F1-12h-B,common,f1,0.0,0.0,0.0,verified
+RF-U-F1-12h-B,common,balanced_accuracy,0.499798974521882,0.499798974521882,0.0,verified
+RF-U-F1-12h-B,common,fpr,0.000402050956236,0.0004020509562360089,8.890457814381136e-18,verified
+RF-U-F1-12h-B,common,fnr,,1.0,,derived only
+RF-B-F1-24h-A,common,accuracy,0.9549842240189312,0.9549842240189311,-1.1102230246251565e-16,verified
+RF-B-F1-24h-A,common,precision,0.0,0.0,0.0,verified
+RF-B-F1-24h-A,common,recall,0.0,0.0,0.0,verified
+RF-B-F1-24h-A,common,specificity,0.9913865460203078,0.9913865460203078,0.0,verified
+RF-B-F1-24h-A,common,f1,0.0,0.0,0.0,verified
+RF-B-F1-24h-A,common,balanced_accuracy,0.4956932730101539,0.4956932730101539,0.0,verified
+RF-B-F1-24h-A,common,fpr,0.0086134539796921,0.008613453979692105,5.204170427930421e-18,verified
+RF-B-F1-24h-A,common,fnr,,1.0,,derived only
+RF-U-F1-24h-A,common,accuracy,0.955516663380004,0.955516663380004,0.0,verified
+RF-U-F1-24h-A,common,precision,0.0,0.0,0.0,verified
+RF-U-F1-24h-A,common,recall,0.0,0.0,0.0,verified
+RF-U-F1-24h-A,common,specificity,0.9919392810350476,0.9919392810350475,-1.1102230246251565e-16,verified
+RF-U-F1-24h-A,common,f1,0.0,0.0,0.0,verified
+RF-U-F1-24h-A,common,balanced_accuracy,0.4959696405175237,0.49596964051752374,5.551115123125783e-17,verified
+RF-U-F1-24h-A,common,fpr,0.0080607189649525,0.008060718964952506,6.938893903907228e-18,verified
+RF-U-F1-24h-A,common,fnr,,1.0,,derived only
+RF-B-F1-24h-B,common,accuracy,0.9570548215342142,0.9570548215342142,0.0,verified
+RF-B-F1-24h-B,common,precision,0.0,0.0,0.0,verified
+RF-B-F1-24h-B,common,recall,0.0,0.0,0.0,verified
+RF-B-F1-24h-B,common,specificity,0.9935360710776284,0.9935360710776285,1.1102230246251565e-16,verified
+RF-B-F1-24h-B,common,f1,0.0,0.0,0.0,verified
+RF-B-F1-24h-B,common,balanced_accuracy,0.4967680355388142,0.49676803553881427,5.551115123125783e-17,verified
+RF-B-F1-24h-B,common,fpr,0.0064639289223714,0.006463928922371438,3.8163916471489756e-17,verified
+RF-B-F1-24h-B,common,fnr,,1.0,,derived only
+RF-U-F1-24h-B,common,accuracy,0.95700059159929,0.9570005915992901,1.1102230246251565e-16,verified
+RF-U-F1-24h-B,common,precision,0.0,0.0,0.0,verified
+RF-U-F1-24h-B,common,recall,0.0,0.0,0.0,verified
+RF-U-F1-24h-B,common,specificity,0.993479773992794,0.993479773992794,0.0,verified
+RF-U-F1-24h-B,common,f1,0.0,0.0,0.0,verified
+RF-U-F1-24h-B,common,balanced_accuracy,0.496739886996397,0.496739886996397,0.0,verified
+RF-U-F1-24h-B,common,fpr,0.006520226007206,0.006520226007206027,2.688821387764051e-17,verified
+RF-U-F1-24h-B,common,fnr,,1.0,,derived only
+RF-B-F2-1h-A,common,accuracy,0.9586297280841144,0.9586297280841143,-1.1102230246251565e-16,verified
+RF-B-F2-1h-A,common,precision,0.0028592510606899,0.0028592510606899094,9.540979117872439e-18,verified
+RF-B-F2-1h-A,common,recall,0.0853994490358126,0.08539944903581267,6.938893903907228e-17,verified
+RF-B-F2-1h-A,common,specificity,0.9598081677416956,0.9598081677416956,0.0,verified
+RF-B-F2-1h-A,common,f1,0.0055332440874609,0.005533244087460955,5.4643789493269423e-17,verified
+RF-B-F2-1h-A,common,balanced_accuracy,0.5226038083887542,0.5226038083887542,0.0,verified
+RF-B-F2-1h-A,common,fpr,0.0401918322583043,0.04019183225830437,6.938893903907228e-17,verified
+RF-B-F2-1h-A,common,fnr,,0.9146005509641874,,derived only
+RF-U-F2-1h-A,common,accuracy,0.9696897693689948,0.9696897693689948,0.0,verified
+RF-U-F2-1h-A,common,precision,0.0106636557521013,0.010663655752101367,6.591949208711867e-17,verified
+RF-U-F2-1h-A,common,recall,0.234159779614325,0.23415977961432508,8.326672684688674e-17,verified
+RF-U-F2-1h-A,common,specificity,0.9706823800583676,0.9706823800583676,0.0,verified
+RF-U-F2-1h-A,common,f1,0.0203983681305495,0.020398368130549557,5.898059818321144e-17,verified
+RF-U-F2-1h-A,common,balanced_accuracy,0.6024210798363463,0.6024210798363463,0.0,verified
+RF-U-F2-1h-A,common,fpr,0.0293176199416324,0.02931761994163243,3.122502256758253e-17,verified
+RF-U-F2-1h-A,common,fnr,,0.7658402203856749,,derived only
+RF-B-F2-1h-B,common,accuracy,0.9668792788511515,0.9668792788511517,1.1102230246251565e-16,verified
+RF-B-F2-1h-B,common,precision,0.0023261223540358,0.0023261223540358223,2.211772431870429e-17,verified
+RF-B-F2-1h-B,common,recall,0.0550964187327823,0.05509641873278237,6.938893903907228e-17,verified
+RF-B-F2-1h-B,common,specificity,0.9681097458966114,0.9681097458966114,0.0,verified
+RF-B-F2-1h-B,common,f1,0.0044637875237138,0.004463787523713871,7.112366251504909e-17,verified
+RF-B-F2-1h-B,common,balanced_accuracy,0.5116030823146969,0.5116030823146969,0.0,verified
+RF-B-F2-1h-B,common,fpr,0.0318902541033886,0.031890254103388666,6.245004513516506e-17,verified
+RF-B-F2-1h-B,common,fnr,,0.9449035812672176,,derived only
+RF-U-F2-1h-B,common,accuracy,0.9031698768878924,0.9031698768878923,-1.1102230246251565e-16,verified
+RF-U-F2-1h-B,common,precision,0.002822455923291,0.002822455923291061,6.114900252818245e-17,verified
+RF-U-F2-1h-B,common,recall,0.2011019283746556,0.20110192837465565,5.551115123125783e-17,verified
+RF-U-F2-1h-B,common,specificity,0.9041173299626372,0.9041173299626373,1.1102230246251565e-16,verified
+RF-U-F2-1h-B,common,f1,0.0055667823235596,0.0055667823235596905,9.020562075079397e-17,verified
+RF-U-F2-1h-B,common,balanced_accuracy,0.5526096291686464,0.5526096291686464,0.0,verified
+RF-U-F2-1h-B,common,fpr,0.0958826700373626,0.09588267003736267,6.938893903907228e-17,verified
+RF-U-F2-1h-B,common,fnr,,0.7988980716253443,,derived only
+RF-B-F2-6h-A,common,accuracy,0.9274699746096512,0.9274699746096513,1.1102230246251565e-16,verified
+RF-B-F2-6h-A,common,precision,0.0088003179469709,0.008800317946970988,8.847089727481716e-17,verified
+RF-B-F2-6h-A,common,recall,0.0711335474988526,0.07113354749885269,8.326672684688674e-17,verified
+RF-B-F2-6h-A,common,specificity,0.9344736081553296,0.9344736081553296,0.0,verified
+RF-B-F2-6h-A,common,f1,0.0156628940986257,0.01566289409862571,6.938893903907228e-18,verified
+RF-B-F2-6h-A,common,balanced_accuracy,0.5028035778270912,0.5028035778270912,0.0,verified
+RF-B-F2-6h-A,common,fpr,0.0655263918446703,0.06552639184467039,9.71445146547012e-17,verified
+RF-B-F2-6h-A,common,fnr,,0.9288664525011473,,derived only
+RF-U-F2-6h-A,common,accuracy,0.9345695926375436,0.9345695926375435,-1.1102230246251565e-16,verified
+RF-U-F2-6h-A,common,precision,0.0138923970699671,0.013892397069967163,6.245004513516506e-17,verified
+RF-U-F2-6h-A,common,recall,0.1009637448370812,0.10096374483708123,2.7755575615628914e-17,verified
+RF-U-F2-6h-A,common,specificity,0.9413873218555175,0.9413873218555177,1.1102230246251565e-16,verified
+RF-U-F2-6h-A,common,f1,0.0244240910352484,0.024424091035248403,3.469446951953614e-18,verified
+RF-U-F2-6h-A,common,balanced_accuracy,0.5211755333462994,0.5211755333462994,0.0,verified
+RF-U-F2-6h-A,common,fpr,0.0586126781444823,0.05861267814448235,4.85722573273506e-17,verified
+RF-U-F2-6h-A,common,fnr,,0.8990362551629187,,derived only
+RF-B-F2-6h-B,common,accuracy,0.946255854299606,0.9462558542996061,1.1102230246251565e-16,verified
+RF-B-F2-6h-B,common,precision,0.0043671653861706,0.004367165386170643,4.336808689942018e-17,verified
+RF-B-F2-6h-B,common,recall,0.0247820100963744,0.024782010096374485,8.326672684688674e-17,verified
+RF-B-F2-6h-B,common,specificity,0.9537922207584066,0.9537922207584066,0.0,verified
+RF-B-F2-6h-B,common,f1,0.0074257425742574,0.007425742574257425,2.5153490401663703e-17,verified
+RF-B-F2-6h-B,common,balanced_accuracy,0.4892871154273905,0.48928711542739056,5.551115123125783e-17,verified
+RF-B-F2-6h-B,common,fpr,0.0462077792415933,0.04620777924159338,8.326672684688674e-17,verified
+RF-B-F2-6h-B,common,fnr,,0.9752179899036255,,derived only
+RF-U-F2-6h-B,common,accuracy,0.9427525818485069,0.9427525818485067,-1.1102230246251565e-16,verified
+RF-U-F2-6h-B,common,precision,0.0108953453898606,0.010895345389860658,5.898059818321144e-17,verified
+RF-U-F2-6h-B,common,recall,0.067462138595686,0.06746213859568609,8.326672684688674e-17,verified
+RF-U-F2-6h-B,common,specificity,0.9499112327204076,0.9499112327204075,-1.1102230246251565e-16,verified
+RF-U-F2-6h-B,common,f1,0.0187607682981303,0.018760768298130306,6.938893903907228e-18,verified
+RF-U-F2-6h-B,common,balanced_accuracy,0.5086866856580468,0.5086866856580468,0.0,verified
+RF-U-F2-6h-B,common,fpr,0.0500887672795925,0.050088767279592536,3.469446951953614e-17,verified
+RF-U-F2-6h-B,common,fnr,,0.9325378614043139,,derived only
+RF-B-F2-12h-A,common,accuracy,0.9297368509948316,0.9297368509948316,0.0,verified
+RF-B-F2-12h-A,common,precision,0.0008341443069651,0.000834144306965105,4.9873299934333204e-18,verified
+RF-B-F2-12h-A,common,recall,0.0027535566773749,0.0027535566773749425,4.2500725161431774e-17,verified
+RF-B-F2-12h-A,common,specificity,0.945151849322125,0.945151849322125,0.0,verified
+RF-B-F2-12h-A,common,f1,0.0012804097311139,0.0012804097311139564,5.637851296924623e-17,verified
+RF-B-F2-12h-A,common,balanced_accuracy,0.47395270299975,0.47395270299975,0.0,verified
+RF-B-F2-12h-A,common,fpr,0.0548481506778749,0.054848150677874914,1.3877787807814457e-17,verified
+RF-B-F2-12h-A,common,fnr,,0.997246443322625,,derived only
+RF-U-F2-12h-A,common,accuracy,0.9181839678410972,0.9181839678410972,0.0,verified
+RF-U-F2-12h-A,common,precision,0.00279393317368,0.002793933173680009,9.107298248878237e-18,verified
+RF-U-F2-12h-A,common,recall,0.0112436897659476,0.011243689765947683,8.326672684688674e-17,verified
+RF-U-F2-12h-A,common,specificity,0.9332656666755702,0.9332656666755702,0.0,verified
+RF-U-F2-12h-A,common,f1,0.0044757033248081,0.004475703324808184,8.413408858487514e-17,verified
+RF-U-F2-12h-A,common,balanced_accuracy,0.4722546782207589,0.47225467822075895,5.551115123125783e-17,verified
+RF-U-F2-12h-A,common,fpr,0.0667343333244298,0.06673433332442982,2.7755575615628914e-17,verified
+RF-U-F2-12h-A,common,fnr,,0.9887563102340523,,derived only
+RF-B-F2-12h-B,common,accuracy,0.932979765564301,0.932979765564301,0.0,verified
+RF-B-F2-12h-B,common,precision,0.0007397544015386,0.0007397544015386891,8.912141857830846e-17,verified
+RF-B-F2-12h-B,common,recall,0.0022946305644791,0.002294630564479119,1.9081958235744878e-17,verified
+RF-B-F2-12h-B,common,specificity,0.9484563225715366,0.9484563225715366,0.0,verified
+RF-B-F2-12h-B,common,f1,0.0011188185276348,0.0011188185276348177,1.7780915628762273e-17,verified
+RF-B-F2-12h-B,common,balanced_accuracy,0.4753754765680078,0.4753754765680078,0.0,verified
+RF-B-F2-12h-B,common,fpr,0.0515436774284635,0.0515436774284635,0.0,verified
+RF-B-F2-12h-B,common,fnr,,0.9977053694355209,,derived only
+RF-U-F2-12h-B,common,accuracy,0.9273572122945496,0.9273572122945497,1.1102230246251565e-16,verified
+RF-U-F2-12h-B,common,precision,0.0045592705167173,0.004559270516717325,2.5153490401663703e-17,verified
+RF-U-F2-12h-B,common,recall,0.0158329508949059,0.01583295089490592,1.734723475976807e-17,verified
+RF-U-F2-12h-B,common,specificity,0.9425151391427448,0.9425151391427449,1.1102230246251565e-16,verified
+RF-U-F2-12h-B,common,f1,0.0070798276215883,0.007079827621588344,4.336808689942018e-17,verified
+RF-U-F2-12h-B,common,balanced_accuracy,0.4791740450188254,0.4791740450188254,0.0,verified
+RF-U-F2-12h-B,common,fpr,0.0574848608572551,0.05748486085725515,4.85722573273506e-17,verified
+RF-U-F2-12h-B,common,fnr,,0.9841670491050941,,derived only
+RF-B-F2-24h-A,common,accuracy,0.9000880634056521,0.9000880634056521,0.0,verified
+RF-B-F2-24h-A,common,precision,0.0167955801104972,0.016795580110497237,3.8163916471489756e-17,verified
+RF-B-F2-24h-A,common,recall,0.0348783845800826,0.034878384580082605,6.938893903907228e-18,verified
+RF-B-F2-24h-A,common,specificity,0.9298251148484789,0.9298251148484789,0.0,verified
+RF-B-F2-24h-A,common,f1,0.0226730310262529,0.022673031026252982,8.326672684688674e-17,verified
+RF-B-F2-24h-A,common,balanced_accuracy,0.4823517497142807,0.48235174971428074,5.551115123125783e-17,verified
+RF-B-F2-24h-A,common,fpr,0.0701748851515211,0.07017488515152112,2.7755575615628914e-17,verified
+RF-B-F2-24h-A,common,fnr,,0.9651216154199174,,derived only
+RF-U-F2-24h-A,common,accuracy,0.8926160168654764,0.8926160168654764,0.0,verified
+RF-U-F2-24h-A,common,precision,0.0201302545885139,0.020130254588513915,1.3877787807814457e-17,verified
+RF-U-F2-24h-A,common,recall,0.046810463515374,0.046810463515374025,2.7755575615628914e-17,verified
+RF-U-F2-24h-A,common,specificity,0.9216861531181608,0.9216861531181608,0.0,verified
+RF-U-F2-24h-A,common,f1,0.0281534639801269,0.028153463980126966,6.591949208711867e-17,verified
+RF-U-F2-24h-A,common,balanced_accuracy,0.4842483083167674,0.4842483083167674,0.0,verified
+RF-U-F2-24h-A,common,fpr,0.0783138468818391,0.07831384688183915,5.551115123125783e-17,verified
+RF-U-F2-24h-A,common,fnr,,0.953189536484626,,derived only
+RF-B-F2-24h-B,common,accuracy,0.9061915055030098,0.9061915055030098,0.0,verified
+RF-B-F2-24h-B,common,precision,0.0229933361349582,0.022993336134958277,7.632783294297951e-17,verified
+RF-B-F2-24h-B,common,recall,0.0439421753097751,0.04394217530977513,2.7755575615628914e-17,verified
+RF-B-F2-24h-B,common,specificity,0.935826810465506,0.935826810465506,0.0,verified
+RF-B-F2-24h-B,common,f1,0.0301895715918496,0.030189571591849602,3.469446951953614e-18,verified
+RF-B-F2-24h-B,common,balanced_accuracy,0.4898844928876406,0.4898844928876406,0.0,verified
+RF-B-F2-24h-B,common,fpr,0.0641731895344939,0.06417318953449398,8.326672684688674e-17,verified
+RF-B-F2-24h-B,common,fnr,,0.9560578246902248,,derived only
+RF-U-F2-24h-B,common,accuracy,0.8978655107868141,0.8978655107868141,0.0,verified
+RF-U-F2-24h-B,common,precision,0.0226084200517669,0.022608420051766942,4.163336342344337e-17,verified
+RF-U-F2-24h-B,common,recall,0.0491050940798531,0.04910509407985315,4.85722573273506e-17,verified
+RF-U-F2-24h-B,common,specificity,0.927037204992212,0.927037204992212,0.0,verified
+RF-U-F2-24h-B,common,f1,0.0309617680037617,0.03096176800376171,1.0408340855860843e-17,verified
+RF-U-F2-24h-B,common,balanced_accuracy,0.4880711495360326,0.4880711495360326,0.0,verified
+RF-U-F2-24h-B,common,fpr,0.072962795007788,0.072962795007788,0.0,verified
+RF-U-F2-24h-B,common,fnr,,0.9508949059201468,,derived only
+XGB-B-F1-1h-A,common,accuracy,0.9980650081021828,0.9980650081021828,0.0,verified
+XGB-B-F1-1h-A,common,precision,0.0,0.0,0.0,verified
+XGB-B-F1-1h-A,common,recall,0.0,0.0,0.0,verified
+XGB-B-F1-1h-A,common,specificity,0.9997947072668854,0.9997947072668854,0.0,verified
+XGB-B-F1-1h-A,common,f1,0.0,0.0,0.0,verified
+XGB-B-F1-1h-A,common,balanced_accuracy,0.4998973536334427,0.4998973536334427,0.0,verified
+XGB-B-F1-1h-A,common,fpr,0.0002052927331146,0.00020529273311467271,7.272286071946521e-17,verified
+XGB-B-F1-1h-A,common,fnr,,1.0,,derived only
+XGB-U-F1-1h-A,common,accuracy,0.9976646649509104,0.9976646649509103,-1.1102230246251565e-16,verified
+XGB-U-F1-1h-A,common,precision,0.0,0.0,0.0,verified
+XGB-U-F1-1h-A,common,recall,0.0,0.0,0.0,verified
+XGB-U-F1-1h-A,common,specificity,0.9993936702998706,0.9993936702998706,0.0,verified
+XGB-U-F1-1h-A,common,f1,0.0,0.0,0.0,verified
+XGB-U-F1-1h-A,common,balanced_accuracy,0.4996968351499353,0.4996968351499353,0.0,verified
+XGB-U-F1-1h-A,common,fpr,0.0006063297001293,0.0006063297001293822,8.218252467440124e-17,verified
+XGB-U-F1-1h-A,common,fnr,,1.0,,derived only
+XGB-B-F1-1h-B,common,accuracy,0.996849680678677,0.996849680678677,0.0,verified
+XGB-B-F1-1h-B,common,precision,0.0033333333333333,0.0033333333333333335,3.3393426912553537e-17,verified
+XGB-B-F1-1h-B,common,recall,0.0027548209366391,0.0027548209366391185,1.8648277366750676e-17,verified
+XGB-B-F1-1h-B,common,specificity,0.998572499367412,0.9985724993674119,-1.1102230246251565e-16,verified
+XGB-B-F1-1h-B,common,f1,0.0030165912518853,0.0030165912518853697,6.982261990806649e-17,verified
+XGB-B-F1-1h-B,common,balanced_accuracy,0.5006636601520255,0.5006636601520255,0.0,verified
+XGB-B-F1-1h-B,common,fpr,0.001427500632588,0.001427500632588073,7.3075226425523e-17,verified
+XGB-B-F1-1h-B,common,fnr,,0.9972451790633609,,derived only
+XGB-U-F1-1h-B,common,accuracy,0.9981031360213516,0.9981031360213516,0.0,verified
+XGB-U-F1-1h-B,common,precision,0.0,0.0,0.0,verified
+XGB-U-F1-1h-B,common,recall,0.0,0.0,0.0,verified
+XGB-U-F1-1h-B,common,specificity,0.999832901263744,0.9998329012637439,-1.1102230246251565e-16,verified
+XGB-U-F1-1h-B,common,f1,0.0,0.0,0.0,verified
+XGB-U-F1-1h-B,common,balanced_accuracy,0.4999164506318719,0.49991645063187196,5.551115123125783e-17,verified
+XGB-U-F1-1h-B,common,fpr,0.0001670987362561,0.00016709873625612894,2.894819800536297e-17,verified
+XGB-U-F1-1h-B,common,fnr,,1.0,,derived only
+XGB-B-F1-6h-A,common,accuracy,0.9866830124275858,0.9866830124275858,0.0,verified
+XGB-B-F1-6h-A,common,precision,0.0,0.0,0.0,verified
+XGB-B-F1-6h-A,common,recall,0.0,0.0,0.0,verified
+XGB-B-F1-6h-A,common,specificity,0.9971286426398998,0.9971286426398998,0.0,verified
+XGB-B-F1-6h-A,common,f1,0.0,0.0,0.0,verified
+XGB-B-F1-6h-A,common,balanced_accuracy,0.4985643213199499,0.4985643213199499,0.0,verified
+XGB-B-F1-6h-A,common,fpr,0.0028713573601002,0.0028713573601002788,7.892991815694472e-17,verified
+XGB-B-F1-6h-A,common,fnr,,1.0,,derived only
+XGB-U-F1-6h-A,common,accuracy,0.9883368188264704,0.9883368188264705,1.1102230246251565e-16,verified
+XGB-U-F1-6h-A,common,precision,0.0,0.0,0.0,verified
+XGB-U-F1-6h-A,common,recall,0.0,0.0,0.0,verified
+XGB-U-F1-6h-A,common,specificity,0.9987999572454404,0.9987999572454404,0.0,verified
+XGB-U-F1-6h-A,common,f1,0.0,0.0,0.0,verified
+XGB-U-F1-6h-A,common,balanced_accuracy,0.4993999786227202,0.4993999786227202,0.0,verified
+XGB-U-F1-6h-A,common,fpr,0.0012000427545596,0.0012000427545596766,7.654467337747661e-17,verified
+XGB-U-F1-6h-A,common,fnr,,1.0,,derived only
+XGB-B-F1-6h-B,common,accuracy,0.9881108627196462,0.9881108627196462,0.0,verified
+XGB-B-F1-6h-B,common,precision,0.0067114093959731,0.006711409395973154,5.4643789493269423e-17,verified
+XGB-B-F1-6h-B,common,recall,0.0009178522257916,0.0009178522257916476,4.7596475372113645e-17,verified
+XGB-B-F1-6h-B,common,specificity,0.9985618920836046,0.9985618920836046,0.0,verified
+XGB-B-F1-6h-B,common,f1,0.0016148566814695,0.0016148566814695195,1.951563910473908e-17,verified
+XGB-B-F1-6h-B,common,balanced_accuracy,0.4997398721546981,0.4997398721546981,0.0,verified
+XGB-B-F1-6h-B,common,fpr,0.0014381079163954,0.001438107916395402,1.951563910473908e-18,verified
+XGB-B-F1-6h-B,common,fnr,,0.9990821477742083,,derived only
+XGB-U-F1-6h-B,common,accuracy,0.9891685296026538,0.9891685296026538,0.0,verified
+XGB-U-F1-6h-B,common,precision,0.0,0.0,0.0,verified
+XGB-U-F1-6h-B,common,recall,0.0,0.0,0.0,verified
+XGB-U-F1-6h-B,common,specificity,0.9996404730209012,0.9996404730209012,0.0,verified
+XGB-U-F1-6h-B,common,f1,0.0,0.0,0.0,verified
+XGB-U-F1-6h-B,common,balanced_accuracy,0.4998202365104506,0.4998202365104506,0.0,verified
+XGB-U-F1-6h-B,common,fpr,0.0003595269790988,0.0003595269790988505,5.046961112920023e-17,verified
+XGB-U-F1-6h-B,common,fnr,,1.0,,derived only
+XGB-B-F1-12h-A,common,accuracy,0.9756297825822908,0.9756297825822908,0.0,verified
+XGB-B-F1-12h-A,common,precision,0.0,0.0,0.0,verified
+XGB-B-F1-12h-A,common,recall,0.0,0.0,0.0,verified
+XGB-B-F1-12h-A,common,specificity,0.996733956429589,0.996733956429589,0.0,verified
+XGB-B-F1-12h-A,common,f1,0.0,0.0,0.0,verified
+XGB-B-F1-12h-A,common,balanced_accuracy,0.4983669782147945,0.4983669782147945,0.0,verified
+XGB-B-F1-12h-A,common,fpr,0.003266043570411,0.003266043570411035,3.5128150388530344e-17,verified
+XGB-B-F1-12h-A,common,fnr,,1.0,,derived only
+XGB-U-F1-12h-A,common,accuracy,0.9765820478561884,0.9765820478561885,1.1102230246251565e-16,verified
+XGB-U-F1-12h-A,common,precision,0.0,0.0,0.0,verified
+XGB-U-F1-12h-A,common,recall,0.0,0.0,0.0,verified
+XGB-U-F1-12h-A,common,specificity,0.997706820471839,0.997706820471839,0.0,verified
+XGB-U-F1-12h-A,common,f1,0.0,0.0,0.0,verified
+XGB-U-F1-12h-A,common,balanced_accuracy,0.4988534102359195,0.4988534102359195,0.0,verified
+XGB-U-F1-12h-A,common,fpr,0.0022931795281609,0.0022931795281609397,3.9898639947466563e-17,verified
+XGB-U-F1-12h-A,common,fnr,,1.0,,derived only
+XGB-B-F1-12h-B,common,accuracy,0.9774468601967692,0.9774468601967691,-1.1102230246251565e-16,verified
+XGB-B-F1-12h-B,common,precision,0.0170068027210884,0.017006802721088437,3.8163916471489756e-17,verified
+XGB-B-F1-12h-B,common,recall,0.0011473152822395,0.0011473152822395595,5.941427905220564e-17,verified
+XGB-B-F1-12h-B,common,specificity,0.9985655218968864,0.9985655218968863,-1.1102230246251565e-16,verified
+XGB-B-F1-12h-B,common,f1,0.0021496130696474,0.0021496130696474634,6.331740687315346e-17,verified
+XGB-B-F1-12h-B,common,balanced_accuracy,0.4998564185895629,0.4998564185895629,0.0,verified
+XGB-B-F1-12h-B,common,fpr,0.0014344781031136,0.0014344781031136614,6.136584296267955e-17,verified
+XGB-B-F1-12h-B,common,fnr,,0.9988526847177605,,derived only
+XGB-U-F1-12h-B,common,accuracy,0.9784720029150976,0.9784720029150977,1.1102230246251565e-16,verified
+XGB-U-F1-12h-B,common,precision,0.0,0.0,0.0,verified
+XGB-U-F1-12h-B,common,recall,0.0,0.0,0.0,verified
+XGB-U-F1-12h-B,common,specificity,0.9996376577801824,0.9996376577801823,-1.1102230246251565e-16,verified
+XGB-U-F1-12h-B,common,f1,0.0,0.0,0.0,verified
+XGB-U-F1-12h-B,common,balanced_accuracy,0.4998188288900911,0.49981882889009116,5.551115123125783e-17,verified
+XGB-U-F1-12h-B,common,fpr,0.0003623422198176,0.00036234221981763765,3.767602549387128e-17,verified
+XGB-U-F1-12h-B,common,fnr,,1.0,,derived only
+XGB-B-F1-24h-A,common,accuracy,0.9566357720370736,0.9566357720370735,-1.1102230246251565e-16,verified
+XGB-B-F1-24h-A,common,precision,0.0,0.0,0.0,verified
+XGB-B-F1-24h-A,common,recall,0.0,0.0,0.0,verified
+XGB-B-F1-24h-A,common,specificity,0.9931010481493612,0.9931010481493613,1.1102230246251565e-16,verified
+XGB-B-F1-24h-A,common,f1,0.0,0.0,0.0,verified
+XGB-B-F1-24h-A,common,balanced_accuracy,0.4965505240746806,0.49655052407468064,5.551115123125783e-17,verified
+XGB-B-F1-24h-A,common,fpr,0.0068989518506387,0.006898951850638716,1.6479873021779667e-17,verified
+XGB-B-F1-24h-A,common,fnr,,1.0,,derived only
+XGB-U-F1-24h-A,common,accuracy,0.9537615854860976,0.9537615854860975,-1.1102230246251565e-16,verified
+XGB-U-F1-24h-A,common,precision,0.0,0.0,0.0,verified
+XGB-U-F1-24h-A,common,recall,0.0,0.0,0.0,verified
+XGB-U-F1-24h-A,common,specificity,0.990117302653128,0.990117302653128,0.0,verified
+XGB-U-F1-24h-A,common,f1,0.0,0.0,0.0,verified
+XGB-U-F1-24h-A,common,balanced_accuracy,0.495058651326564,0.495058651326564,0.0,verified
+XGB-U-F1-24h-A,common,fpr,0.0098826973468719,0.00988269734687193,2.949029909160572e-17,verified
+XGB-U-F1-24h-A,common,fnr,,1.0,,derived only
+XGB-B-F1-24h-B,common,accuracy,0.9538700453559456,0.9538700453559456,0.0,verified
+XGB-B-F1-24h-B,common,precision,0.0,0.0,0.0,verified
+XGB-B-F1-24h-B,common,recall,0.0,0.0,0.0,verified
+XGB-B-F1-24h-B,common,specificity,0.9902298968227972,0.9902298968227973,1.1102230246251565e-16,verified
+XGB-B-F1-24h-B,common,f1,0.0,0.0,0.0,verified
+XGB-B-F1-24h-B,common,balanced_accuracy,0.4951149484113986,0.49511494841139864,5.551115123125783e-17,verified
+XGB-B-F1-24h-B,common,fpr,0.0097701031772027,0.009770103177202751,5.204170427930421e-17,verified
+XGB-B-F1-24h-B,common,fnr,,1.0,,derived only
+XGB-U-F1-24h-B,common,accuracy,0.9546637744034708,0.9546637744034707,-1.1102230246251565e-16,verified
+XGB-U-F1-24h-B,common,precision,0.0,0.0,0.0,verified
+XGB-U-F1-24h-B,common,recall,0.0,0.0,0.0,verified
+XGB-U-F1-24h-B,common,specificity,0.9910538814281036,0.9910538814281035,-1.1102230246251565e-16,verified
+XGB-U-F1-24h-B,common,f1,0.0,0.0,0.0,verified
+XGB-U-F1-24h-B,common,balanced_accuracy,0.4955269407140517,0.49552694071405173,5.551115123125783e-17,verified
+XGB-U-F1-24h-B,common,fpr,0.0089461185718964,0.008946118571896495,9.540979117872439e-17,verified
+XGB-U-F1-24h-B,common,fnr,,1.0,,derived only
+XGB-B-F2-1h-A,common,accuracy,0.9656837993970624,0.9656837993970625,1.1102230246251565e-16,verified
+XGB-B-F2-1h-A,common,precision,0.0025767421017252,0.002576742101725297,9.71445146547012e-17,verified
+XGB-B-F2-1h-A,common,recall,0.0633608815426997,0.06336088154269973,2.7755575615628914e-17,verified
+XGB-B-F2-1h-A,common,specificity,0.9669015000836478,0.9669015000836478,0.0,verified
+XGB-B-F2-1h-A,common,f1,0.0049520938744751,0.004952093874475186,8.586881206085195e-17,verified
+XGB-B-F2-1h-A,common,balanced_accuracy,0.5151311908131738,0.5151311908131738,0.0,verified
+XGB-B-F2-1h-A,common,fpr,0.0330984999163522,0.03309849991635221,1.3877787807814457e-17,verified
+XGB-B-F2-1h-A,common,fnr,,0.9366391184573003,,derived only
+XGB-U-F2-1h-A,common,accuracy,0.9614142299181728,0.9614142299181728,0.0,verified
+XGB-U-F2-1h-A,common,precision,0.0051312413656996,0.005131241365699625,2.5153490401663703e-17,verified
+XGB-U-F2-1h-A,common,recall,0.1432506887052341,0.14325068870523416,5.551115123125783e-17,verified
+XGB-U-F2-1h-A,common,specificity,0.9625183560421584,0.9625183560421585,1.1102230246251565e-16,verified
+XGB-U-F2-1h-A,common,f1,0.0099075926455177,0.009907592645517767,6.765421556309548e-17,verified
+XGB-U-F2-1h-A,common,balanced_accuracy,0.5528845223736963,0.5528845223736963,0.0,verified
+XGB-U-F2-1h-A,common,fpr,0.0374816439578415,0.037481643957841516,1.3877787807814457e-17,verified
+XGB-U-F2-1h-A,common,fnr,,0.8567493112947658,,derived only
+XGB-B-F2-1h-B,common,accuracy,0.9632631391359876,0.9632631391359876,0.0,verified
+XGB-B-F2-1h-B,common,precision,0.001777127325946,0.0017771273259460589,5.876375774871434e-17,verified
+XGB-B-F2-1h-B,common,recall,0.046831955922865,0.046831955922865015,1.3877787807814457e-17,verified
+XGB-B-F2-1h-B,common,specificity,0.9644998791754188,0.9644998791754187,-1.1102230246251565e-16,verified
+XGB-B-F2-1h-B,common,f1,0.0034243126195991,0.003424312619599154,5.421010862427522e-17,verified
+XGB-B-F2-1h-B,common,balanced_accuracy,0.5056659175491418,0.5056659175491418,0.0,verified
+XGB-B-F2-1h-B,common,fpr,0.0355001208245812,0.035500120824581295,9.71445146547012e-17,verified
+XGB-B-F2-1h-B,common,fnr,,0.953168044077135,,derived only
+XGB-U-F2-1h-B,common,accuracy,0.9660699169847188,0.9660699169847187,-1.1102230246251565e-16,verified
+XGB-U-F2-1h-B,common,precision,0.0047404063205417,0.004740406320541761,6.071532165918825e-17,verified
+XGB-U-F2-1h-B,common,recall,0.1157024793388429,0.11570247933884298,8.326672684688674e-17,verified
+XGB-U-F2-1h-B,common,specificity,0.9672175028347304,0.9672175028347305,1.1102230246251565e-16,verified
+XGB-U-F2-1h-B,common,f1,0.0091076656185622,0.009107665618562289,8.847089727481716e-17,verified
+XGB-U-F2-1h-B,common,balanced_accuracy,0.5414599910867868,0.5414599910867868,0.0,verified
+XGB-U-F2-1h-B,common,fpr,0.0327824971652694,0.03278249716526944,3.469446951953614e-17,verified
+XGB-U-F2-1h-B,common,fnr,,0.8842975206611571,,derived only
+XGB-B-F2-6h-A,common,accuracy,0.927615168685733,0.927615168685733,0.0,verified
+XGB-B-F2-6h-A,common,precision,0.0092666287663445,0.009266628766344515,1.3877787807814457e-17,verified
+XGB-B-F2-6h-A,common,recall,0.0748049564020192,0.07480495640201927,6.938893903907228e-17,verified
+XGB-B-F2-6h-A,common,specificity,0.9345899627290029,0.9345899627290027,-1.1102230246251565e-16,verified
+XGB-B-F2-6h-A,common,f1,0.0164904648692397,0.016490464869239718,1.734723475976807e-17,verified
+XGB-B-F2-6h-A,common,balanced_accuracy,0.504697459565511,0.504697459565511,0.0,verified
+XGB-B-F2-6h-A,common,fpr,0.0654100372709973,0.06541003727099731,1.3877787807814457e-17,verified
+XGB-B-F2-6h-A,common,fnr,,0.9251950435979808,,derived only
+XGB-U-F2-6h-A,common,accuracy,0.9331697728271148,0.9331697728271148,0.0,verified
+XGB-U-F2-6h-A,common,precision,0.0106726234797716,0.010672623479771656,5.551115123125783e-17,verified
+XGB-U-F2-6h-A,common,recall,0.0789352914180816,0.07893529141808169,8.326672684688674e-17,verified
+XGB-U-F2-6h-A,common,specificity,0.9401562153985896,0.9401562153985895,-1.1102230246251565e-16,verified
+XGB-U-F2-6h-A,common,f1,0.0188029516261273,0.018802951626127357,5.551115123125783e-17,verified
+XGB-U-F2-6h-A,common,balanced_accuracy,0.5095457534083356,0.5095457534083356,0.0,verified
+XGB-U-F2-6h-A,common,fpr,0.0598437846014105,0.059843784601410516,1.3877787807814457e-17,verified
+XGB-U-F2-6h-A,common,fnr,,0.9210647085819184,,derived only
+XGB-B-F2-6h-B,common,accuracy,0.9435492878044422,0.9435492878044422,0.0,verified
+XGB-B-F2-6h-B,common,precision,0.0052583447645176,0.005258344764517604,3.469446951953614e-18,verified
+XGB-B-F2-6h-B,common,recall,0.0316659017898118,0.03166590178981184,3.469446951953614e-17,verified
+XGB-B-F2-6h-B,common,specificity,0.9510072177369412,0.9510072177369411,-1.1102230246251565e-16,verified
+XGB-B-F2-6h-B,common,f1,0.0090190183648127,0.009019018364812757,5.724587470723463e-17,verified
+XGB-B-F2-6h-B,common,balanced_accuracy,0.4913365597633765,0.4913365597633765,0.0,verified
+XGB-B-F2-6h-B,common,fpr,0.0489927822630589,0.04899278226305893,2.7755575615628914e-17,verified
+XGB-B-F2-6h-B,common,fnr,,0.9683340982101881,,derived only
+XGB-U-F2-6h-B,common,accuracy,0.9469445954297372,0.9469445954297372,0.0,verified
+XGB-U-F2-6h-B,common,precision,0.0067821539467233,0.006782153946723321,2.0816681711721685e-17,verified
+XGB-U-F2-6h-B,common,recall,0.0380908673703533,0.03809086737035337,7.632783294297951e-17,verified
+XGB-U-F2-6h-B,common,specificity,0.9543777470001163,0.9543777470001163,0.0,verified
+XGB-U-F2-6h-B,common,f1,0.0115141846431296,0.011514184643129638,3.8163916471489756e-17,verified
+XGB-U-F2-6h-B,common,balanced_accuracy,0.4962343071852348,0.49623430718523487,5.551115123125783e-17,verified
+XGB-U-F2-6h-B,common,fpr,0.0456222529998836,0.04562225299988364,4.163336342344337e-17,verified
+XGB-U-F2-6h-B,common,fnr,,0.9619091326296466,,derived only
+XGB-B-F2-12h-A,common,accuracy,0.9287534671786268,0.9287534671786268,0.0,verified
+XGB-B-F2-12h-A,common,precision,0.0002733734281027,0.0002733734281027884,8.841668716619289e-17,verified
+XGB-B-F2-12h-A,common,recall,0.0009178522257916,0.0009178522257916476,4.7596475372113645e-17,verified
+XGB-B-F2-12h-A,common,specificity,0.944182638923337,0.944182638923337,0.0,verified
+XGB-B-F2-12h-A,common,f1,0.0004212743549236,0.00042127435492364404,4.401860820291148e-17,verified
+XGB-B-F2-12h-A,common,balanced_accuracy,0.4725502455745643,0.4725502455745643,0.0,verified
+XGB-B-F2-12h-A,common,fpr,0.055817361076663,0.05581736107666302,2.0816681711721685e-17,verified
+XGB-B-F2-12h-A,common,fnr,,0.9990821477742083,,derived only
+XGB-U-F2-12h-A,common,accuracy,0.928832288018857,0.928832288018857,0.0,verified
+XGB-U-F2-12h-A,common,precision,0.0010932695592757,0.0010932695592757089,8.890457814381136e-18,verified
+XGB-U-F2-12h-A,common,recall,0.0036714089031665,0.0036714089031665903,9.020562075079397e-17,verified
+XGB-U-F2-12h-A,common,specificity,0.9442169810240816,0.9442169810240815,-1.1102230246251565e-16,verified
+XGB-U-F2-12h-A,common,f1,0.0016848312536197,0.0016848312536197547,5.4643789493269423e-17,verified
+XGB-U-F2-12h-A,common,balanced_accuracy,0.473944194963624,0.47394419496362405,5.551115123125783e-17,verified
+XGB-U-F2-12h-A,common,fpr,0.0557830189759185,0.05578301897591856,5.551115123125783e-17,verified
+XGB-U-F2-12h-A,common,fnr,,0.9963285910968334,,derived only
+XGB-B-F2-12h-B,common,accuracy,0.92961298967447,0.9296129896744699,-1.1102230246251565e-16,verified
+XGB-B-F2-12h-B,common,precision,6.94589150517469e-05,6.94589150517469e-05,0.0,verified
+XGB-B-F2-12h-B,common,recall,0.0002294630564479,0.0002294630564479119,1.1899118843028411e-17,verified
+XGB-B-F2-12h-B,common,specificity,0.9450679019647498,0.9450679019647498,0.0,verified
+XGB-B-F2-12h-B,common,f1,0.0001066382298053,0.00010663822980538523,8.523184328451672e-17,verified
+XGB-B-F2-12h-B,common,balanced_accuracy,0.4726486825105988,0.4726486825105988,0.0,verified
+XGB-B-F2-12h-B,common,fpr,0.0549320980352502,0.05493209803525026,6.245004513516506e-17,verified
+XGB-B-F2-12h-B,common,fnr,,0.9997705369435521,,derived only
+XGB-U-F2-12h-B,common,accuracy,0.9290424769261374,0.9290424769261374,0.0,verified
+XGB-U-F2-12h-B,common,precision,0.001165900829847,0.0011659008298470612,6.114900252818245e-17,verified
+XGB-U-F2-12h-B,common,recall,0.0039008719596145,0.003900871959614502,2.168404344971009e-18,verified
+XGB-U-F2-12h-B,common,specificity,0.94442684941752,0.9444268494175199,-1.1102230246251565e-16,verified
+XGB-U-F2-12h-B,common,f1,0.0017952373409366,0.0017952373409366915,9.150666335777657e-17,verified
+XGB-U-F2-12h-B,common,balanced_accuracy,0.4741638606885672,0.4741638606885672,0.0,verified
+XGB-U-F2-12h-B,common,fpr,0.0555731505824801,0.055573150582480184,8.326672684688674e-17,verified
+XGB-U-F2-12h-B,common,fnr,,0.9960991280403855,,derived only
+XGB-B-F2-24h-A,common,accuracy,0.9061648196225092,0.9061648196225092,0.0,verified
+XGB-B-F2-24h-A,common,precision,0.0132271892222902,0.013227189222290263,6.245004513516506e-17,verified
+XGB-B-F2-24h-A,common,recall,0.0247820100963744,0.024782010096374485,8.326672684688674e-17,verified
+XGB-B-F2-24h-A,common,specificity,0.9364577377314222,0.9364577377314222,0.0,verified
+XGB-B-F2-24h-A,common,f1,0.0172482631957198,0.017248263195719874,7.28583859910259e-17,verified
+XGB-B-F2-24h-A,common,balanced_accuracy,0.4806198739138983,0.4806198739138983,0.0,verified
+XGB-B-F2-24h-A,common,fpr,0.0635422622685778,0.06354226226857786,5.551115123125783e-17,verified
+XGB-B-F2-24h-A,common,fnr,,0.9752179899036255,,derived only
+XGB-U-F2-24h-A,common,accuracy,0.9051202580143416,0.9051202580143417,1.1102230246251565e-16,verified
+XGB-U-F2-24h-A,common,precision,0.0144709979584484,0.01447099795844842,2.0816681711721685e-17,verified
+XGB-U-F2-24h-A,common,recall,0.0276502983019733,0.02765029830197338,7.979727989493313e-17,verified
+XGB-U-F2-24h-A,common,specificity,0.9352786924032414,0.9352786924032414,0.0,verified
+XGB-U-F2-24h-A,common,f1,0.0189988175009854,0.018998817500985418,1.734723475976807e-17,verified
+XGB-U-F2-24h-A,common,balanced_accuracy,0.4814644953526074,0.4814644953526074,0.0,verified
+XGB-U-F2-24h-A,common,fpr,0.0647213075967586,0.0647213075967586,0.0,verified
+XGB-U-F2-24h-A,common,fnr,,0.9723497016980266,,derived only
+XGB-B-F2-24h-B,common,accuracy,0.9081548238541274,0.9081548238541274,0.0,verified
+XGB-B-F2-24h-B,common,precision,0.0113145181795067,0.011314518179506738,3.8163916471489756e-17,verified
+XGB-B-F2-24h-B,common,recall,0.0204222120238641,0.02042221202386416,5.898059818321144e-17,verified
+XGB-B-F2-24h-B,common,specificity,0.9386659831621286,0.9386659831621286,0.0,verified
+XGB-B-F2-24h-B,common,f1,0.0145615183246073,0.01456151832460733,2.949029909160572e-17,verified
+XGB-B-F2-24h-B,common,balanced_accuracy,0.4795440975929964,0.4795440975929964,0.0,verified
+XGB-B-F2-24h-B,common,fpr,0.0613340168378714,0.06133401683787141,6.938893903907228e-18,verified
+XGB-B-F2-24h-B,common,fnr,,0.9795777879761358,,derived only
+XGB-U-F2-24h-B,common,accuracy,0.9045751035984004,0.9045751035984003,-1.1102230246251565e-16,verified
+XGB-U-F2-24h-B,common,precision,0.0123737222786777,0.012373722278677746,4.683753385137379e-17,verified
+XGB-U-F2-24h-B,common,recall,0.0237494263423588,0.02374942634235888,7.979727989493313e-17,verified
+XGB-U-F2-24h-B,common,specificity,0.934848873203336,0.934848873203336,0.0,verified
+XGB-U-F2-24h-B,common,f1,0.0162703871094517,0.016270387109451757,5.898059818321144e-17,verified
+XGB-U-F2-24h-B,common,balanced_accuracy,0.4792991497728474,0.47929914977284743,5.551115123125783e-17,verified
+XGB-U-F2-24h-B,common,fpr,0.0651511267966639,0.06515112679666397,6.938893903907228e-17,verified
+XGB-U-F2-24h-B,common,fnr,,0.9762505736576411,,derived only

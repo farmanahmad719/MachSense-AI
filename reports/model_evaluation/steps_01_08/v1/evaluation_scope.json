@@ -1,0 +1,132 @@
+{
+  "folds": {
+    "G": "2020-09-01 03:59:50",
+    "exclusive": true,
+    "folds": [
+      {
+        "evaluation_end": "2020-06-01 00:00:00",
+        "evaluation_event": "F2",
+        "evaluation_start": "2020-05-01 00:00:00",
+        "fold": 1,
+        "train_end": "2020-05-01 00:00:00",
+        "train_events": [
+          "F1"
+        ]
+      },
+      {
+        "evaluation_end": "2020-07-11 00:00:00",
+        "evaluation_event": "F3",
+        "evaluation_start": "2020-06-01 00:00:00",
+        "fold": 2,
+        "train_end": "2020-06-01 00:00:00",
+        "train_events": [
+          "F1",
+          "F2"
+        ]
+      }
+    ],
+    "history": "Full ordered side before target masks. Reset at side start, segment change or gap >20s. Missing input invalidates dependent windows.",
+    "horizons_hours": [
+      1,
+      6,
+      12,
+      24
+    ],
+    "maintenance_verified": false,
+    "maturity": "Known binary target, inactive, t+H strictly before side end, t+H <= sensor proxy G",
+    "recovery": "No verified release times. Retain inactive rows provisionally, audit first post-event sample and flag possible recovery effects.",
+    "start": "2020-02-01 00:00:00",
+    "unavailable": "Exclude unknown outcomes. Abstain on unavailable features and break exposure and alert runs."
+  },
+  "historical_authorization": "3d393f73ebd0c0bda7cbe3b601ab5c255514aba2f597036f9fe20698c5528c95",
+  "persistence": {
+    "activation": "first observed, no backdating",
+    "comparison": "strict >",
+    "history": "seven observations, reset on segment, explicit reset or excessive gap",
+    "max_gap_seconds": 20,
+    "persistence_reset": [
+      "unavailable",
+      "non-exceedance",
+      "segment",
+      "gap",
+      "explicit reset"
+    ],
+    "persistence_seconds": 30,
+    "purpose": "offline research only",
+    "sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b",
+    "threshold_registry": "reports/failure_prediction/operational_evaluation/v1/threshold_registry.json"
+  },
+  "readiness": {
+    "heldout_access": false,
+    "independently_validated": false,
+    "maximum_supported": "REPRODUCIBLE_OFFLINE_CANDIDATE",
+    "operationally_validated": false,
+    "production_approved": false,
+    "research_artifacts": true,
+    "scope": "all 96 development configurations",
+    "status": "PENDING_INDEPENDENT_DATA_AND_HUMAN_APPROVAL"
+  },
+  "schemas": {
+    "A": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "B": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ]
+  },
+  "scopes": {
+    "anomaly_development": "Normal-reference deviations on validation F3",
+    "forecast_development": "Uncalibrated rankings on F2 and F3",
+    "historical_aggregate": "Published F4 comparison only, earlier exploration exposed the record",
+    "independent_feasibility": "No independent validation available"
+  },
+  "semantics": {
+    "availability": "true requires finite score, false requires null. Zero is available.",
+    "calibration_decision": "DEFER",
+    "calibration_status": "uncalibrated",
+    "fields": [
+      "model_id",
+      "horizon_hours",
+      "score",
+      "score_type",
+      "data_available",
+      "model_version",
+      "calibration_status"
+    ],
+    "horizons": [
+      1,
+      6,
+      12,
+      24
+    ],
+    "independent_verification": false,
+    "model_id": "<family>-<U|B>-F<fold>-<hours>h-<A|B>",
+    "model_version": "v1",
+    "orientation": "Higher ranks first within the same model and version.",
+    "output": "uncalibrated failure-ranking score",
+    "score_types": {
+      "LR": "decision_margin",
+      "RF": "positive_class_score",
+      "XGB": "raw_margin"
+    },
+    "version": "v1"
+  },
+  "target": "t < onset <= t + H; t + H < B and t + H <= G; eligible non-active rows only",
+  "tolerance": "atol=rtol=1e-10; equal missing values required"
+}

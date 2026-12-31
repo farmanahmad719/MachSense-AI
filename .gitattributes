@@ -83,3 +83,23 @@ audit/notebook_cleanup/v1/sources/append_review.py.snapshot whitespace=cr-at-eol
 audit/notebook_cleanup/v1/sources/failure_feasibility.py.snapshot whitespace=cr-at-eol,-blank-at-eof
 audit/notebook_cleanup/v1/sources/notebook06_archive.py.snapshot whitespace=cr-at-eol,-blank-at-eof
 audit/notebook_cleanup/v1/sources/publish_feasibility.py.snapshot whitespace=cr-at-eol,-blank-at-eof
+
+# Notebook 07 aggregate evidence and the exact files in its v1 seal.
+reports/model_evaluation/steps_01_08/v1/** -text whitespace=cr-at-eol
+docs/reports/model_evaluation/steps_01_08/** -text
+notebooks/07_model_evaluation.ipynb -text
+src/consolidated_evaluation.py -text
+scripts/evaluation_evidence.py -text
+scripts/evaluation_review.py -text
+scripts/evaluation_plots.py -text
+scripts/verify_evaluation.py -text
+tests/test_consolidated_evaluation.py -text
+
+# Preserve Notebook 07 continuation digests.
+reports/model_evaluation/steps_09_15/v1/** -text whitespace=cr-at-eol
+docs/reports/model_evaluation/steps_09_15/** -text whitespace=cr-at-eol
+scripts/evaluation_final.py -text
+scripts/evaluation_panels.py -text
+scripts/verify_evaluation_final.py -text
+tests/test_evaluation_final.py -text
+docs/audits/model_evaluation/07_steps_09_15_v1.md -text whitespace=cr-at-eol

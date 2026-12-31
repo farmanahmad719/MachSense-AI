@@ -1,0 +1,1730 @@
+{
+  "LR-B-F1-12h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "decision_margin",
+    "threshold": 4.337921952501179,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "LR-B-F1-12h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "decision_margin",
+    "threshold": 4.455890238258193,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "LR-B-F1-1h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "decision_margin",
+    "threshold": 4.161307466112613,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "LR-B-F1-1h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "decision_margin",
+    "threshold": 4.289337554146817,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "LR-B-F1-24h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "decision_margin",
+    "threshold": 3.7087423244988553,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "LR-B-F1-24h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "decision_margin",
+    "threshold": 3.6945196367717767,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "LR-B-F1-6h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "decision_margin",
+    "threshold": 4.23017482885781,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "LR-B-F1-6h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "decision_margin",
+    "threshold": 4.365506694574051,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "LR-B-F2-12h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "decision_margin",
+    "threshold": 1.3334096246203233,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "LR-B-F2-12h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "decision_margin",
+    "threshold": 1.4706345784379196,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "LR-B-F2-1h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "decision_margin",
+    "threshold": 2.810545554404051,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "LR-B-F2-1h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "decision_margin",
+    "threshold": 2.8794792697578573,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "LR-B-F2-24h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "decision_margin",
+    "threshold": 0.8968805964469994,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "LR-B-F2-24h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "decision_margin",
+    "threshold": 0.9858368556632247,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "LR-B-F2-6h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "decision_margin",
+    "threshold": 1.0920815552506358,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "LR-B-F2-6h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "decision_margin",
+    "threshold": 1.243906091489101,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "LR-U-F1-12h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "decision_margin",
+    "threshold": -2.276981254373051,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "LR-U-F1-12h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "decision_margin",
+    "threshold": -2.2485402243551715,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "LR-U-F1-1h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "decision_margin",
+    "threshold": -5.462753100813043,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "LR-U-F1-1h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "decision_margin",
+    "threshold": -5.413090701039733,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "LR-U-F1-24h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "decision_margin",
+    "threshold": -2.3242661434682357,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "LR-U-F1-24h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "decision_margin",
+    "threshold": -2.2795111771159906,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "LR-U-F1-6h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "decision_margin",
+    "threshold": -3.132224669710042,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "LR-U-F1-6h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "decision_margin",
+    "threshold": -3.0952985990397885,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "LR-U-F2-12h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "decision_margin",
+    "threshold": -4.0435671217729015,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "LR-U-F2-12h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "decision_margin",
+    "threshold": -4.016169373922667,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "LR-U-F2-1h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "decision_margin",
+    "threshold": -5.856062549376286,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "LR-U-F2-1h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "decision_margin",
+    "threshold": -5.6092636912200255,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "LR-U-F2-24h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "decision_margin",
+    "threshold": -3.533099481563957,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "LR-U-F2-24h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "decision_margin",
+    "threshold": -3.5239388066296256,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "LR-U-F2-6h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "decision_margin",
+    "threshold": -4.7072040496167755,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "LR-U-F2-6h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "decision_margin",
+    "threshold": -4.652350817062304,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "RF-B-F1-12h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "positive_class_score",
+    "threshold": 0.0,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "RF-B-F1-12h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "positive_class_score",
+    "threshold": 0.0,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "RF-B-F1-1h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "positive_class_score",
+    "threshold": 0.0,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "RF-B-F1-1h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "positive_class_score",
+    "threshold": 0.0,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "RF-B-F1-24h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "positive_class_score",
+    "threshold": 0.7986769580457047,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "RF-B-F1-24h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "positive_class_score",
+    "threshold": 0.6752201608655954,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "RF-B-F1-6h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "positive_class_score",
+    "threshold": 0.0,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "RF-B-F1-6h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "positive_class_score",
+    "threshold": 0.0,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "RF-B-F2-12h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "positive_class_score",
+    "threshold": 0.8617152940727416,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "RF-B-F2-12h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "positive_class_score",
+    "threshold": 0.8234449328698673,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "RF-B-F2-1h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "positive_class_score",
+    "threshold": 0.7404943484891677,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "RF-B-F2-1h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "positive_class_score",
+    "threshold": 0.687956745662291,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "RF-B-F2-24h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "positive_class_score",
+    "threshold": 0.8914159772233311,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "RF-B-F2-24h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "positive_class_score",
+    "threshold": 0.8612158150759349,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "RF-B-F2-6h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "positive_class_score",
+    "threshold": 0.8382677728901838,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "RF-B-F2-6h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "positive_class_score",
+    "threshold": 0.8281706839006123,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "RF-U-F1-12h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "positive_class_score",
+    "threshold": 0.0,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "RF-U-F1-12h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "positive_class_score",
+    "threshold": 0.0,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "RF-U-F1-1h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "positive_class_score",
+    "threshold": 0.0,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "RF-U-F1-1h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "positive_class_score",
+    "threshold": 0.0,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "RF-U-F1-24h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "positive_class_score",
+    "threshold": 0.06145874431488975,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "RF-U-F1-24h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "positive_class_score",
+    "threshold": 0.05646145967763631,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "RF-U-F1-6h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "positive_class_score",
+    "threshold": 0.0,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "RF-U-F1-6h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "positive_class_score",
+    "threshold": 0.0,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "RF-U-F2-12h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "positive_class_score",
+    "threshold": 0.08087148753773758,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "RF-U-F2-12h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "positive_class_score",
+    "threshold": 0.07539490947061152,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "RF-U-F2-1h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "positive_class_score",
+    "threshold": 0.010084874419532767,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "RF-U-F2-1h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "positive_class_score",
+    "threshold": 0.011707530008571013,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "RF-U-F2-24h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "positive_class_score",
+    "threshold": 0.14607518007811066,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "RF-U-F2-24h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "positive_class_score",
+    "threshold": 0.1332699162921165,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "RF-U-F2-6h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "positive_class_score",
+    "threshold": 0.04737752393595348,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "RF-U-F2-6h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "positive_class_score",
+    "threshold": 0.04310783157520549,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "XGB-B-F1-12h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "raw_margin",
+    "threshold": -7.696108818054199,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "XGB-B-F1-12h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "raw_margin",
+    "threshold": -7.649659156799316,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "XGB-B-F1-1h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "raw_margin",
+    "threshold": -7.441404819488525,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "XGB-B-F1-1h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "raw_margin",
+    "threshold": -7.671491622924805,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "XGB-B-F1-24h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "raw_margin",
+    "threshold": 1.5826555490493774,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "XGB-B-F1-24h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "raw_margin",
+    "threshold": 1.368452579975121,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "XGB-B-F1-6h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "raw_margin",
+    "threshold": -7.624657154083252,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "XGB-B-F1-6h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "raw_margin",
+    "threshold": -7.710031986236572,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "XGB-B-F2-12h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "raw_margin",
+    "threshold": 1.8075757026672363,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "XGB-B-F2-12h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "raw_margin",
+    "threshold": 1.8285025358200073,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "XGB-B-F2-1h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "raw_margin",
+    "threshold": 1.806270956993103,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "XGB-B-F2-1h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "raw_margin",
+    "threshold": 1.7029074335098273,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "XGB-B-F2-24h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "raw_margin",
+    "threshold": 1.8095635175704956,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "XGB-B-F2-24h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "raw_margin",
+    "threshold": 1.834479570388794,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "XGB-B-F2-6h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "raw_margin",
+    "threshold": 1.5835809707641602,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "XGB-B-F2-6h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "raw_margin",
+    "threshold": 1.7096279859542847,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "XGB-U-F1-12h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "raw_margin",
+    "threshold": -9.403656959533691,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "XGB-U-F1-12h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "raw_margin",
+    "threshold": -9.568554878234863,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "XGB-U-F1-1h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "raw_margin",
+    "threshold": -7.453617095947266,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "XGB-U-F1-1h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "raw_margin",
+    "threshold": -8.432840347290039,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "XGB-U-F1-24h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "raw_margin",
+    "threshold": -2.7717723846435547,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "XGB-U-F1-24h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "raw_margin",
+    "threshold": -2.8493094658851668,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "XGB-U-F1-6h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "raw_margin",
+    "threshold": -8.778535842895508,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "XGB-U-F1-6h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "raw_margin",
+    "threshold": -9.449966430664062,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "XGB-U-F2-12h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "raw_margin",
+    "threshold": -2.465512990951538,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "XGB-U-F2-12h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "raw_margin",
+    "threshold": -2.5805834770202676,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "XGB-U-F2-1h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "raw_margin",
+    "threshold": -4.537899017333984,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "XGB-U-F2-1h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "raw_margin",
+    "threshold": -4.632142219543455,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "XGB-U-F2-24h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "raw_margin",
+    "threshold": -1.729035496711731,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "XGB-U-F2-24h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "raw_margin",
+    "threshold": -1.8332970142364502,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "XGB-U-F2-6h-A": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "raw_margin",
+    "threshold": -3.110057830810547,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  },
+  "XGB-U-F2-6h-B": {
+    "calibration_status": "uncalibrated",
+    "features": [
+      "TP2",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "TP2_prior6",
+      "TP2_mean7",
+      "TP2_delta6",
+      "Motor_current_prior6",
+      "Motor_current_mean7",
+      "Motor_current_delta6"
+    ],
+    "orientation": "higher ranks first",
+    "score_type": "raw_margin",
+    "threshold": -3.188934803009033,
+    "threshold_registry_sha256": "6b302c5822644529a8d52d366462342df0cd937c7e458a52c1546c3d71a0179b"
+  }
+}

@@ -1,0 +1,9 @@
+topic,status,reason
+independent validation,unavailable,No independent event cohort
+held-out replay,prohibited,Published three-candidate comparison only
+maintenance reporting,unverified,Sensor endpoint is a proxy
+actionability,unknown,"No response time, costs or inspection budget"
+ranking curves,omitted,No pointwise reconstruction from summary areas
+first raw observation,limited,Start of first matched run only. No threshold traces
+held-out timing trace,omitted,No row or episode reads for F4
+anomaly eligible positives,reference,Global denominator; point prevalence uses scored support

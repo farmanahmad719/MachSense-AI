@@ -1,0 +1,4 @@
+model,scenario,total,valid,excluded,positive,negative,coverage,warning_pct,seconds,scope
+Global,primary_common,364956,362179,2777,6154,356025,0.9923908635561547,70.60069444444444,3598726,historical_aggregate
+IF-C,primary_common,364956,362179,2777,6154,356025,0.9923908635561547,70.60069444444444,3598726,historical_aggregate
+PCA-C,primary_common,364956,362179,2777,6154,356025,0.9923908635561547,70.60069444444444,3598726,historical_aggregate

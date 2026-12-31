@@ -1,0 +1,9 @@
+id,budget_common,budget_full,primary_common,primary_full
+Global,1,1,1,1
+IF-A,0,0,0,0
+IF-B,0,0,0,0
+IF-C,1,1,1,1
+PCA-A,0,0,0,0
+PCA-B,0,0,0,0
+PCA-C,1,1,1,1
+State,0,0,0,0

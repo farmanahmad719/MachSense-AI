@@ -1,0 +1,17 @@
+# 14 · Independence and prospective review
+
+The [prior independence audit](../../../../reports/failure_prediction/independent_evaluation/v1/independence_audit.md) connects earlier exploration, the separately authorized anomaly review and the supervised lock. [Event roles](../../../../reports/model_evaluation/steps_09_15/v1/plots/14_roles.png) show where F2 changes roles. F3 supplied anomaly development calibration and evaluation. Earlier broad EDA could influence feature or protocol choices before a chronological split. Published anomaly F4 aggregates do not confer supervised access or prospective independence.
+
+[Evidence gaps](../../../../reports/model_evaluation/steps_09_15/v1/independent_evidence_gaps.csv) cover event scarcity, shared folds, missing release times, reporting completeness, latency, response and safety. [Evidence matrix](../../../../reports/model_evaluation/steps_09_15/v1/plots/14_gaps.png) distinguishes missing cohorts from pending decisions. [Readiness](../../../../reports/model_evaluation/steps_09_15/v1/deployment_readiness.json) limits verification to scoped reproducibility. Offline performance and integration are partial.
+
+## Proposed unsigned protocol
+
+The [consolidation](../../../../reports/model_evaluation/steps_09_15/v1/prospective_protocol.json) embeds the [unchanged proposal](../../../../reports/failure_prediction/independent_evaluation/v1/prospective_evaluation_protocol.json). A custodian must isolate future assets or periods, verify clock alignment, maintenance onsets, recovery releases and reporting gaps. Freeze model and threshold digests, feature order, event matching, minimum independent support, action time, response ownership, workload limits and stopping rules before unblinding. Owners must supply missing criteria. Evaluate sequentially. Mature negatives require t + H before the boundary and within verified uninterrupted log coverage. Record abstentions and never backdate activation.
+
+Following independent review, require human authorization before any shadow trial. Keep predictions advisory and isolated from actuation. Monitor delivery lag, missingness, parity, workload, incidents and mature event outcomes. On breach suspend output, restore the approved fallback, preserve logs and require independent review before restart. Custodian, asset owner, maintenance, evaluator and safety sign-offs remain outstanding. [Workflow](../../../../reports/model_evaluation/steps_09_15/v1/plots/14_readiness.png).
+
+## Future uncertainty
+
+With k detections in n independent exchangeable covered events, invert binomial tails. At level 1−α the lower bound is Beta quantile α/2 with shapes k, n−k+1, or zero for k=0. The upper is quantile 1−α/2 with shapes k+1, n−k, or one for k=n. No interval exists for n=0. Unequal asset risks can violate the common-probability assumption.
+
+An event bootstrap resamples complete event windows, carrying all paired decisions together. For exposure rates, resample contiguous time blocks longer than dependence and alert memory, retain boundary context and recompute count/exposure ratios without joining unrelated runs. Vary block length to check sensitivity. For fleet inference resample independent assets with all their histories and predeclare event versus asset weighting. Few clusters make percentile limits unstable. No current timestamp, configuration or fold count supplies these independent units.

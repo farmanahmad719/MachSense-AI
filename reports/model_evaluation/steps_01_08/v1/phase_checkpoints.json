@@ -1,0 +1,147 @@
+[
+  {
+    "checks": "1153 paths, 237 evidence records, 224 development strata",
+    "elapsed_s": 5.136,
+    "inputs": [
+      "reports/failure_prediction/formal_comparison/v1/common_matrix.csv",
+      "reports/failure_prediction/formal_comparison/v1/decision_matrix.csv",
+      "reports/failure_prediction/frozen_inference/v1/alert_policy.json",
+      "reports/failure_prediction/frozen_inference/v1/feature_contract.json",
+      "reports/failure_prediction/frozen_inference/v1/model_registry.json",
+      "reports/failure_prediction/independent_evaluation/v1/readiness_assessment.json",
+      "reports/failure_prediction/operational_evaluation/v1/approval.json",
+      "reports/failure_prediction/operational_evaluation/v1/threshold_registry.json",
+      "reports/failure_prediction/operational_evaluation/v1/threshold_summary.csv",
+      "reports/failure_prediction/steps_04_06/v1/feature_availability.csv",
+      "reports/failure_prediction/steps_04_06/v1/fold_specification.json",
+      "reports/failure_prediction/steps_04_06/v1/fold_summary.csv",
+      "reports/failure_prediction/steps_10_12/v1/output_contract.json",
+      "reports/heldout_evaluation/aligned_validation_test_comparison.csv",
+      "reports/heldout_evaluation/authorization_record.json",
+      "reports/heldout_evaluation/common_population_summary.csv",
+      "reports/model_comparison/model_registry.json",
+      "reports/model_comparison/model_selection_decision.json",
+      "reports/model_comparison/population_comparison.csv"
+    ],
+    "limitations": "No array reads. Fold 2 reuses F2.",
+    "outputs": [
+      "artifact_verification.json",
+      "common_support_audit.csv",
+      "environment_information.json",
+      "evaluation_scope.json",
+      "evidence_registry.csv",
+      "historical_common_support.csv",
+      "plots/02_population.png",
+      "plots/02_timeline.png",
+      "population_audit.csv",
+      "target_populations.csv",
+      "threshold_references.csv",
+      "training_and_feature_support.csv"
+    ],
+    "rss_bytes": 152174592,
+    "status": "pass",
+    "steps": [
+      1,
+      2
+    ]
+  },
+  {
+    "checks": "192 analytical references, 32 anomaly strata, 12 published F4 strata",
+    "elapsed_s": 1.22,
+    "inputs": [
+      "evaluation_scope.json",
+      "evidence_registry.csv",
+      "population_audit.csv",
+      "reports/failure_prediction/steps_04_06/v1/naive_baseline_comparison.csv",
+      "reports/model_comparison/operational_comparison.csv",
+      "reports/model_comparison/persistence_comparison.csv",
+      "reports/model_comparison/point_level_comparison.csv"
+    ],
+    "limitations": "F4 context only. Validation informed shortlist.",
+    "outputs": [
+      "anomaly_development_metrics.csv",
+      "anomaly_historical_holdout_context.csv",
+      "anomaly_methodology.json",
+      "baseline_comparison.csv",
+      "plots/03_baselines.png",
+      "plots/03_reference.png",
+      "plots/04_detectors.png",
+      "plots/04_matches.png",
+      "supervised_methodology.json"
+    ],
+    "rss_bytes": 167632896,
+    "status": "pass",
+    "steps": [
+      3,
+      4
+    ]
+  },
+  {
+    "checks": "96 per support, 768 contrasts, 1536 published metric checks",
+    "elapsed_s": 1.796,
+    "inputs": [
+      "anomaly_development_metrics.csv",
+      "population_audit.csv",
+      "reports/failure_prediction/formal_comparison/v1/paired_comparisons.csv",
+      "reports/failure_prediction/operational_evaluation/v1/common_support_metrics.csv",
+      "reports/failure_prediction/operational_evaluation/v1/exposure_summary.csv",
+      "reports/failure_prediction/operational_evaluation/v1/operational_metrics.csv",
+      "reports/failure_prediction/operational_evaluation/v1/point_metrics.csv",
+      "reports/failure_prediction/operational_evaluation/v1/sustained_warning.csv",
+      "reports/failure_prediction/operational_evaluation/v1/threshold_summary.csv",
+      "reports/failure_prediction/ranking_comparison/v1/comparison.csv",
+      "training_and_feature_support.csv"
+    ],
+    "limitations": "No curve reconstruction. Adjacent rows dependent.",
+    "outputs": [
+      "paired_comparisons.csv",
+      "plots/05_contrasts.png",
+      "plots/05_ranking_common.png",
+      "plots/05_ranking_native.png",
+      "plots/06_confusion.png",
+      "plots/06_points.png",
+      "point_level_metrics.csv",
+      "point_metric_verification.csv",
+      "supervised_common_metrics.csv",
+      "supervised_native_metrics.csv"
+    ],
+    "rss_bytes": 198975488,
+    "status": "pass",
+    "steps": [
+      5,
+      6
+    ]
+  },
+  {
+    "checks": "F2 0/48, F3 31/48, both 0/48. Checked alert spans and leads.",
+    "elapsed_s": 2.331,
+    "inputs": [
+      "anomaly_development_metrics.csv",
+      "reports/failure_prediction/operational_evaluation/v1/episode_evaluation.csv",
+      "reports/failure_prediction/operational_evaluation/v1/event_detection.csv",
+      "reports/failure_prediction/operational_evaluation/v1/warning_coverage.csv",
+      "reports/model_comparison/episode_reliability.csv",
+      "supervised_common_metrics.csv",
+      "supervised_native_metrics.csv"
+    ],
+    "limitations": "Two events only. Action time unknown.",
+    "outputs": [
+      "anomaly_event_matrix.csv",
+      "event_detection_matrix.csv",
+      "event_level_metrics.csv",
+      "evidence_limitations.csv",
+      "plots/07_transfer.png",
+      "plots/08_reliability.png",
+      "plots/08_timing.png",
+      "warning_duration_summary.csv",
+      "warning_lead_summary.csv",
+      "warning_reliability_summary.csv"
+    ],
+    "rss_bytes": 239349760,
+    "status": "pass",
+    "steps": [
+      7,
+      8
+    ]
+  }
+]

@@ -1,0 +1,107 @@
+{
+  "steps": [
+    {
+      "step": 1,
+      "check": "Original seal and registry",
+      "status": "pass"
+    },
+    {
+      "step": 2,
+      "check": "Support and exposure",
+      "status": "pass"
+    },
+    {
+      "step": 3,
+      "check": "References",
+      "status": "pass"
+    },
+    {
+      "step": 4,
+      "check": "Anomaly scenarios",
+      "status": "pass"
+    },
+    {
+      "step": 5,
+      "check": "Supervised grids",
+      "status": "pass"
+    },
+    {
+      "step": 6,
+      "check": "Point reconstruction",
+      "status": "pass"
+    },
+    {
+      "step": 7,
+      "check": "Event credit",
+      "status": "pass"
+    },
+    {
+      "step": 8,
+      "check": "Timing bounds",
+      "status": "pass"
+    },
+    {
+      "step": 9,
+      "check": "Episode arithmetic and review scenarios",
+      "status": "pass"
+    },
+    {
+      "step": 10,
+      "check": "48 matched coordinates per support",
+      "status": "pass"
+    },
+    {
+      "step": 11,
+      "check": "Availability, ties and recorded budgets",
+      "status": "pass"
+    },
+    {
+      "step": 12,
+      "check": "Historical timing strata",
+      "status": "pass"
+    },
+    {
+      "step": 13,
+      "check": "Frontier reconciliation",
+      "status": "pass"
+    },
+    {
+      "step": 14,
+      "check": "Unsigned protocol and readiness",
+      "status": "pass"
+    },
+    {
+      "step": 15,
+      "check": "Kernel, prefix, historical digests and temporary replay",
+      "status": "pass"
+    }
+  ],
+  "tests": 64,
+  "kernel": "Anaconda 3.13.5",
+  "replay": [
+    "acceptance_assessment.csv",
+    "aggregate_sources.json",
+    "alarm_budget.csv",
+    "anomaly_decision_matrix.csv",
+    "anomaly_interface.csv",
+    "benchmark_comparability.json",
+    "computational_efficiency.csv",
+    "deployment_readiness.json",
+    "final_evaluation_summary.json",
+    "generalization_comparison.csv",
+    "historical_frontiers.csv",
+    "independent_evidence_gaps.csv",
+    "maintenance_burden_scenarios.csv",
+    "operational_workload.csv",
+    "pareto_analysis.csv",
+    "prospective_protocol.json",
+    "robustness_analysis.csv",
+    "score_tie_analysis.csv",
+    "sensitivity.csv",
+    "supervised_decision_matrix.csv",
+    "transfer_stability.csv"
+  ],
+  "snapshot_sha256": "ce996b5835c0ccd4619c6d049f5b7ff1b939e559e031119469b9aca586625e80",
+  "notebook_sha256": "5217b3b679ced10268914b8db5badf07298c4fb6e088d18b25e2c4b996431718",
+  "prior_seal_sha256": "504993ed8dde515e811d9aaa3953d27123dcb4bdd77aee27e7384f2501d4576c"
+}
