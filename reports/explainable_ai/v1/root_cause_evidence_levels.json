@@ -1,0 +1,6 @@
+{
+  "observed": "Level 1 measured sensor and state changes",
+  "attributed": "Level 2 model effect under specified reference",
+  "verified_cause": null,
+  "limit": "Level 3 requires independent maintenance adjudication"
+}

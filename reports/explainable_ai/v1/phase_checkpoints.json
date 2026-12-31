@@ -1,0 +1,171 @@
+{
+  "1": {
+    "steps": "1-3",
+    "seconds": 0.27868499999749474,
+    "rss_bytes": 173617152,
+    "checks": [
+      "2 models, 41 rows",
+      "input digests, activation margins, score identities, unchanged artifacts",
+      "Z maxima and conditional lookup"
+    ],
+    "status": "pass",
+    "constraints": "21 rows maximum per model, enriched development only",
+    "files": {
+      "models\\explainable_ai\\v1\\cases1.json": "82989f9bf337596315991ae5d032dcbada697e0bb0e98cb39972d98db92e456c",
+      "reports\\explainable_ai\\v1\\statistical_attribution.csv": "fa3a623c84415981dcb1d0128e8adf661d88bc47ef5d145f9718ec73feeb238e",
+      "models\\explainable_ai\\v1\\timing1.csv": "9251708717fd450d50d8c54c464f9e8fae27c2bb381b6d7426435ccfc408fd1a",
+      "reports\\explainable_ai\\v1\\access_register.json": "888a244b3fa48866b1f361b4c652179b0ecbfc514674457d86d91422e3eb3db4",
+      "reports\\explainable_ai\\v1\\architecture.json": "06fb1977933102c3d74eac67080dfb3c1a82801fd3c3788611540af8287a4b4a",
+      "reports\\explainable_ai\\v1\\background_registry.json": "fe31429b71a2664cc3349b92980c97b79f47eb32132a308ca8f17e49bf4989df",
+      "reports\\explainable_ai\\v1\\environment_information.json": "87a63d7cc6be546434c8ecf08adb44240885828663ae5c2003919342c8f9d6b7",
+      "reports\\explainable_ai\\v1\\explainability_registry.json": "8a951e650ba394dbde741c43f24c4975d39b97d3761e1bf8b6645ad2f00830fe",
+      "reports\\explainable_ai\\v1\\explanation_scope.json": "3e762ad8bce8752bb2ba1bef028b6965baf46e1a0c6ac7438d843141a3177fef",
+      "reports\\explainable_ai\\v1\\sampling_manifest.csv": "63487e5c3988b243cf3a0ac9de621e14cfcac11b639e2d73840fca9ee664570a",
+      "reports\\explainable_ai\\v1\\feature_provenance.csv": "279c083b508fd4a3031b4430eeab876766486d339a8a07cc3fda71030ee9288a"
+    }
+  },
+  "2": {
+    "steps": "4-5",
+    "seconds": 0.8264761000173166,
+    "rss_bytes": 177983488,
+    "checks": [
+      "6 models, 122 rows",
+      "input digests, activation margins, score identities, unchanged artifacts",
+      "effective isolation depths and PCA inverse"
+    ],
+    "status": "pass",
+    "constraints": "21 rows maximum per model, enriched development only",
+    "files": {
+      "models\\explainable_ai\\v1\\cases2.json": "10a2a9db6e007b5b683d555a57ab27c4962cec044284ad1a56c59ed646afa5f5",
+      "reports\\explainable_ai\\v1\\isolation_paths.csv": "bb51e22b41d10aa7f12c667d1b0f8136176692345f19598ec389f0d3b3f6d65d",
+      "reports\\explainable_ai\\v1\\isolation_forest_attribution.csv": "9add2a2171fb2758571f8d766aa08b4980af9cec7472ac9bbe6dd3ca93e4107a",
+      "reports\\explainable_ai\\v1\\pca_components.csv": "216ec0fa1145050b94c238d64266062400800bec3e8910b483d82360c66ff94c",
+      "models\\explainable_ai\\v1\\timing2.csv": "224efb1294be911400a4665ff738bbd32b2dd02b5e72a525822dfbb58f244299"
+    }
+  },
+  "3": {
+    "steps": "6-9",
+    "seconds": 12.393327099998714,
+    "rss_bytes": 231981056,
+    "checks": [
+      "96 models, 1930 rows",
+      "input digests, activation margins, score identities, unchanged artifacts",
+      "linear alternate reference, RF tree means, native SHAP reconstruction"
+    ],
+    "status": "pass",
+    "constraints": "21 rows maximum per model, enriched development only",
+    "files": {
+      "models\\explainable_ai\\v1\\cases3.json": "917818dc92316f88c17406bb1458bd4dd0e25b15c556a8220df42d205a541f39",
+      "reports\\explainable_ai\\v1\\logistic_regression_coefficients.csv": "1ac75722533cdc6d4d4a3705f54218e8b3e25e06e3ae88a69515eb7e60d8d6ed",
+      "reports\\explainable_ai\\v1\\random_forest_feature_importance.csv": "3a56a394fe783bd1c9916a829ccd5a60a7d39a39c7a2d3ff74340fa9a631bee8",
+      "reports\\explainable_ai\\v1\\xgboost_feature_importance.csv": "c014af33f79cafb9abb929e35bc5be26c7779b73e1405ab596ab1c7ee29ecb61",
+      "models\\explainable_ai\\v1\\timing3.csv": "e7de2b279b3b4aa54cce1e12a7c68f33ab6721b5c14be759acadd760047a1d37"
+    }
+  },
+  "4": {
+    "steps": "10-13",
+    "seconds": 14.6865765999828,
+    "rss_bytes": 266698752,
+    "checks": [
+      "repeat equivalence",
+      "shared timestamp alignment",
+      "background additivity",
+      "interaction symmetry and row sums",
+      "valid perturbations"
+    ],
+    "status": "pass",
+    "constraints": "secondary checks on eight state-enriched normal cases per structural representative",
+    "files": {
+      "reports\\explainable_ai\\v1\\local_explanation_summary.csv": "e8a0a89198a9236b51b48fa8026bac4da0e5bc4c5d600b14ae1156d133020f7c",
+      "reports\\explainable_ai\\v1\\feature_attribution.csv": "925de34d539cf8090772abf9bfb902c76aa7d420a117120b19159cf0a1cf61c4",
+      "reports\\explainable_ai\\v1\\sensor_family_attribution.csv": "88b0ee89990b03accda484c10b07a7d3f64be75ec28c394e63d7fb3db0a19ada",
+      "reports\\explainable_ai\\v1\\temporal_attribution.csv": "d133c6561598389cb1b6ee127a03fd1ffd5d8d80a84d297d4c31d8763a4d7578",
+      "reports\\explainable_ai\\v1\\explanation_stability.csv": "1d3ed1e1863ac6940b48666c3fa1f8d379831f17756e9897354def3c2f074ccf",
+      "reports\\explainable_ai\\v1\\faithfulness_analysis.csv": "a80c700d2ed5df8ab0e1348a458542bcc392b52ab01ca7c45cdcf44a45fa0ca6",
+      "reports\\explainable_ai\\v1\\background_audit.csv": "9f08007eda2d8dceb629c61c24ecc64d9732392654787aabc4ee9ae5887a6056",
+      "reports\\explainable_ai\\v1\\feature_interaction_summary.csv": "c7198e5c0281f18b2a50973b0dfe5b2d3124793b51b6facfd2067103ce0ee940",
+      "reports\\explainable_ai\\v1\\cross_model_agreement.csv": "344796d9239a8f758746e9982a0654410b435936f1a912c034f62630debc03a7",
+      "reports\\explainable_ai\\v1\\configuration_stability.csv": "615d9f3c8b7f50d5f348651d7c61de2fccf24b1e5d7d7866edf4cd433c9fa108",
+      "reports\\explainable_ai\\v1\\computational_metrics.csv": "cb51a644e24b1d341c65c3672e25906709c3cbaa423e66dbb444e95444c76458"
+    }
+  },
+  "5": {
+    "steps": "14-15",
+    "seconds": 6.42786039999919,
+    "rss_bytes": 196378624,
+    "checks": [
+      "31 tests passed",
+      "artifact and input checks",
+      "event table replay",
+      "notebook and 16 embedded PNGs"
+    ],
+    "status": "pass",
+    "constraints": "Verification runtime only. Precursor review uses local records. No new scoring.",
+    "files": {
+      "reports\\explainable_ai\\v1\\access_register.json": "888a244b3fa48866b1f361b4c652179b0ecbfc514674457d86d91422e3eb3db4",
+      "reports\\explainable_ai\\v1\\alert_evidence.csv": "44c559ae752aecb305949c7e8bb07e711f7633bdb9a390cb6baca202d6abefe4",
+      "reports\\explainable_ai\\v1\\architecture.json": "06fb1977933102c3d74eac67080dfb3c1a82801fd3c3788611540af8287a4b4a",
+      "reports\\explainable_ai\\v1\\automated_tests.txt": "b46ec1aef5ff9f02f49f147d6333d4c6a3841898d6d1cfa9108e67794c198788",
+      "reports\\explainable_ai\\v1\\background_audit.csv": "9f08007eda2d8dceb629c61c24ecc64d9732392654787aabc4ee9ae5887a6056",
+      "reports\\explainable_ai\\v1\\background_registry.json": "fe31429b71a2664cc3349b92980c97b79f47eb32132a308ca8f17e49bf4989df",
+      "reports\\explainable_ai\\v1\\computational_metrics.csv": "cb51a644e24b1d341c65c3672e25906709c3cbaa423e66dbb444e95444c76458",
+      "reports\\explainable_ai\\v1\\configuration_stability.csv": "615d9f3c8b7f50d5f348651d7c61de2fccf24b1e5d7d7866edf4cd433c9fa108",
+      "reports\\explainable_ai\\v1\\cross_model_agreement.csv": "344796d9239a8f758746e9982a0654410b435936f1a912c034f62630debc03a7",
+      "reports\\explainable_ai\\v1\\environment_information.json": "87a63d7cc6be546434c8ecf08adb44240885828663ae5c2003919342c8f9d6b7",
+      "reports\\explainable_ai\\v1\\explainability_coverage_matrix.csv": "f078cf1aec253f458a0ca64e8a4e4ff2be16c8fe0d413ea4d60246c9b02dce23",
+      "reports\\explainable_ai\\v1\\explainability_registry.json": "8a951e650ba394dbde741c43f24c4975d39b97d3761e1bf8b6645ad2f00830fe",
+      "reports\\explainable_ai\\v1\\explanation_output_contract.json": "85679f3df4f4e90956f4de71b1acc20bf729516fecad74a440f84d64bfa4b92b",
+      "reports\\explainable_ai\\v1\\explanation_scope.json": "3e762ad8bce8752bb2ba1bef028b6965baf46e1a0c6ac7438d843141a3177fef",
+      "reports\\explainable_ai\\v1\\explanation_stability.csv": "1d3ed1e1863ac6940b48666c3fa1f8d379831f17756e9897354def3c2f074ccf",
+      "reports\\explainable_ai\\v1\\failure_precursor_evidence.csv": "b7144f63e4e23aeb3b60cb9ccdb7b0a9367151ebdda8b94fcf9e024843086629",
+      "reports\\explainable_ai\\v1\\faithfulness_analysis.csv": "a80c700d2ed5df8ab0e1348a458542bcc392b52ab01ca7c45cdcf44a45fa0ca6",
+      "reports\\explainable_ai\\v1\\feature_attribution.csv": "925de34d539cf8090772abf9bfb902c76aa7d420a117120b19159cf0a1cf61c4",
+      "reports\\explainable_ai\\v1\\feature_interaction_summary.csv": "c7198e5c0281f18b2a50973b0dfe5b2d3124793b51b6facfd2067103ce0ee940",
+      "reports\\explainable_ai\\v1\\feature_provenance.csv": "279c083b508fd4a3031b4430eeab876766486d339a8a07cc3fda71030ee9288a",
+      "reports\\explainable_ai\\v1\\final_explainability_summary.json": "41f77663260f6387a7d95ab28cb807c3dd83ee6733424cb968115140a4059b3f",
+      "reports\\explainable_ai\\v1\\isolation_forest_attribution.csv": "9add2a2171fb2758571f8d766aa08b4980af9cec7472ac9bbe6dd3ca93e4107a",
+      "reports\\explainable_ai\\v1\\isolation_paths.csv": "bb51e22b41d10aa7f12c667d1b0f8136176692345f19598ec389f0d3b3f6d65d",
+      "reports\\explainable_ai\\v1\\local_explanation_summary.csv": "e8a0a89198a9236b51b48fa8026bac4da0e5bc4c5d600b14ae1156d133020f7c",
+      "reports\\explainable_ai\\v1\\logistic_regression_coefficients.csv": "1ac75722533cdc6d4d4a3705f54218e8b3e25e06e3ae88a69515eb7e60d8d6ed",
+      "reports\\explainable_ai\\v1\\observed_changes.csv": "f69726207e899f4e1f0df2e88428275112591acc7b1fe55a1dd7311f139f4c5e",
+      "reports\\explainable_ai\\v1\\pca_components.csv": "216ec0fa1145050b94c238d64266062400800bec3e8910b483d82360c66ff94c",
+      "reports\\explainable_ai\\v1\\random_forest_feature_importance.csv": "3a56a394fe783bd1c9916a829ccd5a60a7d39a39c7a2d3ff74340fa9a631bee8",
+      "reports\\explainable_ai\\v1\\root_cause_evidence_levels.json": "24c736254b616c122e6f016a97faeb618d150b51e51c45317923b4de789b05fe",
+      "reports\\explainable_ai\\v1\\sampling_manifest.csv": "63487e5c3988b243cf3a0ac9de621e14cfcac11b639e2d73840fca9ee664570a",
+      "reports\\explainable_ai\\v1\\sensor_family_attribution.csv": "88b0ee89990b03accda484c10b07a7d3f64be75ec28c394e63d7fb3db0a19ada",
+      "reports\\explainable_ai\\v1\\state_reference_comparison.csv": "2eaeeb79f5aa8a452b69e7fa9feb2139733b03f1e4c3dcf7943466b0000ce1b0",
+      "reports\\explainable_ai\\v1\\statistical_attribution.csv": "fa3a623c84415981dcb1d0128e8adf661d88bc47ef5d145f9718ec73feeb238e",
+      "reports\\explainable_ai\\v1\\temporal_attribution.csv": "d133c6561598389cb1b6ee127a03fd1ffd5d8d80a84d297d4c31d8763a4d7578",
+      "reports\\explainable_ai\\v1\\xgboost_feature_importance.csv": "c014af33f79cafb9abb929e35bc5be26c7779b73e1405ab596ab1c7ee29ecb61",
+      "reports\\explainable_ai\\v1\\plots\\01_architecture.png": "fff855b9aa5368d52dc16f90ef628ddd097d7ec9ac764381a4b0379193c3b960",
+      "reports\\explainable_ai\\v1\\plots\\02_dominance.png": "df8afd3a023be513e88c347039079b45bda4d856b7ba0a65fa64621246c387a6",
+      "reports\\explainable_ai\\v1\\plots\\02_signed.png": "15a70de0940e41d50b5240b1a57d4b4af6e9b0e36277750d623d35705e1583b1",
+      "reports\\explainable_ai\\v1\\plots\\03_masking.png": "52dda0f9ac3411b1cd77daf1a2d046ae8c89045d2fc1430428f09424590b7ae5",
+      "reports\\explainable_ai\\v1\\plots\\03_support.png": "62bdd55fe45775cfa50331fc3d32b0775f46a1b031214957e9e08f3c868ab222",
+      "reports\\explainable_ai\\v1\\plots\\03_timeline.png": "3f20cb35681718ec7ecb05af9a5588ce1666e21f9e2e1ad3476e0e8b9df22efe",
+      "reports\\explainable_ai\\v1\\plots\\04_groups.png": "c44e1b253590b8790fb46f196dca4cdb82fb9e200116d8a9d6b8a2d591826da1",
+      "reports\\explainable_ai\\v1\\plots\\04_isolation.png": "c609e6eff98bd42caa665fc6234a476ee28d9e913fe174834ffe7962b2ad193e",
+      "reports\\explainable_ai\\v1\\plots\\05_loadings.png": "ea5ab1f41a7d415171ae6b560dea0bd442f098677a2a9a45252a4a924f3949be",
+      "reports\\explainable_ai\\v1\\plots\\05_residuals.png": "116d77e2f592da232f09612293b0261dd64fc0ef97b90896eabf46e8c780abe6",
+      "reports\\explainable_ai\\v1\\plots\\06_linear.png": "7ae2eee418ed010b9f3c7852a59d0443a029517b7f431cb11427272f38bd0133",
+      "reports\\explainable_ai\\v1\\plots\\06_structure.png": "2866dc2d0315999f858ccdde31436f8a3c09f4b049f0fddfef2b216251160120",
+      "reports\\explainable_ai\\v1\\plots\\07_forest.png": "a29302a90591799f3cdf67e1085ac7e8305ec886930e7ed502a0bba1200a46ff",
+      "reports\\explainable_ai\\v1\\plots\\08_gain.png": "c0286cba0fdc4c2912fda75326708a9902820ec5cf6b050eb45c1a5f4d277caa",
+      "reports\\explainable_ai\\v1\\plots\\09_beeswarm.png": "a73a878ec048849688026f4b1c169a0dac6ab44d9332251d4234a91ec48771bf",
+      "reports\\explainable_ai\\v1\\plots\\09_waterfall.png": "e8c32f3b6b5d79b8fa17395e9b53429efb0aea730f3bf458cad7755aec60fbd7",
+      "reports\\explainable_ai\\v1\\plots\\10_importance.png": "f17c825331806b930de4a2786445c42d48ecc00cbf4ea87a5ea766e7a4898365",
+      "reports\\explainable_ai\\v1\\plots\\10_interactions.png": "b257a83d875eee57092d87969580a83ce6ed038684fd980a5d85fd133c59183e",
+      "reports\\explainable_ai\\v1\\plots\\11_activation.png": "98d1657da7ddf568c225aa19ea26566919acd3e80647a588975eaba9de450ed9",
+      "reports\\explainable_ai\\v1\\plots\\11_margins.png": "d4af8c7640232d6d573ec6cae7d1e824104bcd66699cf210b4b9cb1f79584403",
+      "reports\\explainable_ai\\v1\\plots\\12_temporal.png": "16ea8b9d2dd440507f57f6418ca08d134021dd9f81b9734f3d64dae0a12c1316",
+      "reports\\explainable_ai\\v1\\plots\\13_faithfulness.png": "5a4316ac7972d1ab7f4d439314dae03c66e1adfa704f9a56528ddd7d9d57d56c",
+      "reports\\explainable_ai\\v1\\plots\\13_ranks.png": "4540768e8af826a7e466142220a09732dea69806b6cf42f6895152b771958551",
+      "reports\\explainable_ai\\v1\\plots\\13_stability.png": "ee3139303569c0bef1f90f3ba7f368376bf611e21cab0ff762da8f1459ed7292",
+      "reports\\explainable_ai\\v1\\plots\\14_agreement.png": "af8e74483d379f0cb8a866ba096ccc021253158abd1f4c0b99b38c822982ca37",
+      "reports\\explainable_ai\\v1\\plots\\14_observed.png": "dd0d191f6755d19b41c3c4f8f5079f6d693a8132f5ba2bc5b83211bbe2e3e8a3",
+      "reports\\explainable_ai\\v1\\plots\\14_precursors.png": "02e3071b231e9c0bec6cb7b88c8cd4f944cd6d0b5a91a7e60af1690f011a6098",
+      "reports\\explainable_ai\\v1\\plots\\15_cost.png": "20b6769baff5bdd91c301eb0892ba5b94f6f9deff6f9de1996ed9bce828caa1c",
+      "notebooks\\08_explainable_ai.ipynb": "8c60bcc6fd77e183989733b09a9264b0314f7de23751b478acbb7c53de304794"
+    }
+  }
+}

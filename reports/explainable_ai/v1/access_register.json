@@ -1,0 +1,11 @@
+{
+  "inputs": {
+    "data\\model_ready\\train.parquet": "3f51aed098fc5540c3e4bbca42baaa6b59428babfb1bbdcb8d1b0b7fe7ef805b",
+    "data\\model_ready\\validation.parquet": "aba130a77dc8b8c882fd9693bf7491940d05d818b50cdb264f9c2b43ac9db50a",
+    "data\\processed\\train.parquet": "25dc98f8650f3c526b1c843dba455eff46dea1bf0d4b2eab88883daaee2ada60",
+    "data\\processed\\validation.parquet": "2621cf96795bbf43d78a6e040cc8958725486b86d45ba3622f520acd04ded214"
+  },
+  "denied": "all other data paths, heldout reports and score arrays",
+  "prior_hashes": "Notebook 07 artifact_verification.json",
+  "guard": "Python open hook plus approved file handles, no OS-wide monitoring"
+}

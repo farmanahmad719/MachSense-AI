@@ -1,0 +1,27 @@
+{
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "shap": "0.53.0",
+    "xgboost": "3.4.1",
+    "scikit-learn": "1.6.1",
+    "pandas": "2.2.3",
+    "numpy": "2.1.3",
+    "scipy": "1.15.3",
+    "joblib": "1.4.2",
+    "pyarrow": "19.0.0",
+    "nbclient": "0.10.2",
+    "nbformat": "5.10.4",
+    "psutil": "7.2.2",
+    "matplotlib": "3.10.0"
+  },
+  "books": {
+    "01_data_understanding.ipynb": "c89e5a6d407fbbfdccb95b9356a685348cfbdcf453d7f1826435ca1b6415d47c",
+    "02_eda.ipynb": "bcb6c4c578f3de2e8c6f60ed2056173b43f41b29f39c10f755799ce65b4009c0",
+    "03_preprocessing.ipynb": "5798ad9652373c5547eb83f5d7967db91d898ab8011480002eaaddb606fb3030",
+    "04_feature_engineering.ipynb": "187699ab2476bdc107d7a7382a992a68fd671994c94e46d24cf897d075dfa5f5",
+    "05_anomaly_detection.ipynb": "2ea334a63f98c15b4d6b6f35ccc097f8e405658e288741cec638b7a7fa2c2462",
+    "06_failure_prediction.ipynb": "b3f052211f8e5ab34f116fb7973f3199e0bd8698bdbbde9e6217656582f22de7",
+    "07_model_evaluation.ipynb": "5217b3b679ced10268914b8db5badf07298c4fb6e088d18b25e2c4b996431718"
+  }
+}

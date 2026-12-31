@@ -1,0 +1,55 @@
+{
+  "seed": 807,
+  "normal": "8 stratified by state then seeded fill, eligible and >24h from onset",
+  "bands_minutes": [
+    1440,
+    720,
+    360,
+    180,
+    60,
+    30,
+    15,
+    10,
+    5,
+    2,
+    1,
+    0
+  ],
+  "windows": "last available per (lower,upper] before event, common complete inputs",
+  "events": {
+    "F2": "2020-05-29 23:30:00",
+    "F3": "2020-06-05 10:00:00"
+  },
+  "episode": "first native matched and unmatched per model when retained",
+  "near": "closest absolute margin among bounded cases only",
+  "backgrounds": "two disjoint seeded draws of 32 complete February-March records, no evaluation labels; anomaly normal training only",
+  "stages": [
+    "104 structural audits",
+    "at most 21 cases per ID",
+    "first eight common rows for secondary methods"
+  ],
+  "deep": [
+    "Global",
+    "State",
+    "IF-C",
+    "PCA-C",
+    "LR-U-F1-1h-B",
+    "LR-U-F2-1h-B",
+    "RF-U-F1-1h-B",
+    "RF-U-F2-1h-B",
+    "XGB-U-F1-1h-B",
+    "XGB-U-F2-1h-B"
+  ],
+  "tolerances": {
+    "Global": 1e-12,
+    "State": 1e-12,
+    "IF": 1e-10,
+    "PCA": 1e-10,
+    "LR": 1e-10,
+    "RF": 1e-07,
+    "XGB": 0.0002
+  },
+  "ties": "stable schema order for display, average ranks and inclusive top-3 ties for comparisons",
+  "perturb": "one feature or family at a time; median, quartiles, independent median; binary mode; smooth +0.001 training sd first analog",
+  "scope": "development only; no tuning, calibration, fitting or operational decisions"
+}

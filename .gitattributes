@@ -103,3 +103,17 @@ scripts/evaluation_panels.py -text
 scripts/verify_evaluation_final.py -text
 tests/test_evaluation_final.py -text
 docs/audits/model_evaluation/07_steps_09_15_v1.md -text whitespace=cr-at-eol
+
+# Preserve the Notebook 08 v1 explanation evidence and source identities.
+notebooks/08_explainable_ai.ipynb -text
+reports/explainable_ai/v1/** -text whitespace=cr-at-eol
+docs/reports/explainable_ai/** -text whitespace=cr-at-eol
+docs/audits/explainable_ai/08_v1.md -text whitespace=cr-at-eol
+src/explainability.py -text
+scripts/xai_samples.py -text
+scripts/xai_review.py -text
+scripts/xai_analysis.py -text
+scripts/xai_evidence.py -text
+scripts/xai_plots.py -text
+scripts/verify_xai.py -text
+tests/test_explainability.py -text

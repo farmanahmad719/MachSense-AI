@@ -1,0 +1,38 @@
+"C:\Users\farman ahmad\anaconda3\python.exe" -B -m scripts.verify_xai --checkpoint
+test_additive (test_explainability.Methods.test_additive) ... ok
+test_bad_bias (test_explainability.Methods.test_bad_bias) ... ok
+test_channel_fallback (test_explainability.Methods.test_channel_fallback) ... ok
+test_class (test_explainability.Methods.test_class) ... ok
+test_contract (test_explainability.Methods.test_contract) ... ok
+test_encoding (test_explainability.Methods.test_encoding) ... ok
+test_groups (test_explainability.Methods.test_groups) ... ok
+test_guard (test_explainability.Methods.test_guard) ... ok
+test_historical (test_explainability.Methods.test_historical) ... ok
+test_if (test_explainability.Methods.test_if) ... ok
+test_invalid_digest (test_explainability.Methods.test_invalid_digest) ... ok
+test_invalid_digital (test_explainability.Methods.test_invalid_digital) ... ok
+test_invalid_reference (test_explainability.Methods.test_invalid_reference) ... ok
+test_matched (test_explainability.Methods.test_matched) ... ok
+test_max_reconstruction (test_explainability.Methods.test_max_reconstruction) ... ok
+test_missing (test_explainability.Methods.test_missing) ... ok
+test_notebook (test_explainability.Methods.test_notebook) ... ok
+test_order (test_explainability.Methods.test_order) ... ok
+test_pca (test_explainability.Methods.test_pca) ... ok
+test_ranks (test_explainability.Methods.test_ranks) ... ok
+test_reference (test_explainability.Methods.test_reference) ... ok
+test_registry (test_explainability.Methods.test_registry) ... ok
+test_repeats (test_explainability.Methods.test_repeats) ... ok
+test_replacement (test_explainability.Methods.test_replacement) ... ok
+test_sampling (test_explainability.Methods.test_sampling) ... ok
+test_scale (test_explainability.Methods.test_scale) ... ok
+test_unseen_rare (test_explainability.Methods.test_unseen_rare) ... ok
+test_unsupported (test_explainability.Methods.test_unsupported) ... ok
+test_warmup (test_explainability.Methods.test_warmup) ... ok
+test_z (test_explainability.Methods.test_z) ... ok
+test_zero_residual (test_explainability.Methods.test_zero_residual) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 0.467s
+
+OK
+failures=0 errors=0 skips=0

@@ -1,0 +1,18 @@
+{
+  "input": "verified registry + ordered development vector",
+  "branches": [
+    "unchanged frozen score",
+    "separate method adapter"
+  ],
+  "checks": [
+    "schema",
+    "additivity or diagnostic identity",
+    "group accounting",
+    "abstain on failure"
+  ],
+  "outputs": [
+    "ignored local contract",
+    "bounded summaries"
+  ],
+  "actions": []
+}
