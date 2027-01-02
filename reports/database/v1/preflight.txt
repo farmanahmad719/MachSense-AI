@@ -1,0 +1,22 @@
+## feature/state-aware-anomaly-detection...origin/feature/state-aware-anomaly-detection
+ M .env.example
+ M CODEX_STEP_14_COMPLETE_REPORT.md
+ M api/main.py
+ M api/schemas.py
+?? CODEX_AUDIT.md
+?? CODEX_STEP_14_INTERVIEW_PREP.md
+?? CODEX_STEP_14_PREFLIGHT_REPORT.md
+?? api/README.md
+?? api/__init__.py
+?? api/core/
+?? api/repositories/
+?? api/requirements.txt
+?? api/routes/
+?? api/services/
+?? docs/audits/backend/
+?? docs/reports/backend/
+?? reports/backend/
+?? scripts/backend_measure.py
+?? scripts/backend_startup.py
+?? scripts/backend_tests.py
+?? tests/test_backend.py

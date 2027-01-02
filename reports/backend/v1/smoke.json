@@ -1,0 +1,26 @@
+{
+  "get": {
+    "/health": 200,
+    "/ready": 200,
+    "/docs": 200,
+    "/openapi.json": 200,
+    "/api/v1/models": 200,
+    "/api/v1/models/Global": 200
+  },
+  "single": 200,
+  "batch": 200,
+  "activation": {
+    "raw": true,
+    "active": true,
+    "status": "active",
+    "elapsed": 30.0,
+    "activation": "2026-01-01T00:00:30",
+    "episode_id": 1,
+    "ended_episode": null,
+    "reset": null
+  },
+  "explained": [
+    "Global",
+    "LR-B-F1-1h-B"
+  ]
+}

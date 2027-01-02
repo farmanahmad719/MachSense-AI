@@ -1,0 +1,52 @@
+Changed database context to 'MachSenseAI'.
+version_num
+-----------
+ms01
+family|research_role|configurations
+------|-------------|--------------
+Global|reference|1
+IF|provisional challenger|1
+IF|research candidate|2
+LR|frozen research candidate|32
+PCA|provisional challenger|1
+PCA|research candidate|2
+RF|frozen research candidate|32
+State|research candidate|1
+XGB|frozen research candidate|32
+assets|synthetic_assets
+------|----------------
+11|11
+observations
+------------
+492
+predictions|scored|abstentions
+-----------|------|-----------
+984|888|96
+explanations|available
+------------|---------
+984|436
+status|episodes
+------|--------
+closed|2
+checkpoints
+-----------
+11
+missing_explanations
+--------------------
+0
+inconsistent_predictions
+------------------------
+0
+checkpoint_discrepancies
+------------------------
+0
+table_name|name|is_unique|is_disabled
+----------|----|---------|-----------
+episodes|ix_episode_time|0|0
+predictions|ix_prediction_model|0|0
+telemetry|uq_asset_time|1|0
+episodes|uq_open_episode|1|0
+predictions|uq_prediction|1|0
+untrusted_constraints
+---------------------
+0

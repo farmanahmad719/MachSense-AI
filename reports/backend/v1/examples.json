@@ -1,0 +1,1162 @@
+{
+  "single": {
+    "version": 1,
+    "asset": "A",
+    "timestamp": "2026-01-01T00:00:00",
+    "segment_id": 0,
+    "TP2": 20.0,
+    "H1": 8.0,
+    "DV_pressure": 0.0,
+    "Reservoirs": 9.0,
+    "Oil_temperature": 60.0,
+    "Motor_current": 2.0,
+    "COMP": 1,
+    "DV_eletric": 0,
+    "Towers": 1,
+    "MPG": 1,
+    "LPS": 0,
+    "Pressure_switch": 1
+  },
+  "single_response": {
+    "version": 1,
+    "identity": "72a786a1cd389af9d3e6651b09e38cfadeca85d578ec16389496e34547b25f68",
+    "asset": "A",
+    "timestamp": "2026-01-01T00:00:00",
+    "segment_id": 0,
+    "reset": "start",
+    "missing": [],
+    "quality": "complete",
+    "anomaly": {
+      "Global": {
+        "model_id": "Global",
+        "version": "sha256:44b0f2a922fa9e10414608a865c4f7571e1e23865906d5d53721814679ba9f13",
+        "schema": "eaa65c08745254f7a95387ebfb8b02c70b7743fbbfe2bce60716644a7a5a8907",
+        "timestamp": "2026-01-01T00:00:00",
+        "horizon_hours": null,
+        "score_type": "max absolute Z",
+        "score": 6.286413544634284,
+        "threshold": 3.1443386793426074,
+        "margin": 3.1420748652916766,
+        "available": true,
+        "reason": null,
+        "fallback": null,
+        "alert": {
+          "raw": true,
+          "active": false,
+          "status": "pending",
+          "elapsed": 0.0,
+          "activation": null,
+          "episode_id": null,
+          "ended_episode": null,
+          "reset": "start"
+        },
+        "explanation": {
+          "explanation_available": false,
+          "unavailable_reason": "disabled",
+          "alert_active": false
+        },
+        "quality_flags": []
+      }
+    },
+    "ranking": {
+      "LR-B-F1-1h-B": {
+        "model_id": "LR-B-F1-1h-B",
+        "version": "v1",
+        "schema": "d575ed50ed008f207da84aef5b8108647621613262bc88540d8649ccf690b8e2",
+        "timestamp": "2026-01-01T00:00:00",
+        "horizon_hours": 1,
+        "score_type": "decision_margin",
+        "score": null,
+        "threshold": 4.289337554146817,
+        "margin": null,
+        "available": false,
+        "reason": "warmup_or_missing_history",
+        "fallback": null,
+        "alert": {
+          "raw": null,
+          "active": null,
+          "status": "unavailable",
+          "elapsed": null,
+          "activation": null,
+          "episode_id": null,
+          "ended_episode": null,
+          "reset": "start"
+        },
+        "explanation": {
+          "explanation_available": false,
+          "unavailable_reason": "warmup_or_missing_history",
+          "alert_active": null
+        },
+        "quality_flags": []
+      }
+    },
+    "limitations": "Synthetic research only. Uncalibrated rankings. No causal or field validation.",
+    "batch_ms": 20.674100029282272
+  },
+  "batch": [
+    {
+      "version": 1,
+      "asset": "A",
+      "timestamp": "2026-01-01T00:00:10",
+      "segment_id": 0,
+      "TP2": 20.0,
+      "H1": 8.0,
+      "DV_pressure": 0.0,
+      "Reservoirs": 9.0,
+      "Oil_temperature": 60.0,
+      "Motor_current": 2.0,
+      "COMP": 1,
+      "DV_eletric": 0,
+      "Towers": 1,
+      "MPG": 1,
+      "LPS": 0,
+      "Pressure_switch": 1
+    },
+    {
+      "version": 1,
+      "asset": "A",
+      "timestamp": "2026-01-01T00:00:20",
+      "segment_id": 0,
+      "TP2": 20.0,
+      "H1": 8.0,
+      "DV_pressure": 0.0,
+      "Reservoirs": 9.0,
+      "Oil_temperature": 60.0,
+      "Motor_current": 2.0,
+      "COMP": 1,
+      "DV_eletric": 0,
+      "Towers": 1,
+      "MPG": 1,
+      "LPS": 0,
+      "Pressure_switch": 1
+    },
+    {
+      "version": 1,
+      "asset": "A",
+      "timestamp": "2026-01-01T00:00:30",
+      "segment_id": 0,
+      "TP2": 20.0,
+      "H1": 8.0,
+      "DV_pressure": 0.0,
+      "Reservoirs": 9.0,
+      "Oil_temperature": 60.0,
+      "Motor_current": 2.0,
+      "COMP": 1,
+      "DV_eletric": 0,
+      "Towers": 1,
+      "MPG": 1,
+      "LPS": 0,
+      "Pressure_switch": 1
+    },
+    {
+      "version": 1,
+      "asset": "A",
+      "timestamp": "2026-01-01T00:00:40",
+      "segment_id": 0,
+      "TP2": 20.0,
+      "H1": 8.0,
+      "DV_pressure": 0.0,
+      "Reservoirs": 9.0,
+      "Oil_temperature": 60.0,
+      "Motor_current": 2.0,
+      "COMP": 1,
+      "DV_eletric": 0,
+      "Towers": 1,
+      "MPG": 1,
+      "LPS": 0,
+      "Pressure_switch": 1
+    },
+    {
+      "version": 1,
+      "asset": "A",
+      "timestamp": "2026-01-01T00:00:50",
+      "segment_id": 0,
+      "TP2": 20.0,
+      "H1": 8.0,
+      "DV_pressure": 0.0,
+      "Reservoirs": 9.0,
+      "Oil_temperature": 60.0,
+      "Motor_current": 2.0,
+      "COMP": 1,
+      "DV_eletric": 0,
+      "Towers": 1,
+      "MPG": 1,
+      "LPS": 0,
+      "Pressure_switch": 1
+    },
+    {
+      "version": 1,
+      "asset": "A",
+      "timestamp": "2026-01-01T00:01:00",
+      "segment_id": 0,
+      "TP2": 20.0,
+      "H1": 8.0,
+      "DV_pressure": 0.0,
+      "Reservoirs": 9.0,
+      "Oil_temperature": 60.0,
+      "Motor_current": 2.0,
+      "COMP": 1,
+      "DV_eletric": 0,
+      "Towers": 1,
+      "MPG": 1,
+      "LPS": 0,
+      "Pressure_switch": 1
+    },
+    {
+      "version": 1,
+      "asset": "A",
+      "timestamp": "2026-01-01T00:01:10",
+      "segment_id": 0,
+      "TP2": 20.0,
+      "H1": 8.0,
+      "DV_pressure": 0.0,
+      "Reservoirs": 9.0,
+      "Oil_temperature": 60.0,
+      "Motor_current": 2.0,
+      "COMP": 1,
+      "DV_eletric": 0,
+      "Towers": 1,
+      "MPG": 1,
+      "LPS": 0,
+      "Pressure_switch": 1
+    }
+  ],
+  "batch_response": [
+    {
+      "version": 1,
+      "identity": "72a786a1cd389af9d3e6651b09e38cfadeca85d578ec16389496e34547b25f68",
+      "asset": "A",
+      "timestamp": "2026-01-01T00:00:10",
+      "segment_id": 0,
+      "reset": null,
+      "missing": [],
+      "quality": "complete",
+      "anomaly": {
+        "Global": {
+          "model_id": "Global",
+          "version": "sha256:44b0f2a922fa9e10414608a865c4f7571e1e23865906d5d53721814679ba9f13",
+          "schema": "eaa65c08745254f7a95387ebfb8b02c70b7743fbbfe2bce60716644a7a5a8907",
+          "timestamp": "2026-01-01T00:00:10",
+          "horizon_hours": null,
+          "score_type": "max absolute Z",
+          "score": 6.286413544634284,
+          "threshold": 3.1443386793426074,
+          "margin": 3.1420748652916766,
+          "available": true,
+          "reason": null,
+          "fallback": null,
+          "alert": {
+            "raw": true,
+            "active": false,
+            "status": "pending",
+            "elapsed": 10.0,
+            "activation": null,
+            "episode_id": null,
+            "ended_episode": null,
+            "reset": null
+          },
+          "explanation": {
+            "explanation_available": true,
+            "unavailable_reason": null,
+            "alert_active": false,
+            "schema_version": "1.0",
+            "model_id": "Global",
+            "model_version": "sha256:44b0f2a922fa9e10414608a865c4f7571e1e23865906d5d53721814679ba9f13",
+            "timestamp": "2026-01-01T00:00:10",
+            "asset": "A",
+            "segment_id": 0,
+            "explanation_method": "signed Z",
+            "feature_schema_hash": "eaa65c08745254f7a95387ebfb8b02c70b7743fbbfe2bce60716644a7a5a8907",
+            "model_artifact_hash": "44b0f2a922fa9e10414608a865c4f7571e1e23865906d5d53721814679ba9f13",
+            "reference_id": "Global",
+            "background_digest": null,
+            "score": 6.286413544634284,
+            "threshold": 3.1443386793426074,
+            "score_type": "statistical_baseline_v2",
+            "score_space": "max absolute Z",
+            "threshold_margin": 3.1420748652916766,
+            "base_value": null,
+            "feature_contributions": {
+              "TP2": 6.286413544634284,
+              "H1": 0.05619809781177617,
+              "DV_pressure": -0.1274914152521023,
+              "Reservoirs": 0.01503358093626938,
+              "Oil_temperature": 0.02087708426616292,
+              "Motor_current": 0.10728303372400474
+            },
+            "sensor_group_contributions": {
+              "TP2": 6.286413544634284,
+              "H1": 0.05619809781177617,
+              "DV_pressure": -0.1274914152521023,
+              "Reservoirs": 0.01503358093626938,
+              "Oil_temperature": 0.02087708426616292,
+              "Motor_current": 0.10728303372400474
+            },
+            "dominant_sensors": [
+              "TP2"
+            ],
+            "additivity_error": null,
+            "numerical_tolerance": 1e-12,
+            "runtime_ms": 1.687714281225843,
+            "reference_assumptions": "frozen statistical parameters",
+            "quality_flags": [
+              "nonadditive"
+            ],
+            "warning": "Model behavior only. Mechanical cause unverified."
+          },
+          "quality_flags": []
+        }
+      },
+      "ranking": {
+        "LR-B-F1-1h-B": {
+          "model_id": "LR-B-F1-1h-B",
+          "version": "v1",
+          "schema": "d575ed50ed008f207da84aef5b8108647621613262bc88540d8649ccf690b8e2",
+          "timestamp": "2026-01-01T00:00:10",
+          "horizon_hours": 1,
+          "score_type": "decision_margin",
+          "score": null,
+          "threshold": 4.289337554146817,
+          "margin": null,
+          "available": false,
+          "reason": "warmup_or_missing_history",
+          "fallback": null,
+          "alert": {
+            "raw": null,
+            "active": null,
+            "status": "unavailable",
+            "elapsed": null,
+            "activation": null,
+            "episode_id": null,
+            "ended_episode": null,
+            "reset": "unavailable"
+          },
+          "explanation": {
+            "explanation_available": false,
+            "unavailable_reason": "warmup_or_missing_history",
+            "alert_active": null
+          },
+          "quality_flags": []
+        }
+      },
+      "limitations": "Synthetic research only. Uncalibrated rankings. No causal or field validation.",
+      "batch_ms": 57.4666999746114
+    },
+    {
+      "version": 1,
+      "identity": "72a786a1cd389af9d3e6651b09e38cfadeca85d578ec16389496e34547b25f68",
+      "asset": "A",
+      "timestamp": "2026-01-01T00:00:20",
+      "segment_id": 0,
+      "reset": null,
+      "missing": [],
+      "quality": "complete",
+      "anomaly": {
+        "Global": {
+          "model_id": "Global",
+          "version": "sha256:44b0f2a922fa9e10414608a865c4f7571e1e23865906d5d53721814679ba9f13",
+          "schema": "eaa65c08745254f7a95387ebfb8b02c70b7743fbbfe2bce60716644a7a5a8907",
+          "timestamp": "2026-01-01T00:00:20",
+          "horizon_hours": null,
+          "score_type": "max absolute Z",
+          "score": 6.286413544634284,
+          "threshold": 3.1443386793426074,
+          "margin": 3.1420748652916766,
+          "available": true,
+          "reason": null,
+          "fallback": null,
+          "alert": {
+            "raw": true,
+            "active": false,
+            "status": "pending",
+            "elapsed": 20.0,
+            "activation": null,
+            "episode_id": null,
+            "ended_episode": null,
+            "reset": null
+          },
+          "explanation": {
+            "explanation_available": true,
+            "unavailable_reason": null,
+            "alert_active": false,
+            "schema_version": "1.0",
+            "model_id": "Global",
+            "model_version": "sha256:44b0f2a922fa9e10414608a865c4f7571e1e23865906d5d53721814679ba9f13",
+            "timestamp": "2026-01-01T00:00:20",
+            "asset": "A",
+            "segment_id": 0,
+            "explanation_method": "signed Z",
+            "feature_schema_hash": "eaa65c08745254f7a95387ebfb8b02c70b7743fbbfe2bce60716644a7a5a8907",
+            "model_artifact_hash": "44b0f2a922fa9e10414608a865c4f7571e1e23865906d5d53721814679ba9f13",
+            "reference_id": "Global",
+            "background_digest": null,
+            "score": 6.286413544634284,
+            "threshold": 3.1443386793426074,
+            "score_type": "statistical_baseline_v2",
+            "score_space": "max absolute Z",
+            "threshold_margin": 3.1420748652916766,
+            "base_value": null,
+            "feature_contributions": {
+              "TP2": 6.286413544634284,
+              "H1": 0.05619809781177617,
+              "DV_pressure": -0.1274914152521023,
+              "Reservoirs": 0.01503358093626938,
+              "Oil_temperature": 0.02087708426616292,
+              "Motor_current": 0.10728303372400474
+            },
+            "sensor_group_contributions": {
+              "TP2": 6.286413544634284,
+              "H1": 0.05619809781177617,
+              "DV_pressure": -0.1274914152521023,
+              "Reservoirs": 0.01503358093626938,
+              "Oil_temperature": 0.02087708426616292,
+              "Motor_current": 0.10728303372400474
+            },
+            "dominant_sensors": [
+              "TP2"
+            ],
+            "additivity_error": null,
+            "numerical_tolerance": 1e-12,
+            "runtime_ms": 1.687714281225843,
+            "reference_assumptions": "frozen statistical parameters",
+            "quality_flags": [
+              "nonadditive"
+            ],
+            "warning": "Model behavior only. Mechanical cause unverified."
+          },
+          "quality_flags": []
+        }
+      },
+      "ranking": {
+        "LR-B-F1-1h-B": {
+          "model_id": "LR-B-F1-1h-B",
+          "version": "v1",
+          "schema": "d575ed50ed008f207da84aef5b8108647621613262bc88540d8649ccf690b8e2",
+          "timestamp": "2026-01-01T00:00:20",
+          "horizon_hours": 1,
+          "score_type": "decision_margin",
+          "score": null,
+          "threshold": 4.289337554146817,
+          "margin": null,
+          "available": false,
+          "reason": "warmup_or_missing_history",
+          "fallback": null,
+          "alert": {
+            "raw": null,
+            "active": null,
+            "status": "unavailable",
+            "elapsed": null,
+            "activation": null,
+            "episode_id": null,
+            "ended_episode": null,
+            "reset": "unavailable"
+          },
+          "explanation": {
+            "explanation_available": false,
+            "unavailable_reason": "warmup_or_missing_history",
+            "alert_active": null
+          },
+          "quality_flags": []
+        }
+      },
+      "limitations": "Synthetic research only. Uncalibrated rankings. No causal or field validation.",
+      "batch_ms": 57.4666999746114
+    },
+    {
+      "version": 1,
+      "identity": "72a786a1cd389af9d3e6651b09e38cfadeca85d578ec16389496e34547b25f68",
+      "asset": "A",
+      "timestamp": "2026-01-01T00:00:30",
+      "segment_id": 0,
+      "reset": null,
+      "missing": [],
+      "quality": "complete",
+      "anomaly": {
+        "Global": {
+          "model_id": "Global",
+          "version": "sha256:44b0f2a922fa9e10414608a865c4f7571e1e23865906d5d53721814679ba9f13",
+          "schema": "eaa65c08745254f7a95387ebfb8b02c70b7743fbbfe2bce60716644a7a5a8907",
+          "timestamp": "2026-01-01T00:00:30",
+          "horizon_hours": null,
+          "score_type": "max absolute Z",
+          "score": 6.286413544634284,
+          "threshold": 3.1443386793426074,
+          "margin": 3.1420748652916766,
+          "available": true,
+          "reason": null,
+          "fallback": null,
+          "alert": {
+            "raw": true,
+            "active": true,
+            "status": "active",
+            "elapsed": 30.0,
+            "activation": "2026-01-01T00:00:30",
+            "episode_id": 1,
+            "ended_episode": null,
+            "reset": null
+          },
+          "explanation": {
+            "explanation_available": true,
+            "unavailable_reason": null,
+            "alert_active": true,
+            "schema_version": "1.0",
+            "model_id": "Global",
+            "model_version": "sha256:44b0f2a922fa9e10414608a865c4f7571e1e23865906d5d53721814679ba9f13",
+            "timestamp": "2026-01-01T00:00:30",
+            "asset": "A",
+            "segment_id": 0,
+            "explanation_method": "signed Z",
+            "feature_schema_hash": "eaa65c08745254f7a95387ebfb8b02c70b7743fbbfe2bce60716644a7a5a8907",
+            "model_artifact_hash": "44b0f2a922fa9e10414608a865c4f7571e1e23865906d5d53721814679ba9f13",
+            "reference_id": "Global",
+            "background_digest": null,
+            "score": 6.286413544634284,
+            "threshold": 3.1443386793426074,
+            "score_type": "statistical_baseline_v2",
+            "score_space": "max absolute Z",
+            "threshold_margin": 3.1420748652916766,
+            "base_value": null,
+            "feature_contributions": {
+              "TP2": 6.286413544634284,
+              "H1": 0.05619809781177617,
+              "DV_pressure": -0.1274914152521023,
+              "Reservoirs": 0.01503358093626938,
+              "Oil_temperature": 0.02087708426616292,
+              "Motor_current": 0.10728303372400474
+            },
+            "sensor_group_contributions": {
+              "TP2": 6.286413544634284,
+              "H1": 0.05619809781177617,
+              "DV_pressure": -0.1274914152521023,
+              "Reservoirs": 0.01503358093626938,
+              "Oil_temperature": 0.02087708426616292,
+              "Motor_current": 0.10728303372400474
+            },
+            "dominant_sensors": [
+              "TP2"
+            ],
+            "additivity_error": null,
+            "numerical_tolerance": 1e-12,
+            "runtime_ms": 1.687714281225843,
+            "reference_assumptions": "frozen statistical parameters",
+            "quality_flags": [
+              "nonadditive"
+            ],
+            "warning": "Model behavior only. Mechanical cause unverified."
+          },
+          "quality_flags": []
+        }
+      },
+      "ranking": {
+        "LR-B-F1-1h-B": {
+          "model_id": "LR-B-F1-1h-B",
+          "version": "v1",
+          "schema": "d575ed50ed008f207da84aef5b8108647621613262bc88540d8649ccf690b8e2",
+          "timestamp": "2026-01-01T00:00:30",
+          "horizon_hours": 1,
+          "score_type": "decision_margin",
+          "score": null,
+          "threshold": 4.289337554146817,
+          "margin": null,
+          "available": false,
+          "reason": "warmup_or_missing_history",
+          "fallback": null,
+          "alert": {
+            "raw": null,
+            "active": null,
+            "status": "unavailable",
+            "elapsed": null,
+            "activation": null,
+            "episode_id": null,
+            "ended_episode": null,
+            "reset": "unavailable"
+          },
+          "explanation": {
+            "explanation_available": false,
+            "unavailable_reason": "warmup_or_missing_history",
+            "alert_active": null
+          },
+          "quality_flags": []
+        }
+      },
+      "limitations": "Synthetic research only. Uncalibrated rankings. No causal or field validation.",
+      "batch_ms": 57.4666999746114
+    },
+    {
+      "version": 1,
+      "identity": "72a786a1cd389af9d3e6651b09e38cfadeca85d578ec16389496e34547b25f68",
+      "asset": "A",
+      "timestamp": "2026-01-01T00:00:40",
+      "segment_id": 0,
+      "reset": null,
+      "missing": [],
+      "quality": "complete",
+      "anomaly": {
+        "Global": {
+          "model_id": "Global",
+          "version": "sha256:44b0f2a922fa9e10414608a865c4f7571e1e23865906d5d53721814679ba9f13",
+          "schema": "eaa65c08745254f7a95387ebfb8b02c70b7743fbbfe2bce60716644a7a5a8907",
+          "timestamp": "2026-01-01T00:00:40",
+          "horizon_hours": null,
+          "score_type": "max absolute Z",
+          "score": 6.286413544634284,
+          "threshold": 3.1443386793426074,
+          "margin": 3.1420748652916766,
+          "available": true,
+          "reason": null,
+          "fallback": null,
+          "alert": {
+            "raw": true,
+            "active": true,
+            "status": "active",
+            "elapsed": 40.0,
+            "activation": "2026-01-01T00:00:30",
+            "episode_id": 1,
+            "ended_episode": null,
+            "reset": null
+          },
+          "explanation": {
+            "explanation_available": true,
+            "unavailable_reason": null,
+            "alert_active": true,
+            "schema_version": "1.0",
+            "model_id": "Global",
+            "model_version": "sha256:44b0f2a922fa9e10414608a865c4f7571e1e23865906d5d53721814679ba9f13",
+            "timestamp": "2026-01-01T00:00:40",
+            "asset": "A",
+            "segment_id": 0,
+            "explanation_method": "signed Z",
+            "feature_schema_hash": "eaa65c08745254f7a95387ebfb8b02c70b7743fbbfe2bce60716644a7a5a8907",
+            "model_artifact_hash": "44b0f2a922fa9e10414608a865c4f7571e1e23865906d5d53721814679ba9f13",
+            "reference_id": "Global",
+            "background_digest": null,
+            "score": 6.286413544634284,
+            "threshold": 3.1443386793426074,
+            "score_type": "statistical_baseline_v2",
+            "score_space": "max absolute Z",
+            "threshold_margin": 3.1420748652916766,
+            "base_value": null,
+            "feature_contributions": {
+              "TP2": 6.286413544634284,
+              "H1": 0.05619809781177617,
+              "DV_pressure": -0.1274914152521023,
+              "Reservoirs": 0.01503358093626938,
+              "Oil_temperature": 0.02087708426616292,
+              "Motor_current": 0.10728303372400474
+            },
+            "sensor_group_contributions": {
+              "TP2": 6.286413544634284,
+              "H1": 0.05619809781177617,
+              "DV_pressure": -0.1274914152521023,
+              "Reservoirs": 0.01503358093626938,
+              "Oil_temperature": 0.02087708426616292,
+              "Motor_current": 0.10728303372400474
+            },
+            "dominant_sensors": [
+              "TP2"
+            ],
+            "additivity_error": null,
+            "numerical_tolerance": 1e-12,
+            "runtime_ms": 1.687714281225843,
+            "reference_assumptions": "frozen statistical parameters",
+            "quality_flags": [
+              "nonadditive"
+            ],
+            "warning": "Model behavior only. Mechanical cause unverified."
+          },
+          "quality_flags": []
+        }
+      },
+      "ranking": {
+        "LR-B-F1-1h-B": {
+          "model_id": "LR-B-F1-1h-B",
+          "version": "v1",
+          "schema": "d575ed50ed008f207da84aef5b8108647621613262bc88540d8649ccf690b8e2",
+          "timestamp": "2026-01-01T00:00:40",
+          "horizon_hours": 1,
+          "score_type": "decision_margin",
+          "score": null,
+          "threshold": 4.289337554146817,
+          "margin": null,
+          "available": false,
+          "reason": "warmup_or_missing_history",
+          "fallback": null,
+          "alert": {
+            "raw": null,
+            "active": null,
+            "status": "unavailable",
+            "elapsed": null,
+            "activation": null,
+            "episode_id": null,
+            "ended_episode": null,
+            "reset": "unavailable"
+          },
+          "explanation": {
+            "explanation_available": false,
+            "unavailable_reason": "warmup_or_missing_history",
+            "alert_active": null
+          },
+          "quality_flags": []
+        }
+      },
+      "limitations": "Synthetic research only. Uncalibrated rankings. No causal or field validation.",
+      "batch_ms": 57.4666999746114
+    },
+    {
+      "version": 1,
+      "identity": "72a786a1cd389af9d3e6651b09e38cfadeca85d578ec16389496e34547b25f68",
+      "asset": "A",
+      "timestamp": "2026-01-01T00:00:50",
+      "segment_id": 0,
+      "reset": null,
+      "missing": [],
+      "quality": "complete",
+      "anomaly": {
+        "Global": {
+          "model_id": "Global",
+          "version": "sha256:44b0f2a922fa9e10414608a865c4f7571e1e23865906d5d53721814679ba9f13",
+          "schema": "eaa65c08745254f7a95387ebfb8b02c70b7743fbbfe2bce60716644a7a5a8907",
+          "timestamp": "2026-01-01T00:00:50",
+          "horizon_hours": null,
+          "score_type": "max absolute Z",
+          "score": 6.286413544634284,
+          "threshold": 3.1443386793426074,
+          "margin": 3.1420748652916766,
+          "available": true,
+          "reason": null,
+          "fallback": null,
+          "alert": {
+            "raw": true,
+            "active": true,
+            "status": "active",
+            "elapsed": 50.0,
+            "activation": "2026-01-01T00:00:30",
+            "episode_id": 1,
+            "ended_episode": null,
+            "reset": null
+          },
+          "explanation": {
+            "explanation_available": true,
+            "unavailable_reason": null,
+            "alert_active": true,
+            "schema_version": "1.0",
+            "model_id": "Global",
+            "model_version": "sha256:44b0f2a922fa9e10414608a865c4f7571e1e23865906d5d53721814679ba9f13",
+            "timestamp": "2026-01-01T00:00:50",
+            "asset": "A",
+            "segment_id": 0,
+            "explanation_method": "signed Z",
+            "feature_schema_hash": "eaa65c08745254f7a95387ebfb8b02c70b7743fbbfe2bce60716644a7a5a8907",
+            "model_artifact_hash": "44b0f2a922fa9e10414608a865c4f7571e1e23865906d5d53721814679ba9f13",
+            "reference_id": "Global",
+            "background_digest": null,
+            "score": 6.286413544634284,
+            "threshold": 3.1443386793426074,
+            "score_type": "statistical_baseline_v2",
+            "score_space": "max absolute Z",
+            "threshold_margin": 3.1420748652916766,
+            "base_value": null,
+            "feature_contributions": {
+              "TP2": 6.286413544634284,
+              "H1": 0.05619809781177617,
+              "DV_pressure": -0.1274914152521023,
+              "Reservoirs": 0.01503358093626938,
+              "Oil_temperature": 0.02087708426616292,
+              "Motor_current": 0.10728303372400474
+            },
+            "sensor_group_contributions": {
+              "TP2": 6.286413544634284,
+              "H1": 0.05619809781177617,
+              "DV_pressure": -0.1274914152521023,
+              "Reservoirs": 0.01503358093626938,
+              "Oil_temperature": 0.02087708426616292,
+              "Motor_current": 0.10728303372400474
+            },
+            "dominant_sensors": [
+              "TP2"
+            ],
+            "additivity_error": null,
+            "numerical_tolerance": 1e-12,
+            "runtime_ms": 1.687714281225843,
+            "reference_assumptions": "frozen statistical parameters",
+            "quality_flags": [
+              "nonadditive"
+            ],
+            "warning": "Model behavior only. Mechanical cause unverified."
+          },
+          "quality_flags": []
+        }
+      },
+      "ranking": {
+        "LR-B-F1-1h-B": {
+          "model_id": "LR-B-F1-1h-B",
+          "version": "v1",
+          "schema": "d575ed50ed008f207da84aef5b8108647621613262bc88540d8649ccf690b8e2",
+          "timestamp": "2026-01-01T00:00:50",
+          "horizon_hours": 1,
+          "score_type": "decision_margin",
+          "score": null,
+          "threshold": 4.289337554146817,
+          "margin": null,
+          "available": false,
+          "reason": "warmup_or_missing_history",
+          "fallback": null,
+          "alert": {
+            "raw": null,
+            "active": null,
+            "status": "unavailable",
+            "elapsed": null,
+            "activation": null,
+            "episode_id": null,
+            "ended_episode": null,
+            "reset": "unavailable"
+          },
+          "explanation": {
+            "explanation_available": false,
+            "unavailable_reason": "warmup_or_missing_history",
+            "alert_active": null
+          },
+          "quality_flags": []
+        }
+      },
+      "limitations": "Synthetic research only. Uncalibrated rankings. No causal or field validation.",
+      "batch_ms": 57.4666999746114
+    },
+    {
+      "version": 1,
+      "identity": "72a786a1cd389af9d3e6651b09e38cfadeca85d578ec16389496e34547b25f68",
+      "asset": "A",
+      "timestamp": "2026-01-01T00:01:00",
+      "segment_id": 0,
+      "reset": null,
+      "missing": [],
+      "quality": "complete",
+      "anomaly": {
+        "Global": {
+          "model_id": "Global",
+          "version": "sha256:44b0f2a922fa9e10414608a865c4f7571e1e23865906d5d53721814679ba9f13",
+          "schema": "eaa65c08745254f7a95387ebfb8b02c70b7743fbbfe2bce60716644a7a5a8907",
+          "timestamp": "2026-01-01T00:01:00",
+          "horizon_hours": null,
+          "score_type": "max absolute Z",
+          "score": 6.286413544634284,
+          "threshold": 3.1443386793426074,
+          "margin": 3.1420748652916766,
+          "available": true,
+          "reason": null,
+          "fallback": null,
+          "alert": {
+            "raw": true,
+            "active": true,
+            "status": "active",
+            "elapsed": 60.0,
+            "activation": "2026-01-01T00:00:30",
+            "episode_id": 1,
+            "ended_episode": null,
+            "reset": null
+          },
+          "explanation": {
+            "explanation_available": true,
+            "unavailable_reason": null,
+            "alert_active": true,
+            "schema_version": "1.0",
+            "model_id": "Global",
+            "model_version": "sha256:44b0f2a922fa9e10414608a865c4f7571e1e23865906d5d53721814679ba9f13",
+            "timestamp": "2026-01-01T00:01:00",
+            "asset": "A",
+            "segment_id": 0,
+            "explanation_method": "signed Z",
+            "feature_schema_hash": "eaa65c08745254f7a95387ebfb8b02c70b7743fbbfe2bce60716644a7a5a8907",
+            "model_artifact_hash": "44b0f2a922fa9e10414608a865c4f7571e1e23865906d5d53721814679ba9f13",
+            "reference_id": "Global",
+            "background_digest": null,
+            "score": 6.286413544634284,
+            "threshold": 3.1443386793426074,
+            "score_type": "statistical_baseline_v2",
+            "score_space": "max absolute Z",
+            "threshold_margin": 3.1420748652916766,
+            "base_value": null,
+            "feature_contributions": {
+              "TP2": 6.286413544634284,
+              "H1": 0.05619809781177617,
+              "DV_pressure": -0.1274914152521023,
+              "Reservoirs": 0.01503358093626938,
+              "Oil_temperature": 0.02087708426616292,
+              "Motor_current": 0.10728303372400474
+            },
+            "sensor_group_contributions": {
+              "TP2": 6.286413544634284,
+              "H1": 0.05619809781177617,
+              "DV_pressure": -0.1274914152521023,
+              "Reservoirs": 0.01503358093626938,
+              "Oil_temperature": 0.02087708426616292,
+              "Motor_current": 0.10728303372400474
+            },
+            "dominant_sensors": [
+              "TP2"
+            ],
+            "additivity_error": null,
+            "numerical_tolerance": 1e-12,
+            "runtime_ms": 1.687714281225843,
+            "reference_assumptions": "frozen statistical parameters",
+            "quality_flags": [
+              "nonadditive"
+            ],
+            "warning": "Model behavior only. Mechanical cause unverified."
+          },
+          "quality_flags": []
+        }
+      },
+      "ranking": {
+        "LR-B-F1-1h-B": {
+          "model_id": "LR-B-F1-1h-B",
+          "version": "v1",
+          "schema": "d575ed50ed008f207da84aef5b8108647621613262bc88540d8649ccf690b8e2",
+          "timestamp": "2026-01-01T00:01:00",
+          "horizon_hours": 1,
+          "score_type": "decision_margin",
+          "score": -237.0165200664366,
+          "threshold": 4.289337554146817,
+          "margin": -241.30585762058342,
+          "available": true,
+          "reason": null,
+          "fallback": null,
+          "alert": {
+            "raw": false,
+            "active": false,
+            "status": "below_or_equal",
+            "elapsed": 0.0,
+            "activation": null,
+            "episode_id": null,
+            "ended_episode": null,
+            "reset": "non_exceedance"
+          },
+          "explanation": {
+            "explanation_available": true,
+            "unavailable_reason": null,
+            "alert_active": false,
+            "schema_version": "1.0",
+            "model_id": "LR-B-F1-1h-B",
+            "model_version": "v1",
+            "timestamp": "2026-01-01T00:01:00",
+            "asset": "A",
+            "segment_id": 0,
+            "explanation_method": "linear margin",
+            "feature_schema_hash": "d575ed50ed008f207da84aef5b8108647621613262bc88540d8649ccf690b8e2",
+            "model_artifact_hash": "14b9245f76d1f1392cb446f2f2a473d6d36e7e09550f357c50d15b416909c805",
+            "reference_id": "LR-B-F1-1h-B",
+            "background_digest": null,
+            "score": -237.0165200664366,
+            "threshold": 4.289337554146817,
+            "score_type": "decision_margin",
+            "score_space": "decision_margin",
+            "threshold_margin": -241.30585762058342,
+            "base_value": -76.60882490941462,
+            "feature_contributions": {
+              "TP2": -40.50308934217165,
+              "H1": 0.3512573330730525,
+              "DV_pressure": -0.047046044416519474,
+              "Reservoirs": 0.3461041131649966,
+              "Oil_temperature": -1.3118235131134572,
+              "Motor_current": -2.202866541790356,
+              "TP2_prior6": -58.1027987698758,
+              "TP2_mean7": -53.93869495576123,
+              "TP2_delta6": 0.0029159965205941647,
+              "Motor_current_prior6": -2.731088435883488,
+              "Motor_current_mean7": -2.285374641655161,
+              "Motor_current_delta6": 0.014809644887047268
+            },
+            "sensor_group_contributions": {
+              "TP2": -152.5416670712881,
+              "H1": 0.3512573330730525,
+              "DV_pressure": -0.047046044416519474,
+              "Reservoirs": 0.3461041131649966,
+              "Oil_temperature": -1.3118235131134572,
+              "Motor_current": -7.204519974441958
+            },
+            "dominant_sensors": [
+              "TP2"
+            ],
+            "additivity_error": 0.0,
+            "numerical_tolerance": 1e-10,
+            "runtime_ms": 5.248800007393584,
+            "reference_assumptions": "standardized zero",
+            "quality_flags": [],
+            "warning": "Model behavior only. Mechanical cause unverified."
+          },
+          "quality_flags": []
+        }
+      },
+      "limitations": "Synthetic research only. Uncalibrated rankings. No causal or field validation.",
+      "batch_ms": 57.4666999746114
+    },
+    {
+      "version": 1,
+      "identity": "72a786a1cd389af9d3e6651b09e38cfadeca85d578ec16389496e34547b25f68",
+      "asset": "A",
+      "timestamp": "2026-01-01T00:01:10",
+      "segment_id": 0,
+      "reset": null,
+      "missing": [],
+      "quality": "complete",
+      "anomaly": {
+        "Global": {
+          "model_id": "Global",
+          "version": "sha256:44b0f2a922fa9e10414608a865c4f7571e1e23865906d5d53721814679ba9f13",
+          "schema": "eaa65c08745254f7a95387ebfb8b02c70b7743fbbfe2bce60716644a7a5a8907",
+          "timestamp": "2026-01-01T00:01:10",
+          "horizon_hours": null,
+          "score_type": "max absolute Z",
+          "score": 6.286413544634284,
+          "threshold": 3.1443386793426074,
+          "margin": 3.1420748652916766,
+          "available": true,
+          "reason": null,
+          "fallback": null,
+          "alert": {
+            "raw": true,
+            "active": true,
+            "status": "active",
+            "elapsed": 70.0,
+            "activation": "2026-01-01T00:00:30",
+            "episode_id": 1,
+            "ended_episode": null,
+            "reset": null
+          },
+          "explanation": {
+            "explanation_available": true,
+            "unavailable_reason": null,
+            "alert_active": true,
+            "schema_version": "1.0",
+            "model_id": "Global",
+            "model_version": "sha256:44b0f2a922fa9e10414608a865c4f7571e1e23865906d5d53721814679ba9f13",
+            "timestamp": "2026-01-01T00:01:10",
+            "asset": "A",
+            "segment_id": 0,
+            "explanation_method": "signed Z",
+            "feature_schema_hash": "eaa65c08745254f7a95387ebfb8b02c70b7743fbbfe2bce60716644a7a5a8907",
+            "model_artifact_hash": "44b0f2a922fa9e10414608a865c4f7571e1e23865906d5d53721814679ba9f13",
+            "reference_id": "Global",
+            "background_digest": null,
+            "score": 6.286413544634284,
+            "threshold": 3.1443386793426074,
+            "score_type": "statistical_baseline_v2",
+            "score_space": "max absolute Z",
+            "threshold_margin": 3.1420748652916766,
+            "base_value": null,
+            "feature_contributions": {
+              "TP2": 6.286413544634284,
+              "H1": 0.05619809781177617,
+              "DV_pressure": -0.1274914152521023,
+              "Reservoirs": 0.01503358093626938,
+              "Oil_temperature": 0.02087708426616292,
+              "Motor_current": 0.10728303372400474
+            },
+            "sensor_group_contributions": {
+              "TP2": 6.286413544634284,
+              "H1": 0.05619809781177617,
+              "DV_pressure": -0.1274914152521023,
+              "Reservoirs": 0.01503358093626938,
+              "Oil_temperature": 0.02087708426616292,
+              "Motor_current": 0.10728303372400474
+            },
+            "dominant_sensors": [
+              "TP2"
+            ],
+            "additivity_error": null,
+            "numerical_tolerance": 1e-12,
+            "runtime_ms": 1.687714281225843,
+            "reference_assumptions": "frozen statistical parameters",
+            "quality_flags": [
+              "nonadditive"
+            ],
+            "warning": "Model behavior only. Mechanical cause unverified."
+          },
+          "quality_flags": []
+        }
+      },
+      "ranking": {
+        "LR-B-F1-1h-B": {
+          "model_id": "LR-B-F1-1h-B",
+          "version": "v1",
+          "schema": "d575ed50ed008f207da84aef5b8108647621613262bc88540d8649ccf690b8e2",
+          "timestamp": "2026-01-01T00:01:10",
+          "horizon_hours": 1,
+          "score_type": "decision_margin",
+          "score": -237.0165200664366,
+          "threshold": 4.289337554146817,
+          "margin": -241.30585762058342,
+          "available": true,
+          "reason": null,
+          "fallback": null,
+          "alert": {
+            "raw": false,
+            "active": false,
+            "status": "below_or_equal",
+            "elapsed": 0.0,
+            "activation": null,
+            "episode_id": null,
+            "ended_episode": null,
+            "reset": "non_exceedance"
+          },
+          "explanation": {
+            "explanation_available": true,
+            "unavailable_reason": null,
+            "alert_active": false,
+            "schema_version": "1.0",
+            "model_id": "LR-B-F1-1h-B",
+            "model_version": "v1",
+            "timestamp": "2026-01-01T00:01:10",
+            "asset": "A",
+            "segment_id": 0,
+            "explanation_method": "linear margin",
+            "feature_schema_hash": "d575ed50ed008f207da84aef5b8108647621613262bc88540d8649ccf690b8e2",
+            "model_artifact_hash": "14b9245f76d1f1392cb446f2f2a473d6d36e7e09550f357c50d15b416909c805",
+            "reference_id": "LR-B-F1-1h-B",
+            "background_digest": null,
+            "score": -237.0165200664366,
+            "threshold": 4.289337554146817,
+            "score_type": "decision_margin",
+            "score_space": "decision_margin",
+            "threshold_margin": -241.30585762058342,
+            "base_value": -76.60882490941462,
+            "feature_contributions": {
+              "TP2": -40.50308934217165,
+              "H1": 0.3512573330730525,
+              "DV_pressure": -0.047046044416519474,
+              "Reservoirs": 0.3461041131649966,
+              "Oil_temperature": -1.3118235131134572,
+              "Motor_current": -2.202866541790356,
+              "TP2_prior6": -58.1027987698758,
+              "TP2_mean7": -53.93869495576123,
+              "TP2_delta6": 0.0029159965205941647,
+              "Motor_current_prior6": -2.731088435883488,
+              "Motor_current_mean7": -2.285374641655161,
+              "Motor_current_delta6": 0.014809644887047268
+            },
+            "sensor_group_contributions": {
+              "TP2": -152.5416670712881,
+              "H1": 0.3512573330730525,
+              "DV_pressure": -0.047046044416519474,
+              "Reservoirs": 0.3461041131649966,
+              "Oil_temperature": -1.3118235131134572,
+              "Motor_current": -7.204519974441958
+            },
+            "dominant_sensors": [
+              "TP2"
+            ],
+            "additivity_error": 0.0,
+            "numerical_tolerance": 1e-10,
+            "runtime_ms": 5.248800007393584,
+            "reference_assumptions": "standardized zero",
+            "quality_flags": [],
+            "warning": "Model behavior only. Mechanical cause unverified."
+          },
+          "quality_flags": []
+        }
+      },
+      "limitations": "Synthetic research only. Uncalibrated rankings. No causal or field validation.",
+      "batch_ms": 57.4666999746114
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "assets": {
+    "A": "synthetic-def165af82-stream-A",
+    "B": "synthetic-def165af82-stream-B"
+  },
+  "models": [
+    "Global",
+    "LR-B-F1-1h-B"
+  ],
+  "observations": 128,
+  "predictions": 256,
+  "explanations": 256,
+  "available": 217,
+  "unavailable": 39,
+  "max_error": 0.0,
+  "restarted_after": 88,
+  "restored": 40,
+  "rejected_order": 2,
+  "episode": {
+    "episode_id": 2,
+    "asset_id": "synthetic-def165af82-stream-A",
+    "model_id": "Global",
+    "model_version": "sha256:44b0f2a922fa9e10414608a865c4f7571e1e23865906d5d53721814679ba9f13",
+    "sequence_no": 1,
+    "activation_ns": 1767226030000000000,
+    "last_active_ns": 1767226060000000000,
+    "closure_ns": 1767226070000000000,
+    "status": "closed",
+    "closure_reason": "non_exceedance",
+    "quality": [],
+    "acknowledged_at": null,
+    "acknowledged_by": null
+  }
+}
