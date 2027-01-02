@@ -1,0 +1,730 @@
+[
+  {
+    "model": "Global",
+    "error": 0.0,
+    "method": "signed Z",
+    "tolerance": 1e-12,
+    "rows": 2
+  },
+  {
+    "model": "State",
+    "error": 0.0,
+    "method": "conditional Z",
+    "tolerance": 1e-12,
+    "rows": 2
+  },
+  {
+    "model": "IF-A",
+    "error": 0.0,
+    "method": "replacement",
+    "tolerance": 1e-10,
+    "rows": 2
+  },
+  {
+    "model": "IF-B",
+    "error": 0.0,
+    "method": "replacement",
+    "tolerance": 1e-10,
+    "rows": 2
+  },
+  {
+    "model": "IF-C",
+    "error": 0.0,
+    "method": "replacement",
+    "tolerance": 1e-10,
+    "rows": 2
+  },
+  {
+    "model": "PCA-A",
+    "error": 0.0,
+    "method": "residual MSE",
+    "tolerance": 1e-10,
+    "rows": 2
+  },
+  {
+    "model": "PCA-B",
+    "error": 0.0,
+    "method": "residual MSE",
+    "tolerance": 1e-10,
+    "rows": 2
+  },
+  {
+    "model": "PCA-C",
+    "error": 0.0,
+    "method": "residual MSE",
+    "tolerance": 1e-10,
+    "rows": 2
+  },
+  {
+    "model": "LR-B-F1-12h-A",
+    "error": 0.0,
+    "method": "linear margin",
+    "tolerance": 1e-10,
+    "rows": 2
+  },
+  {
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0,
+    "method": "linear margin",
+    "tolerance": 1e-10,
+    "rows": 2
+  },
+  {
+    "model": "LR-B-F1-1h-A",
+    "error": 0.0,
+    "method": "linear margin",
+    "tolerance": 1e-10,
+    "rows": 2
+  },
+  {
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0,
+    "method": "linear margin",
+    "tolerance": 1e-10,
+    "rows": 2
+  },
+  {
+    "model": "LR-B-F1-24h-A",
+    "error": 0.0,
+    "method": "linear margin",
+    "tolerance": 1e-10,
+    "rows": 2
+  },
+  {
+    "model": "LR-B-F1-24h-B",
+    "error": 0.0,
+    "method": "linear margin",
+    "tolerance": 1e-10,
+    "rows": 2
+  },
+  {
+    "model": "LR-B-F1-6h-A",
+    "error": 0.0,
+    "method": "linear margin",
+    "tolerance": 1e-10,
+    "rows": 2
+  },
+  {
+    "model": "LR-B-F1-6h-B",
+    "error": 0.0,
+    "method": "linear margin",
+    "tolerance": 1e-10,
+    "rows": 2
+  },
+  {
+    "model": "LR-B-F2-12h-A",
+    "error": 0.0,
+    "method": "linear margin",
+    "tolerance": 1e-10,
+    "rows": 2
+  },
+  {
+    "model": "LR-B-F2-12h-B",
+    "error": 0.0,
+    "method": "linear margin",
+    "tolerance": 1e-10,
+    "rows": 2
+  },
+  {
+    "model": "LR-B-F2-1h-A",
+    "error": 0.0,
+    "method": "linear margin",
+    "tolerance": 1e-10,
+    "rows": 2
+  },
+  {
+    "model": "LR-B-F2-1h-B",
+    "error": 0.0,
+    "method": "linear margin",
+    "tolerance": 1e-10,
+    "rows": 2
+  },
+  {
+    "model": "LR-B-F2-24h-A",
+    "error": 0.0,
+    "method": "linear margin",
+    "tolerance": 1e-10,
+    "rows": 2
+  },
+  {
+    "model": "LR-B-F2-24h-B",
+    "error": 0.0,
+    "method": "linear margin",
+    "tolerance": 1e-10,
+    "rows": 2
+  },
+  {
+    "model": "LR-B-F2-6h-A",
+    "error": 0.0,
+    "method": "linear margin",
+    "tolerance": 1e-10,
+    "rows": 2
+  },
+  {
+    "model": "LR-B-F2-6h-B",
+    "error": 0.0,
+    "method": "linear margin",
+    "tolerance": 1e-10,
+    "rows": 2
+  },
+  {
+    "model": "LR-U-F1-12h-A",
+    "error": 0.0,
+    "method": "linear margin",
+    "tolerance": 1e-10,
+    "rows": 2
+  },
+  {
+    "model": "LR-U-F1-12h-B",
+    "error": 0.0,
+    "method": "linear margin",
+    "tolerance": 1e-10,
+    "rows": 2
+  },
+  {
+    "model": "LR-U-F1-1h-A",
+    "error": 0.0,
+    "method": "linear margin",
+    "tolerance": 1e-10,
+    "rows": 2
+  },
+  {
+    "model": "LR-U-F1-1h-B",
+    "error": 0.0,
+    "method": "linear margin",
+    "tolerance": 1e-10,
+    "rows": 2
+  },
+  {
+    "model": "LR-U-F1-24h-A",
+    "error": 0.0,
+    "method": "linear margin",
+    "tolerance": 1e-10,
+    "rows": 2
+  },
+  {
+    "model": "LR-U-F1-24h-B",
+    "error": 0.0,
+    "method": "linear margin",
+    "tolerance": 1e-10,
+    "rows": 2
+  },
+  {
+    "model": "LR-U-F1-6h-A",
+    "error": 0.0,
+    "method": "linear margin",
+    "tolerance": 1e-10,
+    "rows": 2
+  },
+  {
+    "model": "LR-U-F1-6h-B",
+    "error": 0.0,
+    "method": "linear margin",
+    "tolerance": 1e-10,
+    "rows": 2
+  },
+  {
+    "model": "LR-U-F2-12h-A",
+    "error": 0.0,
+    "method": "linear margin",
+    "tolerance": 1e-10,
+    "rows": 2
+  },
+  {
+    "model": "LR-U-F2-12h-B",
+    "error": 0.0,
+    "method": "linear margin",
+    "tolerance": 1e-10,
+    "rows": 2
+  },
+  {
+    "model": "LR-U-F2-1h-A",
+    "error": 0.0,
+    "method": "linear margin",
+    "tolerance": 1e-10,
+    "rows": 2
+  },
+  {
+    "model": "LR-U-F2-1h-B",
+    "error": 0.0,
+    "method": "linear margin",
+    "tolerance": 1e-10,
+    "rows": 2
+  },
+  {
+    "model": "LR-U-F2-24h-A",
+    "error": 0.0,
+    "method": "linear margin",
+    "tolerance": 1e-10,
+    "rows": 2
+  },
+  {
+    "model": "LR-U-F2-24h-B",
+    "error": 0.0,
+    "method": "linear margin",
+    "tolerance": 1e-10,
+    "rows": 2
+  },
+  {
+    "model": "LR-U-F2-6h-A",
+    "error": 0.0,
+    "method": "linear margin",
+    "tolerance": 1e-10,
+    "rows": 2
+  },
+  {
+    "model": "LR-U-F2-6h-B",
+    "error": 0.0,
+    "method": "linear margin",
+    "tolerance": 1e-10,
+    "rows": 2
+  },
+  {
+    "model": "RF-B-F1-12h-A",
+    "error": 0.0,
+    "method": "positive TreeSHAP",
+    "tolerance": 1e-07,
+    "rows": 2
+  },
+  {
+    "model": "RF-B-F1-12h-B",
+    "error": 0.0,
+    "method": "positive TreeSHAP",
+    "tolerance": 1e-07,
+    "rows": 2
+  },
+  {
+    "model": "RF-B-F1-1h-A",
+    "error": 0.0,
+    "method": "positive TreeSHAP",
+    "tolerance": 1e-07,
+    "rows": 2
+  },
+  {
+    "model": "RF-B-F1-1h-B",
+    "error": 0.0,
+    "method": "positive TreeSHAP",
+    "tolerance": 1e-07,
+    "rows": 2
+  },
+  {
+    "model": "RF-B-F1-24h-A",
+    "error": 0.0,
+    "method": "positive TreeSHAP",
+    "tolerance": 1e-07,
+    "rows": 2
+  },
+  {
+    "model": "RF-B-F1-24h-B",
+    "error": 0.0,
+    "method": "positive TreeSHAP",
+    "tolerance": 1e-07,
+    "rows": 2
+  },
+  {
+    "model": "RF-B-F1-6h-A",
+    "error": 0.0,
+    "method": "positive TreeSHAP",
+    "tolerance": 1e-07,
+    "rows": 2
+  },
+  {
+    "model": "RF-B-F1-6h-B",
+    "error": 0.0,
+    "method": "positive TreeSHAP",
+    "tolerance": 1e-07,
+    "rows": 2
+  },
+  {
+    "model": "RF-B-F2-12h-A",
+    "error": 0.0,
+    "method": "positive TreeSHAP",
+    "tolerance": 1e-07,
+    "rows": 2
+  },
+  {
+    "model": "RF-B-F2-12h-B",
+    "error": 0.0,
+    "method": "positive TreeSHAP",
+    "tolerance": 1e-07,
+    "rows": 2
+  },
+  {
+    "model": "RF-B-F2-1h-A",
+    "error": 0.0,
+    "method": "positive TreeSHAP",
+    "tolerance": 1e-07,
+    "rows": 2
+  },
+  {
+    "model": "RF-B-F2-1h-B",
+    "error": 0.0,
+    "method": "positive TreeSHAP",
+    "tolerance": 1e-07,
+    "rows": 2
+  },
+  {
+    "model": "RF-B-F2-24h-A",
+    "error": 0.0,
+    "method": "positive TreeSHAP",
+    "tolerance": 1e-07,
+    "rows": 2
+  },
+  {
+    "model": "RF-B-F2-24h-B",
+    "error": 2.7755575615628914e-17,
+    "method": "positive TreeSHAP",
+    "tolerance": 1e-07,
+    "rows": 2
+  },
+  {
+    "model": "RF-B-F2-6h-A",
+    "error": 1.3877787807814457e-17,
+    "method": "positive TreeSHAP",
+    "tolerance": 1e-07,
+    "rows": 2
+  },
+  {
+    "model": "RF-B-F2-6h-B",
+    "error": 0.0,
+    "method": "positive TreeSHAP",
+    "tolerance": 1e-07,
+    "rows": 2
+  },
+  {
+    "model": "RF-U-F1-12h-A",
+    "error": 0.0,
+    "method": "positive TreeSHAP",
+    "tolerance": 1e-07,
+    "rows": 2
+  },
+  {
+    "model": "RF-U-F1-12h-B",
+    "error": 0.0,
+    "method": "positive TreeSHAP",
+    "tolerance": 1e-07,
+    "rows": 2
+  },
+  {
+    "model": "RF-U-F1-1h-A",
+    "error": 0.0,
+    "method": "positive TreeSHAP",
+    "tolerance": 1e-07,
+    "rows": 2
+  },
+  {
+    "model": "RF-U-F1-1h-B",
+    "error": 0.0,
+    "method": "positive TreeSHAP",
+    "tolerance": 1e-07,
+    "rows": 2
+  },
+  {
+    "model": "RF-U-F1-24h-A",
+    "error": 0.0,
+    "method": "positive TreeSHAP",
+    "tolerance": 1e-07,
+    "rows": 2
+  },
+  {
+    "model": "RF-U-F1-24h-B",
+    "error": 0.0,
+    "method": "positive TreeSHAP",
+    "tolerance": 1e-07,
+    "rows": 2
+  },
+  {
+    "model": "RF-U-F1-6h-A",
+    "error": 0.0,
+    "method": "positive TreeSHAP",
+    "tolerance": 1e-07,
+    "rows": 2
+  },
+  {
+    "model": "RF-U-F1-6h-B",
+    "error": 0.0,
+    "method": "positive TreeSHAP",
+    "tolerance": 1e-07,
+    "rows": 2
+  },
+  {
+    "model": "RF-U-F2-12h-A",
+    "error": 1.734723475976807e-18,
+    "method": "positive TreeSHAP",
+    "tolerance": 1e-07,
+    "rows": 2
+  },
+  {
+    "model": "RF-U-F2-12h-B",
+    "error": 0.0,
+    "method": "positive TreeSHAP",
+    "tolerance": 1e-07,
+    "rows": 2
+  },
+  {
+    "model": "RF-U-F2-1h-A",
+    "error": 0.0,
+    "method": "positive TreeSHAP",
+    "tolerance": 1e-07,
+    "rows": 2
+  },
+  {
+    "model": "RF-U-F2-1h-B",
+    "error": 0.0,
+    "method": "positive TreeSHAP",
+    "tolerance": 1e-07,
+    "rows": 2
+  },
+  {
+    "model": "RF-U-F2-24h-A",
+    "error": 0.0,
+    "method": "positive TreeSHAP",
+    "tolerance": 1e-07,
+    "rows": 2
+  },
+  {
+    "model": "RF-U-F2-24h-B",
+    "error": 0.0,
+    "method": "positive TreeSHAP",
+    "tolerance": 1e-07,
+    "rows": 2
+  },
+  {
+    "model": "RF-U-F2-6h-A",
+    "error": 8.673617379884035e-19,
+    "method": "positive TreeSHAP",
+    "tolerance": 1e-07,
+    "rows": 2
+  },
+  {
+    "model": "RF-U-F2-6h-B",
+    "error": 0.0,
+    "method": "positive TreeSHAP",
+    "tolerance": 1e-07,
+    "rows": 2
+  },
+  {
+    "model": "XGB-B-F1-12h-A",
+    "error": 0.0,
+    "method": "native margin TreeSHAP",
+    "tolerance": 0.0002,
+    "rows": 2
+  },
+  {
+    "model": "XGB-B-F1-12h-B",
+    "error": 0.0,
+    "method": "native margin TreeSHAP",
+    "tolerance": 0.0002,
+    "rows": 2
+  },
+  {
+    "model": "XGB-B-F1-1h-A",
+    "error": 0.0,
+    "method": "native margin TreeSHAP",
+    "tolerance": 0.0002,
+    "rows": 2
+  },
+  {
+    "model": "XGB-B-F1-1h-B",
+    "error": 0.0,
+    "method": "native margin TreeSHAP",
+    "tolerance": 0.0002,
+    "rows": 2
+  },
+  {
+    "model": "XGB-B-F1-24h-A",
+    "error": 0.0,
+    "method": "native margin TreeSHAP",
+    "tolerance": 0.0002,
+    "rows": 2
+  },
+  {
+    "model": "XGB-B-F1-24h-B",
+    "error": 0.0,
+    "method": "native margin TreeSHAP",
+    "tolerance": 0.0002,
+    "rows": 2
+  },
+  {
+    "model": "XGB-B-F1-6h-A",
+    "error": 0.0,
+    "method": "native margin TreeSHAP",
+    "tolerance": 0.0002,
+    "rows": 2
+  },
+  {
+    "model": "XGB-B-F1-6h-B",
+    "error": 0.0,
+    "method": "native margin TreeSHAP",
+    "tolerance": 0.0002,
+    "rows": 2
+  },
+  {
+    "model": "XGB-B-F2-12h-A",
+    "error": 0.0,
+    "method": "native margin TreeSHAP",
+    "tolerance": 0.0002,
+    "rows": 2
+  },
+  {
+    "model": "XGB-B-F2-12h-B",
+    "error": 0.0,
+    "method": "native margin TreeSHAP",
+    "tolerance": 0.0002,
+    "rows": 2
+  },
+  {
+    "model": "XGB-B-F2-1h-A",
+    "error": 0.0,
+    "method": "native margin TreeSHAP",
+    "tolerance": 0.0002,
+    "rows": 2
+  },
+  {
+    "model": "XGB-B-F2-1h-B",
+    "error": 0.0,
+    "method": "native margin TreeSHAP",
+    "tolerance": 0.0002,
+    "rows": 2
+  },
+  {
+    "model": "XGB-B-F2-24h-A",
+    "error": 0.0,
+    "method": "native margin TreeSHAP",
+    "tolerance": 0.0002,
+    "rows": 2
+  },
+  {
+    "model": "XGB-B-F2-24h-B",
+    "error": 0.0,
+    "method": "native margin TreeSHAP",
+    "tolerance": 0.0002,
+    "rows": 2
+  },
+  {
+    "model": "XGB-B-F2-6h-A",
+    "error": 0.0,
+    "method": "native margin TreeSHAP",
+    "tolerance": 0.0002,
+    "rows": 2
+  },
+  {
+    "model": "XGB-B-F2-6h-B",
+    "error": 0.0,
+    "method": "native margin TreeSHAP",
+    "tolerance": 0.0002,
+    "rows": 2
+  },
+  {
+    "model": "XGB-U-F1-12h-A",
+    "error": 0.0,
+    "method": "native margin TreeSHAP",
+    "tolerance": 0.0002,
+    "rows": 2
+  },
+  {
+    "model": "XGB-U-F1-12h-B",
+    "error": 0.0,
+    "method": "native margin TreeSHAP",
+    "tolerance": 0.0002,
+    "rows": 2
+  },
+  {
+    "model": "XGB-U-F1-1h-A",
+    "error": 0.0,
+    "method": "native margin TreeSHAP",
+    "tolerance": 0.0002,
+    "rows": 2
+  },
+  {
+    "model": "XGB-U-F1-1h-B",
+    "error": 0.0,
+    "method": "native margin TreeSHAP",
+    "tolerance": 0.0002,
+    "rows": 2
+  },
+  {
+    "model": "XGB-U-F1-24h-A",
+    "error": 0.0,
+    "method": "native margin TreeSHAP",
+    "tolerance": 0.0002,
+    "rows": 2
+  },
+  {
+    "model": "XGB-U-F1-24h-B",
+    "error": 0.0,
+    "method": "native margin TreeSHAP",
+    "tolerance": 0.0002,
+    "rows": 2
+  },
+  {
+    "model": "XGB-U-F1-6h-A",
+    "error": 0.0,
+    "method": "native margin TreeSHAP",
+    "tolerance": 0.0002,
+    "rows": 2
+  },
+  {
+    "model": "XGB-U-F1-6h-B",
+    "error": 0.0,
+    "method": "native margin TreeSHAP",
+    "tolerance": 0.0002,
+    "rows": 2
+  },
+  {
+    "model": "XGB-U-F2-12h-A",
+    "error": 0.0,
+    "method": "native margin TreeSHAP",
+    "tolerance": 0.0002,
+    "rows": 2
+  },
+  {
+    "model": "XGB-U-F2-12h-B",
+    "error": 0.0,
+    "method": "native margin TreeSHAP",
+    "tolerance": 0.0002,
+    "rows": 2
+  },
+  {
+    "model": "XGB-U-F2-1h-A",
+    "error": 0.0,
+    "method": "native margin TreeSHAP",
+    "tolerance": 0.0002,
+    "rows": 2
+  },
+  {
+    "model": "XGB-U-F2-1h-B",
+    "error": 0.0,
+    "method": "native margin TreeSHAP",
+    "tolerance": 0.0002,
+    "rows": 2
+  },
+  {
+    "model": "XGB-U-F2-24h-A",
+    "error": 0.0,
+    "method": "native margin TreeSHAP",
+    "tolerance": 0.0002,
+    "rows": 2
+  },
+  {
+    "model": "XGB-U-F2-24h-B",
+    "error": 0.0,
+    "method": "native margin TreeSHAP",
+    "tolerance": 0.0002,
+    "rows": 2
+  },
+  {
+    "model": "XGB-U-F2-6h-A",
+    "error": 0.0,
+    "method": "native margin TreeSHAP",
+    "tolerance": 0.0002,
+    "rows": 2
+  },
+  {
+    "model": "XGB-U-F2-6h-B",
+    "error": 0.0,
+    "method": "native margin TreeSHAP",
+    "tolerance": 0.0002,
+    "rows": 2
+  }
+]

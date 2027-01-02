@@ -2,7 +2,7 @@
 
 MachSense AI studies whether sensor readings from a railway air compressor can give maintenance teams useful warning before a failure. It compares two approaches on [MetroPT-3](https://archive.ics.uci.edu/dataset/791/metropt+3+dataset). Anomaly detectors flag departures from normal operation. Supervised models rank the risk of a documented failure within 1, 6, 12 or 24 hours.
 
-**Status** · Offline research and frozen inference are complete through Notebook 06. No model has been selected for deployment. Independent validation remains open.
+**Status** · Notebook 09 integrates frozen inference and attribution for synthetic replay. No model has been selected for deployment. Independent validation remains open.
 
 ## What the experiments showed
 
@@ -19,7 +19,8 @@ The dataset contains four documented failures. Many positive rows refer to the s
 | Prepare inputs | [03 · Preprocessing](notebooks/03_preprocessing.ipynb) and [04 · Feature engineering](notebooks/04_feature_engineering.ipynb) handle quality flags, labels and historical features. |
 | Detect anomalies | [05 · Anomaly detection](notebooks/05_anomaly_detection.ipynb) compares global and state-aware statistics, Isolation Forest and PCA reconstruction errors. |
 | Forecast failures | [06 · Failure prediction](notebooks/06_failure_prediction.ipynb) compares baselines, logistic regression, random forests and XGBoost on chronological folds. |
-| Planned work | 07 · Model evaluation and 08 · Explainability are placeholders. |
+| Evaluate and explain | [07 · Model evaluation](notebooks/07_model_evaluation.ipynb) reviews experimental evidence. [08 · Explainability](notebooks/08_explainable_ai.ipynb) attributes frozen scores. |
+| Integrate inference | [09 · Integrated inference](notebooks/09_integrated_inference.ipynb) exercises causal features, independent alerts, attribution and restart. [Engineering report](docs/reports/integrated_inference/README.md) |
 
 [Pipeline architecture](docs/architecture/README.md) · [Evaluation methodology](docs/methodology/README.md) · [Anomaly experiments](docs/reports/anomaly_detection/README.md)
 

@@ -1,0 +1,12 @@
+[
+  {
+    "rejected": "duplicate or out of order",
+    "asset": "A",
+    "timestamp": "2026-01-01T00:09:40"
+  },
+  {
+    "rejected": "duplicate or out of order",
+    "asset": "A",
+    "timestamp": "2026-01-01T00:09:35"
+  }
+]

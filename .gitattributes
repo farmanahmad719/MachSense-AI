@@ -117,3 +117,16 @@ scripts/xai_evidence.py -text
 scripts/xai_plots.py -text
 scripts/verify_xai.py -text
 tests/test_explainability.py -text
+
+# Preserve Notebook 09 v1 manifest bytes, including its LF working README.
+README.md text eol=lf
+notebooks/09_integrated_inference.ipynb -text whitespace=cr-at-eol
+reports/integrated_inference/v1/** -text whitespace=cr-at-eol
+docs/reports/integrated_inference/** -text whitespace=cr-at-eol
+docs/audits/integrated_inference/** -text whitespace=cr-at-eol
+src/integrated_inference.py -text
+tests/test_integrated_inference.py -text
+scripts/integration_*.py -text whitespace=cr-at-eol
+# These two sealed scripts include a final blank line in the verified snapshot.
+scripts/integration_plots.py whitespace=cr-at-eol,-blank-at-eof
+scripts/integration_tests.py whitespace=cr-at-eol,-blank-at-eof

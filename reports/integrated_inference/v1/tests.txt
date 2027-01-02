@@ -1,0 +1,169 @@
+test_boundaries (test_integrated_inference.Contract.test_boundaries) ... ok
+test_features (test_integrated_inference.Contract.test_features) ... ok
+test_invalid (test_integrated_inference.Contract.test_invalid) ... ok
+test_policy (test_integrated_inference.Contract.test_policy) ... ok
+test_explanation_failure (test_integrated_inference.Engine.test_explanation_failure) ... ok
+test_fallback (test_integrated_inference.Engine.test_fallback) ... ok
+test_isolation (test_integrated_inference.Engine.test_isolation) ... ok
+test_order_and_parity (test_integrated_inference.Engine.test_order_and_parity) ... ok
+test_prefix (test_integrated_inference.Engine.test_prefix) ... ok
+test_recovery (test_integrated_inference.Engine.test_recovery) ... ok
+test_transaction (test_integrated_inference.Engine.test_transaction) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 12.017s
+
+OK
+test_bad_decision (test_anomaly_inference.Alerts.test_bad_decision) ... ok
+test_chunk (test_anomaly_inference.Alerts.test_chunk) ... ok
+test_corrupt (test_anomaly_inference.Alerts.test_corrupt) ... ok
+test_duplicate (test_anomaly_inference.Alerts.test_duplicate) ... ok
+test_equality (test_anomaly_inference.Alerts.test_equality) ... ok
+test_exact (test_anomaly_inference.Alerts.test_exact) ... ok
+test_large_gap (test_anomaly_inference.Alerts.test_large_gap) ... ok
+test_log (test_anomaly_inference.Alerts.test_log) ... ok
+test_max_gap (test_anomaly_inference.Alerts.test_max_gap) ... ok
+test_mode (test_anomaly_inference.Alerts.test_mode) ... ok
+test_model (test_anomaly_inference.Alerts.test_model) ... ok
+test_no_duration (test_anomaly_inference.Alerts.test_no_duration) ... ok
+test_nonfinite (test_anomaly_inference.Alerts.test_nonfinite) ... ok
+test_pending (test_anomaly_inference.Alerts.test_pending) ... ok
+test_reset (test_anomaly_inference.Alerts.test_reset) ... ok
+test_reverse (test_anomaly_inference.Alerts.test_reverse) ... ok
+test_segment (test_anomaly_inference.Alerts.test_segment) ... ok
+test_stream (test_anomaly_inference.Alerts.test_stream) ... ok
+test_switch (test_anomaly_inference.Alerts.test_switch) ... ok
+test_unscorable (test_anomaly_inference.Alerts.test_unscorable) ... ok
+test_version (test_anomaly_inference.Alerts.test_version) ... ok
+test_bool (test_anomaly_inference.Inference.test_bool) ... ok
+test_chunk (test_anomaly_inference.Inference.test_chunk) ... ok
+test_clock (test_anomaly_inference.Inference.test_clock) ... ok
+test_diagnostic (test_anomaly_inference.Inference.test_diagnostic) ... ok
+test_duplicate_column (test_anomaly_inference.Inference.test_duplicate_column) ... ok
+test_empty (test_anomaly_inference.Inference.test_empty) ... ok
+test_family (test_anomaly_inference.Inference.test_family) ... ok
+test_forest (test_anomaly_inference.Inference.test_forest) ... ok
+test_forest_explanation (test_anomaly_inference.Inference.test_forest_explanation) ... ok
+test_global_score (test_anomaly_inference.Inference.test_global_score) ... ok
+test_identity (test_anomaly_inference.Inference.test_identity) ... ok
+test_inf (test_anomaly_inference.Inference.test_inf) ... ok
+test_invalid_explanation (test_anomaly_inference.Inference.test_invalid_explanation) ... ok
+test_json (test_anomaly_inference.Inference.test_json) ... ok
+test_labels (test_anomaly_inference.Inference.test_labels) ... ok
+test_masks (test_anomaly_inference.Inference.test_masks) ... ok
+test_missing_column (test_anomaly_inference.Inference.test_missing_column) ... ok
+test_missing_stamp (test_anomaly_inference.Inference.test_missing_stamp) ... ok
+test_nan (test_anomaly_inference.Inference.test_nan) ... ok
+test_null (test_anomaly_inference.Inference.test_null) ... ok
+test_override (test_anomaly_inference.Inference.test_override) ... ok
+test_params (test_anomaly_inference.Inference.test_params) ... ok
+test_primary (test_anomaly_inference.Inference.test_primary) ... ok
+test_reconstruction (test_anomaly_inference.Inference.test_reconstruction) ... ok
+test_reorder (test_anomaly_inference.Inference.test_reorder) ... ok
+test_restored_decisions (test_anomaly_inference.Inference.test_restored_decisions) ... ok
+test_restored_scores (test_anomaly_inference.Inference.test_restored_scores) ... ok
+test_row (test_anomaly_inference.Inference.test_row) ... ok
+test_segment (test_anomaly_inference.Inference.test_segment) ... ok
+test_select (test_anomaly_inference.Inference.test_select) ... ok
+test_shares (test_anomaly_inference.Inference.test_shares) ... ok
+test_signed (test_anomaly_inference.Inference.test_signed) ... ok
+test_spe (test_anomaly_inference.Inference.test_spe) ... ok
+test_stateless (test_anomaly_inference.Inference.test_stateless) ... ok
+test_str (test_anomaly_inference.Inference.test_str) ... ok
+test_tie_order (test_anomaly_inference.Inference.test_tie_order) ... ok
+test_unknown_mode (test_anomaly_inference.Inference.test_unknown_mode) ... ok
+test_zero (test_anomaly_inference.Inference.test_zero) ... ok
+test_zone (test_anomaly_inference.Inference.test_zone) ... ok
+test_bad_threshold (test_anomaly_inference.Registry.test_bad_threshold) ... ok
+test_checksum (test_anomaly_inference.Registry.test_checksum) ... ok
+test_duplicate (test_anomaly_inference.Registry.test_duplicate) ... ok
+test_fail_before_deserialization (test_anomaly_inference.Registry.test_fail_before_deserialization) ... ok
+test_feature_hash (test_anomaly_inference.Registry.test_feature_hash) ... ok
+test_forbid_other_partition (test_anomaly_inference.Registry.test_forbid_other_partition) ... ok
+test_historical (test_anomaly_inference.Registry.test_historical) ... ok
+test_incomplete (test_anomaly_inference.Registry.test_incomplete) ... ok
+test_missing (test_anomaly_inference.Registry.test_missing) ... ok
+test_no_winner (test_anomaly_inference.Registry.test_no_winner) ... ok
+test_other (test_anomaly_inference.Registry.test_other) ... ok
+test_policy (test_anomaly_inference.Registry.test_policy) ... ok
+test_protocol (test_anomaly_inference.Registry.test_protocol) ... ok
+test_readiness (test_anomaly_inference.Registry.test_readiness) ... ok
+test_registered (test_anomaly_inference.Registry.test_registered) ... ok
+test_runtime (test_anomaly_inference.Registry.test_runtime) ... ok
+test_saved_results (test_anomaly_inference.Registry.test_saved_results) ... ok
+test_stable (test_anomaly_inference.Registry.test_stable) ... ok
+test_traversal (test_anomaly_inference.Registry.test_traversal) ... ok
+test_untrusted (test_anomaly_inference.Registry.test_untrusted) ... ok
+test_version (test_anomaly_inference.Registry.test_version) ... ok
+
+----------------------------------------------------------------------
+Ran 81 tests in 3.625s
+
+OK
+test_elapsed (test_failure_inference.Alerts.test_elapsed) ... ok
+test_resets (test_failure_inference.Alerts.test_resets) ... ok
+test_strict (test_failure_inference.Alerts.test_strict) ... ok
+test_boundaries (test_failure_inference.Contract.test_boundaries) ... ok
+test_chunked (test_failure_inference.Contract.test_chunked) ... ok
+test_features (test_failure_inference.Contract.test_features) ... ok
+test_isolation (test_failure_inference.Contract.test_isolation) ... ok
+test_labels (test_failure_inference.Contract.test_labels) ... ok
+test_lr (test_failure_inference.Contract.test_lr) ... ok
+test_margin (test_failure_inference.Contract.test_margin) ... ok
+test_missing (test_failure_inference.Contract.test_missing) ... ok
+test_order (test_failure_inference.Contract.test_order) ... ok
+test_output (test_failure_inference.Contract.test_output) ... ok
+test_prefix (test_failure_inference.Contract.test_prefix) ... ok
+test_rejected_atomic (test_failure_inference.Contract.test_rejected_atomic) ... ok
+test_rf (test_failure_inference.Contract.test_rf) ... ok
+test_timestamps (test_failure_inference.Contract.test_timestamps) ... ok
+test_types (test_failure_inference.Contract.test_types) ... ok
+test_access (test_failure_inference.Trust.test_access) ... ok
+test_bad_digest (test_failure_inference.Trust.test_bad_digest) ... ok
+test_complete (test_failure_inference.Trust.test_complete) ... ok
+test_location (test_failure_inference.Trust.test_location) ... ok
+test_missing (test_failure_inference.Trust.test_missing) ... ok
+test_policy (test_failure_inference.Trust.test_policy) ... ok
+test_runtime (test_failure_inference.Trust.test_runtime) ... ok
+test_unknown (test_failure_inference.Trust.test_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.630s
+
+OK
+test_additive (test_explainability.Methods.test_additive) ... ok
+test_bad_bias (test_explainability.Methods.test_bad_bias) ... ok
+test_channel_fallback (test_explainability.Methods.test_channel_fallback) ... ok
+test_class (test_explainability.Methods.test_class) ... ok
+test_contract (test_explainability.Methods.test_contract) ... ok
+test_encoding (test_explainability.Methods.test_encoding) ... ok
+test_groups (test_explainability.Methods.test_groups) ... ok
+test_guard (test_explainability.Methods.test_guard) ... ok
+test_historical (test_explainability.Methods.test_historical) ... ok
+test_if (test_explainability.Methods.test_if) ... ok
+test_invalid_digest (test_explainability.Methods.test_invalid_digest) ... ok
+test_invalid_digital (test_explainability.Methods.test_invalid_digital) ... ok
+test_invalid_reference (test_explainability.Methods.test_invalid_reference) ... ok
+test_matched (test_explainability.Methods.test_matched) ... ok
+test_max_reconstruction (test_explainability.Methods.test_max_reconstruction) ... ok
+test_missing (test_explainability.Methods.test_missing) ... ok
+test_notebook (test_explainability.Methods.test_notebook) ... ok
+test_order (test_explainability.Methods.test_order) ... ok
+test_pca (test_explainability.Methods.test_pca) ... ok
+test_ranks (test_explainability.Methods.test_ranks) ... ok
+test_reference (test_explainability.Methods.test_reference) ... ok
+test_registry (test_explainability.Methods.test_registry) ... ok
+test_repeats (test_explainability.Methods.test_repeats) ... ok
+test_replacement (test_explainability.Methods.test_replacement) ... ok
+test_sampling (test_explainability.Methods.test_sampling) ... ok
+test_scale (test_explainability.Methods.test_scale) ... ok
+test_unseen_rare (test_explainability.Methods.test_unseen_rare) ... ok
+test_unsupported (test_explainability.Methods.test_unsupported) ... ok
+test_warmup (test_explainability.Methods.test_warmup) ... ok
+test_z (test_explainability.Methods.test_z) ... ok
+test_zero_residual (test_explainability.Methods.test_zero_residual) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 0.997s
+
+OK

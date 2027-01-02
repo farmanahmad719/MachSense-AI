@@ -1,0 +1,30 @@
+{
+  "integrated_inference": {
+    "total": 11,
+    "passed": 11,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "anomaly_inference": {
+    "total": 81,
+    "passed": 80,
+    "failed": 0,
+    "errors": 1,
+    "skipped": 0
+  },
+  "failure_inference": {
+    "total": 26,
+    "passed": 26,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "explainability": {
+    "total": 31,
+    "passed": 31,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0
+  }
+}

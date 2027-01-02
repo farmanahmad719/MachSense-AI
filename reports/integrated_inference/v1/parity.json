@@ -1,0 +1,3502 @@
+[
+  {
+    "index": 0,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 0,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 1,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 1,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 2,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 2,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 3,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 3,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 4,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 4,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 5,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 5,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 6,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 6,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 7,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 7,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 8,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 8,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 9,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 9,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 10,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 10,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 11,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 11,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 12,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 12,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 12,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 12,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 12,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 12,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 13,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 13,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 13,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 13,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 13,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 13,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 14,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 14,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 14,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 14,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 14,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 14,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 15,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 15,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 15,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 15,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 15,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 15,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 16,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 16,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 16,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 16,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 16,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 16,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 17,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 17,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 17,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 17,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 17,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 17,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 18,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 18,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 18,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 18,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 18,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 18,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 19,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 19,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 19,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 19,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 19,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 19,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 20,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 20,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 20,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 20,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 20,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 20,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 21,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 21,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 21,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 21,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 21,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 21,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 22,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 22,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 22,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 22,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 22,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 22,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 23,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 23,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 23,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 23,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 23,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 23,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 24,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 24,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 24,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 24,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 24,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 24,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 25,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 25,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 25,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 25,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 25,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 25,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 26,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 26,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 26,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 26,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 26,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 26,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 27,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 27,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 27,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 27,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 27,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 27,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 28,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 28,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 28,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 28,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 28,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 28,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 29,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 29,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 29,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 29,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 29,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 29,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 30,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 30,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 30,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 30,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 30,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 30,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 31,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 31,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 31,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 31,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 31,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 31,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 32,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 32,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 32,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 32,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 32,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 32,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 33,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 33,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 33,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 33,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 33,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 33,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 34,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 34,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 34,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 34,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 34,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 34,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 35,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 35,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 35,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 35,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 35,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 35,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 36,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 36,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 36,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 36,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 36,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 36,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 37,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 37,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 37,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 37,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 37,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 37,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 38,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 38,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 38,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 38,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 38,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 38,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 39,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 39,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 39,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 39,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 39,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 39,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 40,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 40,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 40,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 40,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 40,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 40,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 41,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 41,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 41,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 41,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 41,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 41,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 42,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 42,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 42,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 42,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 42,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 42,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 43,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 43,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 43,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 43,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 43,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 43,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 44,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 44,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 44,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 44,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 44,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 44,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 45,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 45,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 45,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 45,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 45,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 45,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 46,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 46,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 46,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 46,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 46,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 46,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 47,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 47,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 47,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 47,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 47,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 47,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 48,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 48,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 48,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 48,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 48,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 48,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 49,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 49,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 49,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 49,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 49,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 49,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 50,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 50,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 50,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 50,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 50,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 50,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 51,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 51,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 51,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 51,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 51,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 51,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 52,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 52,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 52,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 52,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 52,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 52,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 53,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 53,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 53,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 53,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 53,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 53,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 54,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 54,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 54,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 54,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 54,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 54,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 55,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 55,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 55,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 55,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 55,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 55,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 56,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 56,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 56,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 56,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 56,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 56,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 57,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 57,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 57,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 57,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 57,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 57,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 58,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 58,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 58,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 58,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 58,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 58,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 59,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 59,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 59,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 59,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 59,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 59,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 60,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 60,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 60,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 60,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 60,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 60,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 60,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 60,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 61,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 61,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 61,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 61,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 61,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 61,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 61,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 61,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 62,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 62,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 62,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 62,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 62,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 62,
+    "model": "LR-B-F1-6h-B",
+    "error": 0.0
+  },
+  {
+    "index": 62,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 62,
+    "model": "LR-B-F1-24h-B",
+    "error": 0.0
+  },
+  {
+    "index": 63,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 63,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 63,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 63,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 63,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 63,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 63,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 63,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 64,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 64,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 64,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 64,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 64,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 64,
+    "model": "LR-B-F1-6h-B",
+    "error": 0.0
+  },
+  {
+    "index": 64,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 64,
+    "model": "LR-B-F1-24h-B",
+    "error": 0.0
+  },
+  {
+    "index": 65,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 65,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 65,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 65,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 65,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 65,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 65,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 65,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 66,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 66,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 66,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 66,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 66,
+    "model": "LR-B-F1-1h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 66,
+    "model": "LR-B-F1-6h-B",
+    "error": 0.0
+  },
+  {
+    "index": 66,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 66,
+    "model": "LR-B-F1-24h-B",
+    "error": 0.0
+  },
+  {
+    "index": 67,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 67,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 67,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 67,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 67,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 67,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 67,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 67,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 68,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 68,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 68,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 68,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 68,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 68,
+    "model": "LR-B-F1-6h-B",
+    "error": 0.0
+  },
+  {
+    "index": 68,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 68,
+    "model": "LR-B-F1-24h-B",
+    "error": 0.0
+  },
+  {
+    "index": 69,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 69,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 69,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 69,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 69,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 69,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 69,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 69,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 70,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 70,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 70,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 70,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 70,
+    "model": "LR-B-F1-1h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 70,
+    "model": "LR-B-F1-6h-B",
+    "error": 0.0
+  },
+  {
+    "index": 70,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 70,
+    "model": "LR-B-F1-24h-B",
+    "error": 0.0
+  },
+  {
+    "index": 71,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 71,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 71,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 71,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 71,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 71,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 71,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 71,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 72,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 72,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 72,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 72,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 72,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 72,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 72,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 72,
+    "model": "LR-B-F1-24h-B",
+    "error": 0.0
+  },
+  {
+    "index": 73,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 73,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 73,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 73,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 73,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 73,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 73,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 73,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 74,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 74,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 74,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 74,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 74,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 74,
+    "model": "LR-B-F1-6h-B",
+    "error": 0.0
+  },
+  {
+    "index": 74,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 74,
+    "model": "LR-B-F1-24h-B",
+    "error": 0.0
+  },
+  {
+    "index": 75,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 75,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 75,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 75,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 75,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 75,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 75,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 75,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 76,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 76,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 76,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 76,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 76,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 76,
+    "model": "LR-B-F1-6h-B",
+    "error": 0.0
+  },
+  {
+    "index": 76,
+    "model": "LR-B-F1-12h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 76,
+    "model": "LR-B-F1-24h-B",
+    "error": 0.0
+  },
+  {
+    "index": 77,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 77,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 77,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 77,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 77,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 77,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 77,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 77,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 78,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 78,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 78,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 78,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 78,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 78,
+    "model": "LR-B-F1-6h-B",
+    "error": 0.0
+  },
+  {
+    "index": 78,
+    "model": "LR-B-F1-12h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 78,
+    "model": "LR-B-F1-24h-B",
+    "error": 0.0
+  },
+  {
+    "index": 79,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 79,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 79,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 79,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 79,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 79,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 79,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 79,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 80,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 80,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 80,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 80,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 80,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 80,
+    "model": "LR-B-F1-6h-B",
+    "error": 0.0
+  },
+  {
+    "index": 80,
+    "model": "LR-B-F1-12h-B",
+    "error": 2.842170943040401e-14
+  },
+  {
+    "index": 80,
+    "model": "LR-B-F1-24h-B",
+    "error": 0.0
+  },
+  {
+    "index": 81,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 81,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 81,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 81,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 81,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 81,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 81,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 81,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 82,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 82,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 82,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 82,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 82,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 82,
+    "model": "LR-B-F1-6h-B",
+    "error": 0.0
+  },
+  {
+    "index": 82,
+    "model": "LR-B-F1-12h-B",
+    "error": 2.842170943040401e-14
+  },
+  {
+    "index": 82,
+    "model": "LR-B-F1-24h-B",
+    "error": 2.220446049250313e-16
+  },
+  {
+    "index": 83,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 83,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 83,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 83,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 83,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 83,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 83,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 83,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 84,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 84,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 84,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 84,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 84,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 84,
+    "model": "LR-B-F1-6h-B",
+    "error": 0.0
+  },
+  {
+    "index": 84,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 84,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 85,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 85,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 85,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 85,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 85,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 85,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 85,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 85,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 86,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 86,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 86,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 86,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 86,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 86,
+    "model": "LR-B-F1-6h-B",
+    "error": 2.842170943040401e-14
+  },
+  {
+    "index": 86,
+    "model": "LR-B-F1-12h-B",
+    "error": 5.684341886080802e-14
+  },
+  {
+    "index": 86,
+    "model": "LR-B-F1-24h-B",
+    "error": 0.0
+  },
+  {
+    "index": 87,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 87,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 87,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 87,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 87,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 87,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 87,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 87,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 88,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 88,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 88,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 88,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 88,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 88,
+    "model": "LR-B-F1-6h-B",
+    "error": 0.0
+  },
+  {
+    "index": 88,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 88,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 89,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 89,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 89,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 89,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 89,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 89,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 89,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 89,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 90,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 90,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 90,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 90,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 90,
+    "model": "LR-B-F1-1h-B",
+    "error": 2.842170943040401e-14
+  },
+  {
+    "index": 90,
+    "model": "LR-B-F1-6h-B",
+    "error": 0.0
+  },
+  {
+    "index": 90,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 90,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 91,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 91,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 91,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 91,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 91,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 91,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 91,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 91,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 92,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 92,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 92,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 92,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 92,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 92,
+    "model": "LR-B-F1-6h-B",
+    "error": 5.684341886080802e-14
+  },
+  {
+    "index": 92,
+    "model": "LR-B-F1-12h-B",
+    "error": 5.684341886080802e-14
+  },
+  {
+    "index": 92,
+    "model": "LR-B-F1-24h-B",
+    "error": 0.0
+  },
+  {
+    "index": 93,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 93,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 93,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 93,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 93,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 93,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 93,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 93,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 94,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 94,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 94,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 94,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 94,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 94,
+    "model": "LR-B-F1-6h-B",
+    "error": 2.842170943040401e-14
+  },
+  {
+    "index": 94,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 94,
+    "model": "LR-B-F1-24h-B",
+    "error": 0.0
+  },
+  {
+    "index": 95,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 95,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 95,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 95,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 95,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 95,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 95,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 95,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 97,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 97,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 97,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 97,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 97,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 97,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 97,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 97,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 98,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 98,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 98,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 98,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 99,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 99,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 99,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 99,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 99,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 99,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 99,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 99,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 100,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 100,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 100,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 100,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 101,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 101,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 101,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 101,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 101,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 101,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 101,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 101,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 102,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 102,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 102,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 102,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 103,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 103,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 103,
+    "model": "IF-C",
+    "error": 0.0
+  },
+  {
+    "index": 103,
+    "model": "PCA-C",
+    "error": 0.0
+  },
+  {
+    "index": 103,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 103,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 103,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 103,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 104,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 104,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 105,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 105,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 106,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 106,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 107,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 107,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 108,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 108,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 109,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 109,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 110,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 110,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 111,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 111,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 112,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 112,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 113,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 113,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 114,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 114,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 115,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 115,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 116,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 116,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 116,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 116,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 116,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 116,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 117,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 117,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 117,
+    "model": "LR-B-F1-1h-B",
+    "error": 0.0
+  },
+  {
+    "index": 117,
+    "model": "LR-B-F1-6h-B",
+    "error": 1.4210854715202004e-14
+  },
+  {
+    "index": 117,
+    "model": "LR-B-F1-12h-B",
+    "error": 0.0
+  },
+  {
+    "index": 117,
+    "model": "LR-B-F1-24h-B",
+    "error": 4.440892098500626e-16
+  },
+  {
+    "index": 118,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 118,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 119,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 119,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 120,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 120,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 121,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 121,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 122,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 122,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 123,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 123,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 124,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 124,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 125,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 125,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 126,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 126,
+    "model": "State",
+    "error": 0.0
+  },
+  {
+    "index": 127,
+    "model": "Global",
+    "error": 0.0
+  },
+  {
+    "index": 127,
+    "model": "State",
+    "error": 0.0
+  }
+]
